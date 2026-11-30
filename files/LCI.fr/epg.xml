@@ -1,2 +1,583 @@
 <?xml version="1.0" ?>
-<tv/>
+<tv>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>LCI Direct</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>01:30PM</start>
+    <finish>04:00PM</finish>
+    <date>30 November 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Le grand dossier</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik1CYm9UR01XR2xacHlJY1wvbU9kS3lnPT0iLCJ2YWx1ZSI6IlwvMVFNUm9SZWppNDVKN1wvOTd4UlwvYTArSEMxUlZ2OEVQSnBHaEF2eldFUUEzaTlWR01BTCtSNlByOFRzZlFENGxjS29tY2VER040NDByTGhvc2owYlZLcHhRTW1XTGVXc2RWbjhVZjVtazU0TElrSU93dEZhdDE5cHNxazJUMGhSIiwibWFjIjoiZmM0NjVjZTFmOGMwYmZkNGMxZGIxZjg4ODBmM2RkNzI5NWZjYTM1ZjUyMGUxYzRjYjgwNTlhMmM3NzFiMDQ1YiJ9&amp;signature=14316eff3e3537a3d7baa2b0ea681a7fc6b6535af87688f1eaffa15cddae2da7</image>
+    <start>04:00PM</start>
+    <finish>05:00PM</finish>
+    <date>30 November 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>24 Heures Pujadas</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>05:00PM</start>
+    <finish>07:00PM</finish>
+    <date>30 November 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>20H Rochebin</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>07:00PM</start>
+    <finish>09:00PM</finish>
+    <date>30 November 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Rochebin soir</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>09:00PM</start>
+    <finish>11:00PM</finish>
+    <date>30 November 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Rochebin soir</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>11:00PM</start>
+    <finish>01:00AM</finish>
+    <date>30 November 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>LCI Nuit</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>01:00AM</start>
+    <finish>04:00AM</finish>
+    <date>01 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Le 5H Info</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>04:00AM</start>
+    <finish>04:30AM</finish>
+    <date>01 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Le 5H30 Info</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>04:30AM</start>
+    <finish>05:00AM</finish>
+    <date>01 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>La matinale LCI</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IktESEcrQU1UeGlhUFZMVkpUXC9UMVJRPT0iLCJ2YWx1ZSI6Im5FQkU5WHN0U2R2MEo5V1wvTXp3dW9ZbWtxUnVkTTU0XC9tUStTdEhEQ0YwMm5VYW1mRzBFRWUzM0tuekZEQ3VlTXBRTjBcL1lrcDBwSjdVa0JmQTdhOHhXdTg2K3ZqaUZ0VEgxcnZHRmphSWE1R0h6amZxXC9RMFIyUzV2TDJMY3NldyIsIm1hYyI6ImIxNDY3YTBkZjhiMTVlYmM1NzE1MzM4Y2E3ZjRiM2UwMTY3NWEzZWEzZjQzOTRlNDUwNjM3ZGRmNDM4YTc1NGIifQ%3D%3D&amp;signature=55e43b437344a397738c37c04b9d079d6c8bc0cddfab24f16ee2808862346646</image>
+    <start>05:00AM</start>
+    <finish>07:25AM</finish>
+    <date>01 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>L'interview d'Am?lie Carrou?r</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>07:25AM</start>
+    <finish>08:00AM</finish>
+    <date>01 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>LCI Live</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>08:00AM</start>
+    <finish>11:00AM</finish>
+    <date>01 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Brunet sans filtre</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>11:00AM</start>
+    <finish>01:30PM</finish>
+    <date>01 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>LCI Direct</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>01:30PM</start>
+    <finish>04:00PM</finish>
+    <date>01 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Le grand dossier</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImhnNWtpUWFpQzVKZDlRNGNqaHNkOUE9PSIsInZhbHVlIjoidkdDZUhHMVloaWZDbjlYUm4wM1VVdXlzbWxMWm03d2c4M1wvWjg4UUZNRGFcL1BmQnhjMDNCSFdQc3R4enVLM0NYMGtIbXZNc0Vjd3ZhalA5dm9vaTBXdUlYVzhNamJZU2o0TVpCRmZTajRhZk51am93aXJwUEh4anBnanlkSmNjTiIsIm1hYyI6IjcwNjE0OGJlMjliODA0MjQ3YjM2YTFiZGUzMzI1OGIzNDY1OWE3MDM2NTZmOGE5YTllNjBmZWM2ZTU4ZTNiNGEifQ%3D%3D&amp;signature=f050df5b8172e8ddb9a5593d3d269441891109b4823fb41ed81a8dbe4f4ca690</image>
+    <start>04:00PM</start>
+    <finish>05:00PM</finish>
+    <date>01 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>24 Heures Pujadas</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>05:00PM</start>
+    <finish>07:00PM</finish>
+    <date>01 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>20H Rochebin</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>07:00PM</start>
+    <finish>09:00PM</finish>
+    <date>01 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Rochebin soir</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>09:00PM</start>
+    <finish>11:00PM</finish>
+    <date>01 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Rochebin soir</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>11:00PM</start>
+    <finish>01:00AM</finish>
+    <date>01 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>LCI Nuit</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>01:00AM</start>
+    <finish>04:00AM</finish>
+    <date>02 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Le 5H Info</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>04:00AM</start>
+    <finish>04:30AM</finish>
+    <date>02 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Le 5H30 Info</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>04:30AM</start>
+    <finish>05:00AM</finish>
+    <date>02 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>La matinale LCI</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlhscnNVSEZMRVBvZ1g2dW1Mb2Zua1E9PSIsInZhbHVlIjoiczRSS3RJVlRlV0dZdDNheXNoQ0pHMFphNzRKYVlxSE5nZVRVcTZRWGF6WDlTdHJ0ZHRSTTdTb2t3cWUra01wTUxpMDFcL2tiOFc3RFJZSzR2OWczKzdDM0pMOXRtOGZab1JHN0tvSkJHV0N6VXE0R1wvNlo2UHZrdk83b2p3a0lnbCIsIm1hYyI6Ijk3YjRiNTM3MjgyMjQ3MGIyMDA1NmYwYTMxYTlhYTgxMWY5ZGRkOWQyYjA5YThkMTgyY2Y1YTE0MjdmYWRmZWMifQ%3D%3D&amp;signature=129dd7bc5d3a04248d6d27d2c70aeecf61de8dda1576dd65e5589e5b447e2430</image>
+    <start>05:00AM</start>
+    <finish>07:25AM</finish>
+    <date>02 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>L'interview d'Am?lie Carrou?r</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>07:25AM</start>
+    <finish>08:00AM</finish>
+    <date>02 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>LCI Live</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>08:00AM</start>
+    <finish>11:00AM</finish>
+    <date>02 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Brunet sans filtre</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>11:00AM</start>
+    <finish>01:30PM</finish>
+    <date>02 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>LCI Direct</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>01:30PM</start>
+    <finish>04:00PM</finish>
+    <date>02 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Le grand dossier</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InZRSGZVQkxEaVlIWGRiK0pGeHBhTFE9PSIsInZhbHVlIjoicUhlb2RBMlJ1MjJyMEpTYUpoV2pxU3RiSjlLTU1VSllVb051T21kcjJHZjdrUG9pXC8xRVF1dnZJamxaUlwvN08yXC9CTHRtbFBXaTFFeVpJSXlEeEpXbGFCOEtaaGZtZkdcL2FPa1wvczFGak42OWZDSXhYdlRQMGlMRmNjdjJGOWFtTiIsIm1hYyI6ImZjN2Y5ODJkOTFmYmEyOTVjYzM1MjIzYWU5YjMzNDFkYjgzNTdlY2RiNzQzYmE5ODUzMTQwODZiN2I5ZDIzMjcifQ%3D%3D&amp;signature=ea8fcc2dcaf26eedab274dfabd6659bf9d78d98dbc3268b8939002d3a1995462</image>
+    <start>04:00PM</start>
+    <finish>05:00PM</finish>
+    <date>02 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>24 Heures Pujadas</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>05:00PM</start>
+    <finish>07:00PM</finish>
+    <date>02 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>20H Rochebin</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>07:00PM</start>
+    <finish>09:00PM</finish>
+    <date>02 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Rochebin soir</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>09:00PM</start>
+    <finish>11:00PM</finish>
+    <date>02 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Rochebin soir</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>11:00PM</start>
+    <finish>01:00AM</finish>
+    <date>02 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>LCI Nuit</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>01:00AM</start>
+    <finish>04:00AM</finish>
+    <date>03 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Le 5H Info</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>04:00AM</start>
+    <finish>04:30AM</finish>
+    <date>03 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Le 5H30 Info</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>04:30AM</start>
+    <finish>05:00AM</finish>
+    <date>03 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>La matinale LCI</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJucUp2Nlp4WUhPQVltWk42dHQxZ0E9PSIsInZhbHVlIjoiTUZBM2NBSDhSaldzWTloK250Y2dUblZmQ0owMHVRaDU3KzNrN2FQT2lOZGtPcnZacHdOeDBSQkJkK09nNHlLcFl2cW1wTURxK3BWNWhhaHJZS0t2SlZOSGhMVUJWcWlscW9qVUMzdUhhXC84dmFNTEl1XC8xNG5cL2Z2V1lFMnpzejQiLCJtYWMiOiJmMmI0ZGJkY2U5NDYwYTFmZjdjMzI1NzQ4Yzg4MzIzN2Y2MGQzZDI4MTU4YWY5MDVlODAzYTdhODY4NGFiNGY0In0%3D&amp;signature=6e6bf5c7f6103bdfcdb28c37dd28f21cacfaf68e298d22122c78d2e53a034e4b</image>
+    <start>05:00AM</start>
+    <finish>07:25AM</finish>
+    <date>03 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>L'interview d'Am?lie Carrou?r</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>07:25AM</start>
+    <finish>08:00AM</finish>
+    <date>03 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>LCI Live</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>08:00AM</start>
+    <finish>11:00AM</finish>
+    <date>03 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Brunet sans filtre</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>11:00AM</start>
+    <finish>01:30PM</finish>
+    <date>03 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>LCI Direct</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>01:30PM</start>
+    <finish>04:00PM</finish>
+    <date>03 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Le grand dossier</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlZrYWxSM2hJeEt0dE5OdEVTYzVMWUE9PSIsInZhbHVlIjoiS2FFQ0dEcnhsXC9hcHNoVmE0R1NqS3FtVTJBRW5KSjVMd3RXbkVZbzRzb3I0R0wwblNFM3p6Q1FsblhKcndtU28rUWxTQU5iTitDNHJNNGErQkZNclI3TndTMDVwaEtaRjRmTkJJWFwvU2c3VitJXC9LdUJ2VGNoUm5TbFJ4VFNDV08iLCJtYWMiOiIzMGY5ZGZkMDk1NWFhZTA4YWQ2ZTBkOWY3MWUzYzFkNDg0ZWFlYjU5MWM1ODgyYWUwMDczM2YzODQ5ZmJiOTFkIn0%3D&amp;signature=0f4334fe081d265ebde53b3fb1a753e2d86894e7a65f3f28bab94e92d58ce1ce</image>
+    <start>04:00PM</start>
+    <finish>05:00PM</finish>
+    <date>03 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>24 Heures Pujadas</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>05:00PM</start>
+    <finish>07:00PM</finish>
+    <date>03 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>20H Rochebin</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>07:00PM</start>
+    <finish>09:00PM</finish>
+    <date>03 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Rochebin soir</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>09:00PM</start>
+    <finish>11:00PM</finish>
+    <date>03 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Rochebin soir</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>11:00PM</start>
+    <finish>01:00AM</finish>
+    <date>03 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>LCI Nuit</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>01:00AM</start>
+    <finish>04:00AM</finish>
+    <date>04 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Le 5H Info</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>04:00AM</start>
+    <finish>04:30AM</finish>
+    <date>04 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Le 5H30 Info</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>04:30AM</start>
+    <finish>05:00AM</finish>
+    <date>04 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>La matinale LCI</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImQzMkJadlhIdFdDb0tWRk1Zd0hyXC9nPT0iLCJ2YWx1ZSI6IjBDMXE1a01QYnlpcG1rbjVyVEUxVjRodXJIVm5DVU1UYmVoN0xxbVVDbG5kQTZyVGlBV05LTVwvenBUR3dUaHNFYVNLN1JzMnpGbUhvMXZVSkFVSnd1NFl6cTYxTEo2YnhqSG1jMGRXaU92ZW5lOXdSZmNDdVNxWmRzSFwvM0hcL1lGIiwibWFjIjoiMzFlYmZlYWU0MzE3MjI4ZTlkZmQ1Y2QzMTZmNWViZjg2ODQzNGRhMDUxYTliMWEwOTVkOWUwNDNjODEyOGJiZiJ9&amp;signature=5cbb6bc0875e250c8e678de862bfa88fa65e732892813db423dd56e365dd4501</image>
+    <start>05:00AM</start>
+    <finish>07:25AM</finish>
+    <date>04 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>L'interview d'Am?lie Carrou?r</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>07:25AM</start>
+    <finish>08:00AM</finish>
+    <date>04 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>LCI Live</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>08:00AM</start>
+    <finish>11:00AM</finish>
+    <date>04 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Brunet sans filtre</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>11:00AM</start>
+    <finish>01:30PM</finish>
+    <date>04 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>LCI Direct</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>01:30PM</start>
+    <finish>04:00PM</finish>
+    <date>04 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Le grand dossier</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImhqbVduVzIyXC93WU1IVGJXTis3enh3PT0iLCJ2YWx1ZSI6IlhJcUtuUE1kemMwKzJZaXd6ZTdSZitsMkJhSzlqY0pDY2dFMm9veUp4OEdETk9BcTRieGJmWVZubmF4WkY1bCs5WVBUcWhuZ29XZnRaKzBicTN1WE1mUmpIbWpGY3pZNkdTakxhSGhEZTdNZFJQYm9VVU5GdDBDZ1VDdFwvbjJHRiIsIm1hYyI6IjgxY2ZhMmQ2N2ZlZWU2NWRhMGE4ZWNlMjIzOTJlMTRjYWQzNTRmZTczNzBmNzIxNDAyOTRiZTZlZjU0ZjRmOWYifQ%3D%3D&amp;signature=636852a6609fce94950e81a002cfc343db6e9c09f55dc4a1698b53d1c90e81bb</image>
+    <start>04:00PM</start>
+    <finish>05:00PM</finish>
+    <date>04 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>24 Heures</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>05:00PM</start>
+    <finish>07:00PM</finish>
+    <date>04 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>20H Haddad</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>07:00PM</start>
+    <finish>09:00PM</finish>
+    <date>04 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Nivat soir</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>09:00PM</start>
+    <finish>11:00PM</finish>
+    <date>04 December 2026</date>
+  </channel>
+  <channel>
+    <name>LCI Fr</name>
+    <id>LCI.fr</id>
+    <title>Nivat soir</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>11:00PM</start>
+    <finish>01:00AM</finish>
+    <date>04 December 2026</date>
+  </channel>
+</tv>
