@@ -1,33 +1,23 @@
 <?xml version="1.0" ?>
 <tv>
   <channel>
-    <name>ABC Comedy AU</name>
-    <id>ABCComedy.au</id>
-    <title>ABC Kids Programs Resume At 4am</title>
-    <desc>ABC Kids programs resume at 4.00am.</desc>
-    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
-    <start>04:52PM</start>
-    <finish>08:30AM</finish>
-    <date>05 December 2026</date>
-  </channel>
-  <channel>
     <name>Artv PT</name>
     <id>Artv.pt</id>
     <title>Informa??o N?o Disponibilizada Pelo Canal</title>
     <desc></desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlY5d1NMOFF3SU5jOGI5dUgrN0ZGTUE9PSIsInZhbHVlIjoiOXBDeWxYbkE3XC9rVnZkOFp5RFVadzFXellhWDNOSUlyU2puV0FheU5lNlNXZElUVkVXNnJwV1VmNlNibWRBbHludko4S2RRY09OVHkxRlNTSjZMK2ptcGJrd1QzSG5DOHJYZnFMZ2ROQ0s1VG1pXC9hZkdkdFFFMksxaHA1V2ExRTFIRkZycUNqeE41cXJ1VlE0K2FhWWVpZXB3cjNaZmtGXC9HRE1Venl0c2hiRlMyb045OGViOVZMTXNqTW9SWVdtRDZySlR4OWZ1Q093cVlHRENYSzcrbVUwMXJVNk5TdjRPR1hLZjZCQ2FVa1B3SDJ4c2pMcTAwRFwvVXJ6NUc3eHoiLCJtYWMiOiI2NTU0NDkzNDBkNzg4YjQzZGNlYzdmMzFkMDNkOWI3NDlhOTM3ZmRjMWFjN2M3MDAzYWIyOTZmNWQ4NTNmNjkzIn0%3D&amp;signature=2e4a99e97e2b3160c9951d596fe09ed2e831faffc94187e0bf6651fc21c15ce1</image>
-    <start>11:00PM</start>
-    <finish>07:00AM</finish>
-    <date>05 December 2026</date>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Imh3VHdLWXdjYzgybjluKzE1K1RZZ2c9PSIsInZhbHVlIjoib09UVHhhMTF6dzlVOXBnVmxNdUpBazNnRGZsMFlUMW92cWJLTVBZalV4dnlmOHNpOU9YOGhndm9JOUJSWFh6OGppaXN3NGdRZDVxdUxFVGRKYnYyNE5iS1lIK005YmdDdWNkK2VjN3VwWmNuK3M5TkVVVERmTVE3c1BFZm5jYmt0WlRGNitpOWdlZTlKMklybmllWExNYTF2ZUF2TFRiTElvbElHcEI5TTFveVFNbElmRWVvNFFJbXBYVGY3cFY3VU96dU1Sb1NEQ1hkZzJZdkpqZHRGdm5DMkFFd0lUWkNuc2N6TUE0ZDErKzZURm1FMzE0Z2tESHdiUFhseTdkbiIsIm1hYyI6IjY1MjExNzY1YjI3ODdjNzNjY2E1YTUxOTRkZGI4MTg0NzJkZWZlOGI2NTU1ZDFmYmExZWM2YmJhNzIxY2YzM2QifQ%3D%3D&amp;signature=eca5088dc60405dee34eb9e1411c4119cf43652a78c0b6ccca06638b9e01191d</image>
+    <start>07:00AM</start>
+    <finish>03:00PM</finish>
+    <date>06 December 2026</date>
   </channel>
   <channel>
     <name>BBC Four UK</name>
     <id>BBC4.uk</id>
-    <title>Miss Marple</title>
-    <desc>When a party game goes horribly wrong, the attendees start to turn on each other. The only way to unravel this mystery, it seems, is to call in Miss Marple.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InA5blFIRkNcL0U5T01VQUtieVN2aVF3PT0iLCJ2YWx1ZSI6IjlFdGEraEphMEROUUluNUNcL09oYnE2YVp0SE5EdjFvcXRkdFJEYXYxd2d5WityVnRMOHFMdlZxT05QQVwvbFZLWVwvbzNVZW5XdjNlenk0OFNldmF4c1hRSmZobHZYd2xnaXlNb2tDR0FrY0tIbm5HenFaQkMrZkJzU2JCcUVHS0Nxc0I0UmVIUnAzUytCRE82ZW9cL3BmclE9PSIsIm1hYyI6IjRkZmZhNDFkMTBkMGY2ZWI4ZWQ2MmJkZDQ1OWJmYTAxNzAxNzRhNjIxZjc5YmZlYzhiYTM3OTA3NDhlYzZmYjEifQ%3D%3D&amp;signature=95cdb5abea5cf1834ed975f7294ab56d0095a7eed6736003679f891e789121e0</image>
-    <start>01:35AM</start>
-    <finish>02:30AM</finish>
+    <title>..programmes start at 7.00pm</title>
+    <desc></desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>05:30AM</start>
+    <finish>11:30AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
@@ -35,199 +25,179 @@
     <id>BBCNews.uk</id>
     <title>BBC News</title>
     <desc>The latest news from the BBC.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjBSZ0JJTFkxR2xhXC9rdWJ4WUdOaU93PT0iLCJ2YWx1ZSI6IjA1YU5BMWdva1FKa0owYmlsMnE4Y0toZEVuVTA1UzFlZ1BCWmpSNFJTTXA0VzBQVUZGSTBxMEMyRW5CNDhpMWlnS1FETkRvaEtVbmpvbWw4b3NzUUVlWGwrbThxT1h4N1psVU5lVkdMUFwvMDVRXC9EODNJTzJjcDJvXC9WNmR1TDBZTE5HMmljSWVxZ2p3TnJveDBLWGVEQT09IiwibWFjIjoiNjBiMmZhYThjNzQxZmNkYjcyZjIwOTcyYTQwOWYxYjVmNDA1Njk3YTYwYTcwNTIzMTRkM2U5YmQ5NGZhY2NiNyJ9&amp;signature=ade1cc1fef1144109c33dc9b2faeb0f98e186d207bddaaf9c08e384e3ac0101e</image>
-    <start>02:00AM</start>
-    <finish>02:30AM</finish>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IitabkhaajBTNlE5c2lEanhyQnlYcmc9PSIsInZhbHVlIjoiS0l4S3RwTGM5NU51bm04UjlBQ1wvUHozWHQzaWlWMkc3MXNCRk8xNm1TQmU4Wnh6OHBcL2xkM3padUJEZ0hPNE01VERjaUR5NDRuMHd4elcyMmIrZVROdWZCQ085dE43RDUybENoekxVejlJc3Q4a2NoanBxR1RMS0RjQUlGd1lsUDRuV2tBNDNDWFFYZkczZmltRXRZakE9PSIsIm1hYyI6ImE3OGUxZWUxYzMwMjJlY2FkYjkxMDJiMjFiZmE4YTEwMjAzYmEyOTFjOTI5MzY2NjQxNWU1YTNkNWQ5ZWM1M2UifQ%3D%3D&amp;signature=03fc9c46579a22061c186ed38bad0cbf28dcab1ce7fe94ca0cf75df259803015</image>
+    <start>10:30AM</start>
+    <finish>11:00AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>BBC One NL</name>
     <id>BBCOne.nl</id>
-    <title>BBC News</title>
-    <desc>A comprehensive compilation of the latest and the most important news stories, updates and developments from the UK and different parts of the world.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InlHek1MSExERWl6V2dcLyt1Q0RjU3VnPT0iLCJ2YWx1ZSI6IllsYnl6SGo0dDBENnU5eUNqSEdtTlNkQmlJNW9NQkRseDRDZndlc3Y5N0srZ1BiMWdrZFc4M3ZGS3J1R0VVRFwvNjYybWhVWmxpS3ZsdTg2MFU2SWNpSEppakJqZFlFUXFEQUx1dHIrdGdYSklBSFlIeU9jeG9JMWJ4RURwZGJoNUlLMm82RDBOWmNXMjErNzVFR2dwRkdIVVJiWG9hbXZOVVwvNlRDb0wxeEVWSVwvRGZabnR1blNZeWFaaW9oRWYxTiIsIm1hYyI6ImU0ZTI1ZmQzOTI2ZDRhMjkyNGI3YmZkOWJjMzkxNjRlNDJkZmM2MDVmNmJhZmY4Y2VlNTIzYjhlMWI4ZjIwZTAifQ%3D%3D&amp;signature=de9a196aa546ae4f2db78259174fd8f11de661e755f3ae5d0af8c0b96b48b497</image>
-    <start>02:00AM</start>
-    <finish>02:30AM</finish>
+    <title>My Life at Christmas with Anita Rani</title>
+    <desc>Anita Rani and singer Matt Goss discuss Christmas, faith and career highlights, from Bros to Las Vegas. Matt shares childhood memories, a magic trick and a musical treat.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlwvQWhXNzg3Z3h5Q0JwVVp3WmZHVFF3PT0iLCJ2YWx1ZSI6ImU0Slwvc3pGcEw0ZVlzb0lURmVYY29jc0FUK29ESFwvbmhaOHlQRVBGbTVra1kwa2tNam50Z1RGZzVkd251QUdiVTFMdm9oVjdEXC90UjUzS25FNWVudUxkUG52M2dwTnlUaWxoOEhDKzlcL0RhRnk3Y08xcVpwN3dSVU9XY0ZtOVFFXC9nZWMreUV3dDNPZG9rbFwvb3ZHVzl2OXF0YlkxU29UdWxWM1FyN001Nm8rVXFJWXV1aldyVHo2Mk1LSlJJNTQ2TCIsIm1hYyI6ImZjZTkwMWE1YTA1ZDNjMDNjMWZkNjc3MWYwOTlmM2EwNGVkNTY5OGVkNjM0MDgxMWU1NjBiZTlmNGJkYmY2MTIifQ%3D%3D&amp;signature=5d66fb35f75f9962ef772124f0053cd3142fd80283bb6be31df4d4f1cbd372bf</image>
+    <start>10:30AM</start>
+    <finish>11:30AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>BBC Parliament UK</name>
     <id>BBCParliament.uk</id>
-    <title>Welsh First Minister's Questions</title>
-    <desc>Questions in the Senedd, the Welsh Parliament, to the first minister, Rhun ap Iorwerth, on Tuesday 1 December.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IndqVjhSNGNVZERpcnRqZnhuN2lQZGc9PSIsInZhbHVlIjoiVFVOZm5CaTNxZGdRSkJycXBWMFJNVWZXUWtpMmwrMmpMMXo4N2ROM25OSjFZY015RDFxMDB0ZWN2aUlWc0N6azVHdk9LXC9WcnY3RlRmeGsyK0FVR05uQXVTM2I4Y3lHNHMxS2d6QTFxY1N6MFFnb0psUjg4OTNWRjdiN1hEVGxGWHl4ZTk3M1BIQ2JGY2dTQTh1RUxTZz09IiwibWFjIjoiNTA5MGNjM2I3MDViMmVmZTQ5NjZmZTY0ZGJmYWRjMWY1MTg5MzM5YTM5MGE2N2ZhOWYwZWJmNjM2NWMwOTgzMSJ9&amp;signature=b3146d7730978c952c8d55156620136daba14fd3e0ba4066ce1eb5fa70d814d5</image>
-    <start>01:30AM</start>
-    <finish>02:30AM</finish>
+    <title>Westminster Hall</title>
+    <desc>House of Commons proceedings in Westminster Hall, from Wednesday 2 December.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjMySk04WXhHbmFPRmNcL2xWXC9TXC9ORHc9PSIsInZhbHVlIjoick9tbktNZkVBYzdBVmFQSStrOFRtdHBkYWtBNU4rcTRnUG9XSmUrYlR1RzZCRHlJRUdzblY2OEdWcDZDeWI5VStYdDB3XC9ONTFnbDNvNzJGb0xpRXdsNzBTNWtsOUVOQUNxSyt2eXorNDFZdVc0eVY4NGpEVUtoblFaQzFMWVFCN1wvbmc4Sk9JaE5ONjhFeGVscmtza3c9PSIsIm1hYyI6IjgzYTYxMzhiYjdhMTliNWQ5ZjA1ODEyYTZlNjg0OTM1OTIyMzA2Nzc1YjI4ZmE1Mzc4OGEzZTZlNjdmZjQ0OWIifQ%3D%3D&amp;signature=df0ef3159ea45e42adf732094736b600768007bf5deaeea66775b6136babc7c9</image>
+    <start>06:00AM</start>
+    <finish>11:00AM</finish>
+    <date>06 December 2026</date>
+  </channel>
+  <channel>
+    <name>BBC Two NL</name>
+    <id>BBCTwo.nl</id>
+    <title>Saturday Kitchen Best Bites</title>
+    <desc>Matt Tebbutt counts down to Christmas with Anthony Murphy, Ravneet Gill and Carmen O'Neal. Also, the Greedy Italians and the Hairy Bikers head out of the studio.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjcyWU5QZHh0NGdRVmh5dm5oelVtYlE9PSIsInZhbHVlIjoiWEJ6OFIzWGFzU3U1aHJiQjgzQkxwUlNrQnVkd1hYR1JvYzdycFpSeVZLWExwMmVGbzdMdnM0ZmRpVG80RXo1Qm5sbmxKQ1BqU3hOZDJPNmhURlFDNU9vRjZrUFB2c2RaRnd2WERtNmU0d2tyekkwTjdGTWJjYThuVitYY3RqZ2l0enZzajZLME50VXBaNHYrUkpDNjNcL0JRc2VGOUYzWG9rZDZ0aUtpdDJvTEdFa1wvUTM3Q05IS1JkZzNkR3hVXC9nIiwibWFjIjoiNzY5YTJmMTJkYWRlZTY0ZDY2OGE5M2Q2Mjg2MDA1OTdjMzYzZDNjYzgzYjNjNjBiNTE4YTU3MGRiNzM3NTkxNCJ9&amp;signature=a6274533832bf50ed226ab1670253d75a785500ea3c3faf99284926db13a4921</image>
+    <start>09:30AM</start>
+    <finish>11:00AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>CBBC UK</name>
     <id>CBBC.uk</id>
-    <title>.programmes start at 7.00am</title>
-    <desc></desc>
-    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
-    <start>12:58AM</start>
-    <finish>05:30AM</finish>
+    <title>High Hoops</title>
+    <desc>The Get New Gear Offense. Aoife is determined to get the Vipers a new kit - will her crazy fundraising plans work out well or horribly backfire.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjBEanJOT25IMER6YnhkcGFWaTNzZEE9PSIsInZhbHVlIjoiZ1lUXC9YQ0NYSmV1R1UxY3VDeWdUK1ZLZG9adm10OXQ2Q1U0YU80YjlIYTRsdTFNdDNPaFBwc0FBTHV5elkxeW9PMW55bktzZk04bWJJQmJlN2tLTGpnRklYZXc0RVM2NVVhV2pYV3lOckp6ZnMyeHYydGpBYkJxVkdnU25VZzVkQ2diRkwyUnQ1OUxxN016RlFId2J6QT09IiwibWFjIjoiMGIyZDI5NjEyODNhZjA2NmQ4NjYzYzQwMzc4ZjdhMzQ5YTJiMzIyYjI2M2ViMTliZjczYmQzOTJlYTQ1MGYxZCJ9&amp;signature=0977347e3cd4e6e8374bcd96d4d7bace904e0f1fcaa3543d96c65391562df457</image>
+    <start>10:20AM</start>
+    <finish>10:50AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>CBeebies UK</name>
     <id>CBeebies.uk</id>
-    <title>..programmes start at 6.00am</title>
-    <desc></desc>
+    <title>Rafi the Wishing Wizard</title>
+    <desc>The Reindeer Wish. It's Christmas Eve, and Rafi meets Tinsel the reindeer. When Tinsel cannot fly, Rafi helps her find confidence again and believe in herself.</desc>
     <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
-    <start>12:58AM</start>
-    <finish>05:30AM</finish>
+    <start>10:30AM</start>
+    <finish>10:35AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>CGTN French CN</name>
     <id>CGTNFrench.cn</id>
-    <title>Pour tout vous dire</title>
+    <title>Feuilletons</title>
     <desc></desc>
     <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
-    <start>02:00AM</start>
-    <finish>02:30AM</finish>
+    <start>10:15AM</start>
+    <finish>11:00AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>EWTN UK</name>
     <id>EWTN.uk</id>
-    <title>My Country, My Faith</title>
-    <desc>Fr. Bernard McGuckian tells us the stories of those Irish martyrs who paid the ultimate price, especially for the sake of the Eucharist.</desc>
+    <title>I Forgive, With Immaculee Iliba...</title>
+    <desc>Few parents can overcome the loss of a child, especially in a senseless tragedy like the mass shooting at Sandy Hook Elementary. See Jennifer Hubbard's journey to forgiveness after the death of her.</desc>
     <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
-    <start>02:00AM</start>
-    <finish>02:30AM</finish>
+    <start>10:30AM</start>
+    <finish>11:00AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>EuroNews UK</name>
     <id>EuroNews.uk</id>
-    <title>Global Week-End</title>
+    <title>5 Minutes</title>
     <desc>As principais not?cias do momento.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjVkSDZTdVlcL0FDQ3ZFbDZDa1Byakx3PT0iLCJ2YWx1ZSI6InZJcURMM2xEXC9ON3J2Q0ZPRGhJcWl4U2pPZEhPYVM2UE5DNGFsRHk3WHNDbEZ6SDEzdXNCSVJ3dStnM1VsRXhwNkc4bEZBWlpIQ1lnUDJhOWxUaU1UM3BqdDByNjNXQitVTTBWVlZsZDQwVEpWRGdkSlUzRWd5NFBPaWhQck54MmZVampxSk1rXC80VFwveFwvTVVyc0dIRVE9PSIsIm1hYyI6Ijc2MjY2NjRjNzNjMDZlOGI0NmVlYzRjYTlhYjllNjY1OGZlZDUxNTA0NGIyODE2MmI2ZmIwYTFjY2E2OGI2NmMifQ%3D%3D&amp;signature=858bad491809529f01e8c6c2087a9d1eadf2ec5cb4cbd72b6f8906d036c05775</image>
-    <start>02:00AM</start>
-    <finish>02:12AM</finish>
-    <date>06 December 2026</date>
-  </channel>
-  <channel>
-    <name>Euronews FR</name>
-    <id>Euronews.fr</id>
-    <title>Global Week-End</title>
-    <desc>Voici le week-end... Il est donc temps de revenir sur les ?v?nements les plus passionnants et les plus importants de la semaine. Les reporters d'Euronews ont ?t? partout et ont recueilli de nombreuses informations, connaissances de base et opinions. Les r?dacteurs ont s?lectionn? les articles les plus importants et les plus passionnants de la semaine pour les pr?senter sous forme compacte dans ce programme.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik1yXC9TWEIxV1RkZlh0ajl4d0JZSmF3PT0iLCJ2YWx1ZSI6Im5lR0NGbVI4NFRWdGx6aTk4VUc4ODZCRFhidEpTTkRhV0NwMjdmdnhyZlE3RlNIQVMwNzBJZk40b2VIZ1p6dFNCSFFCTGxFWU5FbWx2TWExYlFnY3k1MW1mNHFtS3IxcHZkYUFsQ01DZ2ZNanBLeW9wbEFKeGFobTJ0UWNNNG1ZWURtWjRLT1owNWdYRW9sRGdkN0Z6K0RBMWdyclVzQ2I0K25jXC9SbThJZ0NWN0dhaXMxSGVwckE3dVJIV0xvWFwvMmNnTmtKR1VwRmJuakJOWTcyT2xRNGl0N2NIOXk0YktFSHFXOU82WXVsWkM0RUFIR20wRWUxNW5CSVEybEpXRGVOb2diRTZyQnlWN01YMjd3eHJFWXkzalh0SFdxZisrM3YzOWFZcmdIaHM9IiwibWFjIjoiMTQ3ZDMxMjQxM2Q2Y2ExYjcwMjA4MmQwNDhkODQ4MTZhY2MzMzMxZDM4OTMyNTg4MjNhYjUyZDgyM2E5YmFkMyJ9&amp;signature=b390f60047315f151980ae0000b18705c38f4b62065757c5cb7a9c30875b50cd</image>
-    <start>02:00AM</start>
-    <finish>02:12AM</finish>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImdDZkZPMDhpVUs1a0VRV2R1WWJIN2c9PSIsInZhbHVlIjoiblhpM2tnSXFmVkhqVzRnOFduZU1ERUFwRTN5N3QyNThKTTREZjE1Q1F4TldYbWFcL0pzQ2RFczloRUU2TzIyM1gyeXF5UWFjSEF0TVNUM0dqRklReWZYd2pEZTRoeWxudkJuMmRNbk0yeVFXREtCZ25rS0N0NEFtY3d2RTdlWHU1VGVwbUpwMU9wb2Q3UmNyQzB4ZlJJdz09IiwibWFjIjoiYzA1YTk1ZGM3YzNkYTI0OGNmZDNhOTc2Yjc1MDUxODQ0MTZhZmI2YTkxM2M2MDdkYzk5NzAzMzlhYTk1NjJlOSJ9&amp;signature=939e8b88de40e2d7d04e63867a89a6cebb6610187c6bf47abacd7f45da7751e4</image>
+    <start>10:30AM</start>
+    <finish>10:35AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>France 24 Fr</name>
     <id>France24.fr</id>
-    <title>Ici l'Europe</title>
-    <desc>Rendez-vous, avec RFI, au Parlement europ?en ? Bruxelles ou ? Strasbourg pour un entretien avec une personnalit? europ?enne qui fait l'actualit? puis, ?galement en partenariat avec Public S?nat, un d?bat entre eurod?put?s sur un sujet de soci?t?.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IitNeWE0RXhOZ2FqV3ZMU1dwQlp6b2c9PSIsInZhbHVlIjoidU91Y3FxeU1peWt6bkV2ZEZmT0xMQWc4WWRpVFlzWnhDUVNXZVFVamV1TUpaV3RINUt6ODM5bUFhVndJUEltajBsOGFRdkg5VFdZSXpkdWtGekxDZDQ4Mlwvc1VcL0ZpalFMaEpoUHU2cFwvbGQ2TERDMUtGTU84V2JjdW85S1wvVlYrN1JoOEExazlIRzNzY0w5UUJITGVzWWVsYTdhU3pJZjV0NldTNUM1RjIzNllLbzZ4bmY3TkdwbHZhZVc1cnliVyIsIm1hYyI6ImY3ZTQ2YWQ0NGM5NTk2M2Y1NWZjZWZhZDU4OTA4ZWIwYzc0MmJlYzRlOGZhNmE0OWMzZDdjYTU0MWFmMDI3NzIifQ%3D%3D&amp;signature=8e138039fe920496ffb0d240cc69852f2a09adc3d117253410e6e7006c864b05</image>
-    <start>02:10AM</start>
-    <finish>02:30AM</finish>
+    <title>Le journal</title>
+    <desc>Toutes les heures, 24 h sur 24, un journal de 10 minutes est pr?sent? en direct de la salle de r?daction.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkZTT2M0UjduUkllYUZhWDRIMjg0dUE9PSIsInZhbHVlIjoiWGlYdVNpeFltWDhiSmNkRFRFQ25IZ3U5MGNVb3lsd2pvdjlZbnRiK2lQOFwvQUhucEM3NUN4VkRBRzlWdFVmeEtQSGtKZ20zeW9tWjBwblRlZU15NjFvakc1N1gwd3N6dEpEcnhrMkVnMHRkeVVLXC9qMStNa2duZmlBelo3Zm0ySWVlWk9YSFlnbEt1Mnk0bGhKSXFYWXlxUWtqZ2hIQUNoS1BFbHNlaWw4SklrME1ueG9FdFB4MDNzYXpOcHVlNUsiLCJtYWMiOiI3ODA2MjZjODQ4ODgxNjJlNzA2Y2ZjMjA2ZDY0MmU4MGUzMzAwZDUwNjRiYTkxNjVhYTY5MGU5ZmQ0Mjg5ZGJiIn0%3D&amp;signature=4d3ca5123bbd464d1920531d1e730c585fdf2c12955a223976dc588cdb0fc085</image>
+    <start>10:30AM</start>
+    <finish>10:40AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>Gems TV UK</name>
     <id>GemsTV.uk</id>
-    <title>Amazing Deals with Jeff Hayden</title>
-    <desc>Immerse yourself in an exclusive auction showcase, where we unveil a treasure trove of unbeatable jewellery deals on live television. as we bring you Amazing Deals with Jeff Hayden, where you can d.</desc>
-    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
-    <start>02:00AM</start>
-    <finish>03:00AM</finish>
-    <date>06 December 2026</date>
-  </channel>
-  <channel>
-    <name>Hír TV</name>
-    <id>HirTV.hu</id>
-    <title>Vet?t?</title>
-    <desc>Rendez?: T?th P?ter P?l Vydareny Iv?n m??p?t?sz, fot?- ?s fest?m?v?sz, szak?r?. Mindezeken t?l a k?t vil?gh?bor? k?z?tti id?szakban a magyar m?v?szf?nyk?pez?s egyik legfontosabb szervez? elm?je. ?lete sor?n rengeteg _ t?bb t?zezer _ f?nyk?pfelv?telt, s ezzel p?rhuzamosan igen nagy mennyis?g? k?pz?m?v?szeti alkot?st k?sz?tett. Akvarelleket ?s olajk?peket festett, rajzokat k?sz?tett az 1900-as ?vek elej?t?l ?lete utols? pillanat?ig, ezek kvalit?sa semmiben sem marad el f?nyk?pei m?g?tt. M??p?t?szk?nt tucatnyi budapesti h?z ?s vid?ki ?p?let mutatja tervez?i tehets?g?t, m?v?szi v?n?j?t, precizit?s?t. Nemcsak alkot?k?nt, de a korabeli fot??let szervez?jek?nt is meg?rdemli az elismer?st.[(96057)] </desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InRaMnlnNkkwbE5qdE5jWkRtS3IxK3c9PSIsInZhbHVlIjoiRGJuNEtvcDRzMWFyQmZodkNVOWNkK29PdFN4OCsyV082SENoUFkreFFKZkErbG52cUNcL3cyY29DWTU5TUNzWmtFVkJXbEJ5OXRcL3RCOVFBam5oY3M5UmJ0ZDNyNk13YXF2ZTh3azBjN05Bcz0iLCJtYWMiOiIyZjdjNThmYjA4MGJmZDgyMmM3ZDYxZmMxNWE0ODZjZWVjOTkwZGQzNWU5MjRkNGI1ODQyZTM0MjBjYjBiOTQyIn0%3D&amp;signature=537acdd4e5b5b3603c64ee02fe078b994acb8b9ae34803e8b25578cb6a561edc</image>
-    <start>02:00AM</start>
-    <finish>03:00AM</finish>
+    <title>Live Falling Auctions</title>
+    <desc>Watch live as the prices fall during our jewellery auctions at Gemporia.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IllSaUM3Q0JTTyt4RWpZcVVSOFh2ZUE9PSIsInZhbHVlIjoiVEdVdWxPeEFKMnpUdUlTaW5KY09XQk1ORFFhaEdPMjVcL1dhVDVjOGZIRUdRcWhOaGNMREhCNFEwbE8xSmRGWkFDY3JCSlpiWUpPNGdkOXoxR1hUTDZYSlhaTHNWQ05XdzZvYU5uWlNrVXJQbkpwdU1aSlRTOXBxVERtTXlBTDRTIiwibWFjIjoiMjM3NmMwN2RmNTNhY2I5MzNlZTFlYjg2MzhlYTY4N2EzNzA4YzU5MWVhNmRiODk4NmQ2NDg0M2Q2MzkwNTAyNyJ9&amp;signature=95ce9b6ccd3752f99e5a1816431cb1b37ea9eb2a356fa0931139bcc09316af5e</image>
+    <start>10:00AM</start>
+    <finish>11:00AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>ITV 1 UK</name>
     <id>ITV1.uk</id>
-    <title>Shop on TV</title>
-    <desc>Teleshopping.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImdlN2VWNE5xTEUzMXBDSHZtMlp5M2c9PSIsInZhbHVlIjoiRjUrNXl5SmhMbTdOTXpwaWxFNXpEaDdyMFA3YXFTZ2FsbHQrU05PYWJWZzZ4VnpNSW5ETm1JclNPd0xaWHArOGdBVzZYNytWTDhVZ2p2YThLNFwvemRqaWhOMWw1eHFZRFdMQTJoelpqc3NFaExYUVNLcFNcL3dFSCt4NHhoSDVnNzdzMHNwblwvZjNwSDNnZE1RN2NkS3lBPT0iLCJtYWMiOiIxZWQ5OTkzOGIwOWY3MTRhMjk1MWFmYjA0MTUyNTNhNTliNjY3OGYzZDAzOGMyZDlhZDE5ZmMxNzBlNWZmMTYzIn0%3D&amp;signature=e4444642c0c2c09cddccd2cd2572a308ff1f7d3dc1e1f1eccb1f2daafb21524e</image>
-    <start>12:05AM</start>
-    <finish>03:00AM</finish>
+    <title>Love Your Weekend with Alan Titchmarsh</title>
+    <desc>Christmas comes to Manor Farm and joining Alan are Dame Elaine Paige, actor Tim McMullan and Britain's Got Talent winners The Hawkstone Farmers' Choir.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik9NNVRqN0QxSlVGdjNDYUU2eTRaOWc9PSIsInZhbHVlIjoiMTVmUHl5ZHJFXC9cLzJOXC9EMVVrajBIMDhQbU4wZk80Wjd1NytHSlZzRExwTUw5Y1VmZ1wvYklhTGo2bkppWWlMayt0SFMyQ3M4ZXRmenpyMTk2Y1U1MHVOZkNiWEozUzU5WUdVU1pKQ2I0WFdYNEhoMThDdWdDV2pzK0tLN3J6d0tBUlwvMzRVeFwvNFo2RytEbkMycEdGTll3PT0iLCJtYWMiOiIyNjcxN2ZjOGYxN2IzYTM3N2YwNTE1ODY2MDY4ZTUxYmZhMjNiNTJiMzY1MGE1NDk5MmNkNWNlY2EzZTBhOWQ1In0%3D&amp;signature=2148f478a135c6272dbba21b094bf995f432ed6b122168ec33bdc161e93b1fcf</image>
+    <start>09:30AM</start>
+    <finish>11:30AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>Kuriakos Tv PT</name>
     <id>KuriakosTv.pt</id>
-    <title>Pol?tica &amp; Religi?o</title>
-    <desc>O programa ter? a presen?a do Ap?stolo Jorge Tadeu, onde ser?o abordados v?rios temas da atualidade sobre a POL?TICA vs o que a B?BLIA fala.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImFcL3NqOFFQdDhiQnIxak9BQnBQZE13PT0iLCJ2YWx1ZSI6Ijg3enNrZnhYb2R6XC95K0Zzd0dhclBTYkJnNitBdEQwNFJrMUVaK0RXallXZ1hzU01EZzhYZUpBN0pwZ1psT1ZBaXVnZ3dhcjRUeThoYUwwMlJZM3BmaWtTR2d4V3NcL1JQQ0Y5dEtubEhiT3VxbFBFd2ZzOCtyUklQWjMyWEdyYnAiLCJtYWMiOiI2ZWQyYWY2ZGUwMTk5N2M2MDEyNGQwZmI0MGQzMGMxYjU1MmVkY2NjNGVjNTBmZDE0OTY1YzY1NjcyNGIyYjkyIn0%3D&amp;signature=219f5e710209fd707632abc177db93b987f7db11a8c8704ba85db9373d77df90</image>
-    <start>02:00AM</start>
-    <finish>03:00AM</finish>
+    <title>A Minha Caminhada Com Deus</title>
+    <desc>Durante uma breve entrevista pode acompanhar o percurso de vida de algu?m que foi tocado por Deus. Assista a hist?rias de vida ver?dicas com testemunhos e experi?ncias de vida incr?veis que quem sabe podem ajuda lo tamb?m na sua caminhada.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InRVeFBDZFZZaFEyaUd3MW5ZQyt0emc9PSIsInZhbHVlIjoiNG5lalAybGhBSlRsY1NpajJXQnRcLzhaNDg5RXRhbCtzdUtLUURHRXpyN0J3VE9EU2tndDJLUEp1QlcyQzR4RndlazVNN3VBQTlCYUI5bG5lYkFTb3BHbDlQZ0JUVGpoVTRoUWJRZnZSUE5laVJlYStoVWRFdWtsaEF3ODJYWlJJU2ZLR0I1U1htUEVCQm5OdmxXaWE5U05xTzdNMHBEMWZvSTBIcktra1pUb0pzaFNFcUhndFUwN0FDRlRqcytBcmIwb3JuT0t6Y2Q3a1Q2bUpYSGpTbUdcL1dnRVhDRldORzIwOUVQa3ZDYlRadURidFlMOUpGOEFVVjRzbDNNXC9SKyIsIm1hYyI6IjVkMWQ3ZTcwMjJkZGE3OWJmNTM2NDMwYTNkMjQ4N2M3ZDg3MDJiMWY1OGVjZjAwNjc2ZWM0M2NkMjMyMzI3MGQifQ%3D%3D&amp;signature=46793d153de115da4c758f045001636aa9c719785c2ae7fed69d6cc41ae4d1db</image>
+    <start>10:00AM</start>
+    <finish>10:45AM</finish>
     <date>06 December 2026</date>
-  </channel>
-  <channel>
-    <name>L'Equipe 21 FR</name>
-    <id>LEquipe21.fr</id>
-    <title>MMA : UFC Classiques</title>
-    <desc>Dans UFC Classiques, l'?mission revient sur les plus beaux combats de l'Ultimate Fighting Championship de ces derniers mois ou m?me de ces derni?res ann?es. Chaque rendez-vous de l'UFC propose diff?rentes cartes de combats et dans la cage, les deux adversaires se livrent parfois ? des duels ?piques. UFC Classiques revient sur les meilleures s?quences de ces affrontements o? souvent le suspense et l'adr?naline sont des ingr?dients essentiels.[(96057)] </desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InU3aEM2VGdPcVwvUmcxTk00VFh4Yjh3PT0iLCJ2YWx1ZSI6IjdhTVJmZFdrcGJGOSs3TnhlUXpIRXRINU9XUVR6TnRuUkdFbXpCY3Z1aW5LZjBFWTg1ZkxDXC9PXC9BTFROa1hQZ1hjaVVqdDZ0cTQ3R2J6SDJzUDRWaDB1NVlZRlhrdGZ3c09Xc0Y1bTN3VUZzT1Zla1pseUpXR2lMNHhZbHE1NWxsOUhXSlNiUXFoOXQxa1dCUm5CWjJ6QlB4MGVLR3RNbjFTTFVcLzZwMThvaWZOZk5QVkZTeFByR1E1bW9hU3RGKzBwZm12a0dKQWRITDBBNTF2YUxWUDdIYlBPMURvcmI5MExsblVQeFZXNVgxZ2RPclBsQVhoM0RVVUNxTitHTndSZW9DUTJtbmtsU3RZdnpCaTBxWGJIcDl2WkhJUGIrNFlVQnloMFA2NURJPSIsIm1hYyI6IjQ3OGMwZjM3ZTQxYTM4ZDU2MjQzNTQ2MTAwMzBhNWNjM2Q4ZWYzMDZkYjdmNmNlMjhlNmE3OTdlMjUzMzBmZDYifQ%3D%3D&amp;signature=df434735524515490087ad1cf9f269c16b03a06e09b3014b99e9730e212a6d6d</image>
-    <start>11:27PM</start>
-    <finish>04:00AM</finish>
-    <date>05 December 2026</date>
   </channel>
   <channel>
     <name>La Otra ES</name>
     <id>LaOtra.es</id>
-    <title>Una historia de cr?menes</title>
-    <desc>Con la participaci?n de reconocidos expertos como Manuel Marlasca, Miguel Lorente o Patricia Abet, cada episodio analiza en profundidad un crimen e intenta esclarecer las posibles razones que llevaron a los asesinos a cometerlo.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJcL2cyOGk4QUFsMHBDRUJ0UzBhSmtBPT0iLCJ2YWx1ZSI6ImlkQ0pJTFpUa2V4bm9yVHl1c2xQVlpWNEdOUnJHWHAwSkdtMEJjVmF6VkNZdjdSeE5CbFV6WjRGU2VUTnVHVmlucGpjWlhwZG5KTFJYKzJLMlwvTVwvTjJ2THd1Nmw4dmRKbXFZZ2JOYnhsQTVlck9WRVRYY3FOVFA1XC9zUlFuRUIxIiwibWFjIjoiY2Q5ZTQ5YjhkZDRjNzE0ZThiZTJiZGVlMWJhOGQwNzZlZjg3MjgyNzdhZWM2ODg3MmE5NzEyOTk3MDRkNWYxZiJ9&amp;signature=08021a051dfaeedd14a30529ad8db4c6951d99fcbc6cbbb883a390b053f4e81a</image>
-    <start>02:09AM</start>
-    <finish>02:51AM</finish>
+    <title>Aqu? se hace</title>
+    <desc>Programa de reportajes en los que los madrile?os y las madrile?as descubren la cantidad de productos que se consumen y fabrican en la comunidad.</desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>09:59AM</start>
+    <finish>11:02AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>Movies 24 UK</name>
     <id>Movies24.uk</id>
-    <title>Happy Holidays From Cherry Lane</title>
-    <desc>In three intertwined timelines, different generations of one family navigate holiday challenges, from caring for an aging father to planning a Christmas Eve wedding.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlVGc3pVRVQ0MGo5RFg1VlltcnpcL3hBPT0iLCJ2YWx1ZSI6ImltWjFPaXhaelZWbkcyVUJWM0V4M0RDMUFNRGtDN2xHZUxlZEF1WkRjd2M1WWFpaG1MUHF1cHFKcUJmSXVRdnZ4T1UzK1hxZG5WZFExYXNSbUN3ZWJ4UGFXQStxVUc4XC9cL3JcL28xcWlJd1JjMFBxZmV0cjRKUDVDSmZJcnZtMHRiIiwibWFjIjoiNWNlMjkxYjExM2FhM2UwNzEzZGIxMzJjNWM0NzQzMzEwOTVkZWZmNDhlZDBmNWU1ZmVhNmJhZTE1NjNmMThjZiJ9&amp;signature=5d24403ad41ca826ce8213921a027aae9cfb6709b811f773ba3fda62706ab89c</image>
-    <start>01:00AM</start>
-    <finish>03:00AM</finish>
+    <title>Our Holiday Story</title>
+    <desc>A loving couple shares the story of how they met and fell in love when their daughter's boyfriend comes to meet them for the first time at Christmas.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlZWMWx5dFdxRTFuTnZNY0dkNGRDU1E9PSIsInZhbHVlIjoibXVJS2Q3RlBNZG9hRUg4bW5cL2xWYnZYYjhqSk4wUWtYMXZjY0RUR3FISjkrSnFoQ3hUK2NJbHdzNVdUbGxcLzM2VzFjZUxHdUdjcFJnTGpwZllpblQyOVRHRThSVXZ5WGIzME5DWE5KSjZnZHVYUnJIZWdzVGllOVVTeHVVamNYTCIsIm1hYyI6IjFmNmI1MGIxZWNjMGE0NGRjZTFhODcwODI4OWM5MzQzN2EwOTg5ZDI3MzgzYmQ4MGJjNzc0NjY0NmNiYjVhZTcifQ%3D%3D&amp;signature=dfdb15a262534a7a93e0652e309942bd38c8ae3f232d798a35eba5b766621cde</image>
+    <start>09:00AM</start>
+    <finish>11:00AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>Nick Jr UK</name>
     <id>NickJunior.uk</id>
-    <title>The Adventures of Paddington</title>
-    <desc>Paddington has a race against time in 'Paddington and the Solar Eclipse', then in 'Paddington and the Mysterious Inventor', Simi receives an inventor's award, but why does she feel sad.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlgxSXZJZGJxS3J4V01VMmU5SGlTQUE9PSIsInZhbHVlIjoiTjVnOGVTbGJBR01YQ3cxcU5lWUhJdVNMS0VoWEdDRUR6TzFRNFJZV0loNlMzTHQxYm9UNUJ2dXg4VDNMeGVybUR2RUg3aFZLNng4ajZNTTFjMW9NeGc4cHFtMXYzZkU1MkZVVXJOb1VzOGxQeEJ0cEpZQWFjS3dpYXhtbmtORmgyS0J4TytOVkgwZ2E2cHV4MTBHbnh3PT0iLCJtYWMiOiIzMWNjMzg4NjNjZGE5NGY4YWFkOTBiZjNjOWZlYWVlNDc3YmY2YTUxMjQyOWM3ODBkMjY2NmJkODMxOWQ2ZWZiIn0%3D&amp;signature=222195d969235bbf8dc862f2dcb3b4521c52f118f0d1d5cc173f48b5d20d9c05</image>
-    <start>02:00AM</start>
-    <finish>02:30AM</finish>
+    <title>Stan &amp; Gran</title>
+    <desc>Grandad is in Gran's good books for tidying his desk, but he tells Stan that it wasn't him! Who are the mystery tidy-uppers and how did they get in.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IktNKzM5Tis4a0xvTnc3MHJJWnUzK2c9PSIsInZhbHVlIjoiT3JNb1Q3U2VvRVJ0a2tIV1pJb242ZWF1Znh6RzNhWjk3SnhMQmVNeW9iRlFSUmJCT1IybExHN1pWcU5tWjBPWElJclwvXC9ITFE5WE9EMDdPd2tYSUJ5MERMekNjMko0Qng0XC9PZlludnhPMk9GSjJMNGZxUmd1VW90SFFXeGk2Q2YiLCJtYWMiOiJjMWI1Mjg2NzgzOTAwNjMxMzBlMTNlMGRiYWU5NzgwYTU3ZTA3Yzk2NTkxZWI1NjNjZDc5YjdmMTdlZDRkNWRhIn0%3D&amp;signature=bdfaf6a162ba1685f7c168fcae1c71b83b0cac17db53d57f7850ce794970b81c</image>
+    <start>10:30AM</start>
+    <finish>10:45AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>Porto Canal PT</name>
     <id>Porto.pt</id>
-    <title>Noite Desportiva</title>
-    <desc>Exibi??o e repeti??o de eventos, resumos e jogos comentados das modalidades do FC Porto.[(96057)] </desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlB5M0prbmNsMEJxSTNPdUpmSUJCbnc9PSIsInZhbHVlIjoiTzhId2dOVldsYWZpenFIUzhkVktEMThWaEg2VXlEREpJUWlvTlpJMjMxTEFUdEVUVXpQaTRrZTMxYXd2R1dkbVNTNVdJU01LbVN4dEZWVHR3T1pwTkp2QURXWlIxMmh4clN4Q0htRlFod0Z2SHRZcklIRnFtaURJWWNuUU9pbkoiLCJtYWMiOiJiODhjZGZkNzVmNzFlMWFiNjQxNGRjZWI5MGIzZjYwNTVkYTQ3NmRlOTFiZmZjNzdiYmU4ZjA0MjE5YmFlYTM1In0%3D&amp;signature=ada93e416c4c9078ec9803726b6b28c4e1ee67d77c9393284158bd5f548c3f59</image>
-    <start>11:45PM</start>
-    <finish>06:30AM</finish>
-    <date>05 December 2026</date>
+    <title>Pausa na programa??o</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InR2TEliUzNKaFBTNnNQNHMxbUkwRUE9PSIsInZhbHVlIjoiT0hXWEdYNk1cL1RaU1k5Njk0ZDJ2TlBGSzVYaFZCODRxMHBaZlFiRW5uU29XczRqYXhpaFRpZVwva2RQRElncWlmNXBFOWFkcURKRWpRYU5OTG1sRXhTVno3WXI4XC9jRFJCcGRYSWNEMFJDM2dyZTNheHB2ellualZRc1VEUVJSWU4iLCJtYWMiOiI1MWViMTk0Yjk1MGFjNWUzYzY2NTVmODc3NWY2ZTljZjA1MTQ3MGZhYTc2YjA1ZjIzMDFhZDc5NGQ1ZGRhODU1In0%3D&amp;signature=758bbdf1866d1e4b070ec86cc55a2459c674b4fa5e2e07d5ee59521c8e1a777e</image>
+    <start>10:30AM</start>
+    <finish>02:30PM</finish>
+    <date>06 December 2026</date>
   </channel>
   <channel>
     <name>QVC UK</name>
     <id>QVC.uk</id>
-    <title>Christmas Gifts with Amazon</title>
-    <desc>Find inspiration for fabulous gifts this Christmas from some of your favourite brands including the brand new Amazon Echo Show. All the stress of Christmas shopping, taken care of in one QVC show.</desc>
-    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
-    <start>02:00AM</start>
-    <finish>03:00AM</finish>
+    <title>Sunday Morning Gift Show</title>
+    <desc>Get organised with your present-buying this year with our regular Sunday morning gift show including fantastic toys, glamorous beauty products, and innovative electronics, all at unmissable prices.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IktCaUtoSHk2aGg0TjhDazQ2V1wvKzlnPT0iLCJ2YWx1ZSI6IlZ6RGlvRytMejlZSStFZ3hGZ1wvd2kwZ2FYSjkzb2o1S1lmaXNBVyt2aFBcLzZPbE4yZkttZVRudFVoSTdKOUNmaWpRTlYyb3FIZThid3VmYlozUWtja3owa1RWK0Q1UjBKUGtWdWp0U3NSOEZxcGlPb2ZVdHFMRW1Fd2dcL3FxTnMyIiwibWFjIjoiZjg1YmU3ODk4ODZjYmZmNTIwOTM0M2NhYThiMGExZDMzNzkyMWQzYTYyMzNjYTc4NGYxMjc4MjFmMjRlZjBiNyJ9&amp;signature=a25ed124883bf1089cd4baaf2449c095d444315d4dac268d46aa2a8af9d10092</image>
+    <start>09:00AM</start>
+    <finish>12:00PM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
@@ -236,58 +206,58 @@
     <title>Best Of QVC Beauty</title>
     <desc>All the highlights and star products.</desc>
     <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
-    <start>02:00AM</start>
-    <finish>03:00AM</finish>
+    <start>10:00AM</start>
+    <finish>11:00AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>QVC Style UK</name>
     <id>QVCStyle.uk</id>
-    <title>Kim &amp; Co</title>
-    <desc>Join designer Kim Mendelson as she presents her latest lines. Daytime chic to evening sophistication, weekend comfort to party glamour, the Kim &amp; Co collection is designed for every aspect of life.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlllQXFDQzlOZW0wVklBRkRiK0JrY3c9PSIsInZhbHVlIjoiK2VjaXZrZWpCQ0taam92T0ppTk5KT2I1clo5R1lUdUp2Unp3aytXTFZzNU92cmt4UkdyeVF3K0IrUzdMTndMajdoMEVzekd2eVF0Tms0SnY4aVhOWWNkRlY1RVNacVFJQTF4RjZ4WmtxWTZFKzIyYjE1TWpzY2RBNFVtVUFhQmp4cXVPeHcyTE5CdTltXC9lOEI0NGpoOXBWdU5KRWdybkFneitJQWtaNzRQN0dlM29rUEd6NGh6SVhoQ3pPb21ORSs5WHJkRG9MTk5sMU4yZG10ZVk5akJmUFBnV01UYVBIY1VWNXFmZlpsZ2NHSzcwdVE5YytPcTFXbnNcL2tXU0JXaFg1aWptRnQ3Y0g2cmdFam9vd1FKcTZsbVwvMDZMZm9qTUgrMWVGRkJLazQ9IiwibWFjIjoiNTllZmJlMDZmNzlhNTQ4MjBiZWFhOWM5ZTAyMTIyN2RjMmEzNjNkYzBjYWE2MzhlNzRjYzllY2ZlNDQxNjFmZSJ9&amp;signature=0f1b7c8c0b71c0ae89f318aaab94ee25e7cf9c174b1f13b5929b801141199426</image>
-    <start>02:00AM</start>
-    <finish>03:00AM</finish>
+    <title>Best of QVC Style</title>
+    <desc>Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
+    <start>10:00AM</start>
+    <finish>11:00AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>RTE News Now IE</name>
     <id>RTENewsNow.ie</id>
-    <title>EuroNews</title>
-    <desc>The latest International and European news.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik5GUDVJN3M5bWpZRVh3ZytMK0dveFE9PSIsInZhbHVlIjoibDBsaGVjckpLOGtTbnpCV2lmSFI3MGlYckx4S0hOOG9UK1wvQlczY3RzNU1hWXNDdExzMXlBdlpoeW0xSmlVSThod25hYzdHQTVseGxcLzhMT1dKVlpaeklKUlEzeDA4bWMzSzJUbys3azEwdWdtWWtmMXJwS0dXTzJ4aTFVVnU0SGRybmN4UGJnQzA2emZRV0VCckNrdnc9PSIsIm1hYyI6IjdmMjlhOTE2YmM0N2VmZWQwZjA4NTY4YjUxNGFlYmYyMTdjZjJkYTZkMThlN2U0NDcyNDFlYmQ4YTJhYjI0ZTcifQ%3D%3D&amp;signature=744e47e401f9e244a7d9e309d1c631fca515947077064a09d51905fb5d265cfd</image>
-    <start>11:15PM</start>
-    <finish>06:00AM</finish>
-    <date>05 December 2026</date>
+    <title>Current Affairs Round Up</title>
+    <desc>News and Current Affairs highlights from the past week.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Imxmc2NzRDBmSVZBYlRtMjBDaUw0emc9PSIsInZhbHVlIjoiRVRMZlVTV2ZaNXF3WVVYRXpQdlI5V2QzNzZUeFRoNEs1UXVkOXNPeUk0UWpCMDVuRXdpXC95MWJRdXFGU2MzRzQrMDJ6RVRwZ2licUVcL3ZTcjBrVnJYQzlxdnZ4aVk5Z2xndkxwZ1FCcnE4eEJZeG9uV2kzMDRvYWNITEJUZ2hiTmNXRE5KcmZUb01YalwvZVNOQ0FcL1FMZz09IiwibWFjIjoiNzkzYzcyN2IwZDcxNmZhZDA2NmFhZTNjMzY1ZTEyMjU3MDVmZWU3YTdlOGJkNTYxNzZkYjU3MmViMDkyNjM5ZCJ9&amp;signature=023ad5283a5c2b0acee13207c65fb9f2bdb45b302b4e7738e6dd5cb048147b03</image>
+    <start>10:00AM</start>
+    <finish>11:00AM</finish>
+    <date>06 December 2026</date>
   </channel>
   <channel>
     <name>RTP Internacional PT</name>
     <id>RTPInternacional.pt</id>
-    <title>Programa Cautelar</title>
-    <desc>Toy, Aurea, Clu00e1udia Pascoal e Edmundo Inu00e1cio.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkQ3SEYzaWZCeDFERGRlRzhlaUJpb2c9PSIsInZhbHVlIjoid1cxb3Q4Tm9ZOFlnaWdxaWpRTkU3cDB0MUl4azRyVFYwcFhlMlA2T2tWekFWOUpYY0owXC9YazBONW1wWnZqXC8yN2x0Kzc5ekNoR0E2RG9ORm9MekVmUGF0ZUJNaUFjZ1lMSHRPdyt4TUVhdWduTitOa0F1ZjRwTVY4Ym9rNUlqMiIsIm1hYyI6ImNmMjE5M2U3NWE0NGJkNWE5NmU3ZjdhOTNiODczNzI1YjkyZDQ3NWQ1MGVlOTc5MWY0Y2U5YWM1MTU5NWZkZjUifQ%3D%3D&amp;signature=ca323f4c415678dbfa03d5568c4392fccd989260a7752ba617d236d4fc5dbf7d</image>
-    <start>02:00AM</start>
-    <finish>02:45AM</finish>
+    <title>Eucaristia Dominical</title>
+    <desc>A Eucaristia u00e9 fonte e centro de toda a vida cristu00e3!</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IktMTFZNeGF5VkE5OUpQQzhyYXIyWWc9PSIsInZhbHVlIjoiUVI2NHZnVWhTMEg0dTMzdUQrSHZLdDFuR0c4QWlmSFBJOWVNNlNWNWcyQm1rRlgxdWtGY1BaeXJnQlNvU1RIUEJqd2dpWTR0TTcxcjB3ajdcL1wvNlpObVRLNzhsK1JCWmN4akVINjQzNDZlUEN6UmhYRHhKdUd0VUs3NmNkQUMxcyIsIm1hYyI6ImFkZmFhYjVmMmExOTQwMDcyMDMwNGY2ZWM2ZTc4MWUxMTI5YzJmNGQyNjAxMjU5YTU4MDZhYjkxZWQyMTc4MjQifQ%3D%3D&amp;signature=84ebe21215def37bd04ee28d911c5cb5854de3527d20ffa1ac04ad295301b8bb</image>
+    <start>10:30AM</start>
+    <finish>11:30AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>Rtp 1 PT</name>
     <id>Rtp1.pt</id>
-    <title>Janela Indiscreta</title>
-    <desc>O Janela Indiscreta ? o seu programa de cinema! Apresenta, em primeira m?o, estreias cinematogr?ficas e entrevistas exclusivas aos protagonistas das produ??es nacionais e internacionais, dando a conhecer curiosidades e hist?rias de bastidores.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjZRT0JNYUkyVThqOWhnYjR3cVd1b1E9PSIsInZhbHVlIjoiSnNJdUJcL05EY2NtU3ZpOCtpSXpGSmZtWnhyYTMyZ0NXcjRpWDJad0NNNG1QcWppZDgzTTB3NCt5NGVoOWlKU1h6d2tSeHVEQzRvbDVUY1BQdGVpb3l3KzBcL3hKdTZDQUdHUzVuXC93cUVjUVlMb1R6aU5tbFdZVGRwMGRYQW5ZbzlUbDRnVVFxcUd6Qkd6RUNyV2srbmxwc3JEdGZRSnlpTm42emhhNTIrc2tqaVUzR1hCRkZQRk5cL1RrWjZmY3g0NWg3bDFET0hFcW1ndCt2dmh0MDdtZ2kxU1FNQkFPQXJEQnlBMXJKM2Z4bjNTMmlcL3ZqYXBtTUdKNnBrZ3Vja2RKIiwibWFjIjoiZGVlNDM3YjBmZmVhNTBkNDA5N2VlZjU1M2NmNzkzYTM2MDE2MDBiMGExYzJkNjA3OThjNzU5NjhiMmU1ZDViMiJ9&amp;signature=ca895be34d6d6e238c4e5e699d098ce606397672031ff0c736b87a89ebf17719</image>
-    <start>01:45AM</start>
-    <finish>02:45AM</finish>
+    <title>Eucaristia Dominical</title>
+    <desc>A celebra??o dominical do Dia e da Eucaristia do Senhor est? no centro da vida da Igreja Cat?lica.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImxVaDJ2Zk9Ld0RyaG80VGF6Z3g5UFE9PSIsInZhbHVlIjoiS25qYXVOUW1QSkw0VERENWZcL2lkVEh4VUFHWU1nQ2FacEtxS2NPTVEzd0dOQlVENWtKcEpmMytKQVwvYXN3SUhMZStCVWduMzR2YjltZXc0VmVQVUdHVUozY3VTRDV0c1BzVlVROGRyenNrKytwM2JUV25WcFVwSFN6QjJIdDhneTZLeGFjMEFrY2hha3RSSkFvbTV6SVwvRHAwN1lncm1oTjlLVElzQkRCU1p1bHJXaU5jNFJuK2U1SzNleWp2aVZNdDJyK3c5ZXJQdzQ1bndKNmJYXC9zbzJidm1GdG1JMkdLSnZvTHFYZEVsUlRNWjBwNWJnaW93c2t6U3hMQllBaUoiLCJtYWMiOiIyZmYxOTQ2MDQ2ZTRmMDYyMzYwNGMxMjUwM2RiOWJiNDYwZWYyODk3NjBmNDVlYzVhZDQ2OTk5OWZjNTY1ZjJmIn0%3D&amp;signature=6df83ebea8c8d6df8c9cfb89688dae0dc330de8e265b499ea604465d1be2a34d</image>
+    <start>10:30AM</start>
+    <finish>11:30AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>Rtp 3 PT</name>
     <id>Rtp3.pt</id>
-    <title>Parlamento</title>
-    <desc>Os grandes debates Governo/Oposi??o. As principais propostas dos partidos pol?ticos. As ideias dos deputados para o pa?s. Todas as semanas os assuntos que interessam aos portugueses s?o discutidos no Parlamento. Not?cias, reportagem e debate... no Parlamento.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IklLXC9tTEVEall6bW5PTHU2VGtReFRnPT0iLCJ2YWx1ZSI6Ik1EVmlDYTU2bjBlK0hEOWFWVlZXaEdYT1NDNGRyUUxqbloyY200b0NpQWJiMDhEckZscUR2anFYakh6dmFFU29sdlFJNlB5RUFiVGplV2pxNUp1Z0JpV014MEd4aDgzSnRBSitHREo3Smg5RFdTWW9lWnJkd29aMTB1YlZiZU9hIiwibWFjIjoiN2U1MzkxMmQyM2FlOTFkNjdmZGZjODRkNWM2ZjQ3ZGViZjgwYThiMGU3N2UzOTUwMjZkMDNjNTdkMWNhMDI5YSJ9&amp;signature=8206a6c468ba1a954e7ecbb3e12e3c12117be4fc6a6d791991e97ef0c9f9c1f8</image>
-    <start>02:00AM</start>
-    <finish>02:50AM</finish>
+    <title>Hist?rias dAfrica</title>
+    <desc>Espa?o informativo dedicado ? cultura do continente africano.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjlpSHQwWWpsZnNKalg1eTF2Qk9zMVE9PSIsInZhbHVlIjoiZXkyV3cyTmFodEk3Z0oxRE81aUFcLzN3OW9OXC8ramJQeDJndkJ1KzkwblYyMzJESzBlSVJSbmgzUU5uRUVCY1NocVBzUk5rXC9QMFFUcDQrNGtYdGJKSkFBVitNQXNZbjV3SVNNR0FndGtZV3N3MHVNN1RDSFdlV2JsQ3BpSW5iR0pTOWhIS0pieHFtSnNWWEwrd3M0cFBsQVRaVXZPUVl1SkF5Y0hGMEFWcGliYlB2N2p6Zm9ySU4zSHh5WmVzVDV1cWpLM0NXRlJZdFFRTDY2QnhkOE1id0tscTZMeWY5U0FydUVvdUZMelpKK1hINTEwb2NUTm53YkxmZk9RWTc0aiIsIm1hYyI6IjViOTBkZWY2NDRjYWZlM2VhN2VhMGU4YzFkMDMwMzMwYjExZjYwYTU3ZDUzMmQ2ODZiMjA2Yzg1OTljNmE0NTkifQ%3D%3D&amp;signature=133530b3691e7155ecdb3220f1644408eb8ba211db79ec63dd26fa5de50f0c0a</image>
+    <start>10:30AM</start>
+    <finish>11:00AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
@@ -295,69 +265,69 @@
     <id>RtpAcores.pt</id>
     <title>Informa??o N?o Disponibilizada Pelo Canal</title>
     <desc></desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik9vTndXUXVKZjhjMjlmS1U0UThkcXc9PSIsInZhbHVlIjoiNVlrNlMxR0JzXC9BZ0JPWmdrRXhabm9wZTRCb0pUTXZOeVFVbTNHbjlieTJqVmcyczlUSHB2TlBxRXdNNlVodTdOczdRVE51ck5WRDdLSHRFSWNIMmJHbitKd1h4NlwvT3N3aXducTh6UVBXUW1MRGV4UFI5ZmRPNGtvaTl3c0dBdVZFbm9zR0FrVzJtSUdZRmo0VWl6OWdhcUpwdlI0RkJqOU5mYkNURWFNZ1JGMStTbkJKS24zcGd0MkJIOGFxYllwdjZCdnFoR0RKNVR6Q0phSjZOYlhyZk1rT3dZTHhxRnpPXC9ISlRhYlcyZUMzRVwvWDdEdjgwS3hFaGp5dUpGQWciLCJtYWMiOiI4YjVhMWIxZmNjZmRlMTRiMzkwZDhjNzEwYWE4OTI5NDQwMWQ2Mzk3MGVhYmEyMGI0MWRkMDdhNzhhNjc4MDc4In0%3D&amp;signature=578f9492730ba4c6c1c9c2e77a76aa70437cee4f2f1e581beafe9cc36fbb2402</image>
-    <start>08:30PM</start>
-    <finish>02:30AM</finish>
-    <date>05 December 2026</date>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlVPOHdVcDhpTm5ibnU3bGlScjlHalE9PSIsInZhbHVlIjoiV1o0RUlZT3F0bXdPVnI0UnNzdytQRHRtV2FaXC9SNlhnNzlzZGFGaXB1a3F5b09PQVwvNVZzQUNOWUxKbjVrNHlFYW03Q1dCWncxdXJOXC9nbUMwVFZ3R0l5N05RVjNxaWFKdFJEbWZVUnFEQkR1TWE1bnloZ1oxTUtETWdiSFR4VHpOQWtJczB0WDVubmQyeUJ2aVJzRTJJVVVHQ3FOOER3S2N0RzR1YVZod2xMTmhRNE5YSFVhQmRtbk9ZY0lacTJsVkZSanZPc3VVUEpGaktRY1NuUUNuZkhoZ3NGWHFYOEZQNTM3QVZja0IyWHZZY1diOVJtN1ExSFlDSys3K1wvYWgiLCJtYWMiOiI1MGIxYzFkNDhjY2VkYTUzNDg4YTRkNTAyNmFjYzE2NDhhZTljNTc4MWMyNDU5NTdlZjlkMGQ4ZDQxNmFhMDUzIn0%3D&amp;signature=e8a271c24f290aaf574d52b83e1bb96f2da5c86a3f2e19a1c506a86c5ebddcd6</image>
+    <start>08:30AM</start>
+    <finish>02:30PM</finish>
+    <date>06 December 2026</date>
   </channel>
   <channel>
     <name>Rtp África PT</name>
     <id>RtpAfrica.pt</id>
-    <title>Em Casa dAm?lia: Dia Mundial do Fado - Especial Assembleia da Rep?blica</title>
-    <desc>\"Em Casa d'Am?lia\" comemora o anivers?rio da eleva??o do Fado a Patrim?nio Cultural Imaterial da Humanidade. Gravado na Assembleia da Rep?blica, este programa especial re?ne vozes ic?nicas como Rodrigo, Ricardo Ribeiro e Katia Guerreiro, acompanhadas por Lu?s Guerreiro e Francisco Gaspar. Entre m?sica e testemunhos, a emiss?o honra o percurso e o legado do Fado, celebrando o seu reconhecimento internacional.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InllRHVlNWlxTkUrUlVLcjFwV3pYTVE9PSIsInZhbHVlIjoiUWhzNCtHR0Y1cE05d3dXSTNyYmJ1M3JVRndMNkJnSUJvWUFSM1FlUmQ1NDRQYSt0RXFsbG5jM0h2eUNTVU5JbVJMMm1NMFljczcwMUoyVUp1VEM2TWhLckRSSFIyOWUxZlZsancycVVZellaenQ2aVFcL1wvRUxxekxiaXhkUWtmcWJBaWU3UjdBSVVcL3VWYlBtU3BBZEFTTXd1WE43cUVxWGVZSEcxNlFjWWZMV2FWYk5Fakt1UlI4TkNjVU1aYTFHdlZsSEUrRVR1OEtPa0lLQWs0U1ZoUFwvRnhKXC92a0J4U0FFaVUxd05va1g2RVFFSkVnRUprSmRKa0dkcFwvcGRIZiIsIm1hYyI6ImM3ZTA1ZDEwOTE5ODViMzZiNjRjNDc3ODhhNGQ2MTlkZDJlMjlkNDEwMTg3YjU2MTEzYWViM2QzNmU5MDRjYjMifQ%3D%3D&amp;signature=a8ab53cb4a4ad94a98d9c4beea34f090dd183b534ad5c14c70f138845ac473fa</image>
-    <start>01:01AM</start>
-    <finish>02:45AM</finish>
+    <title>Eucaristia Dominical</title>
+    <desc>A celebra??o dominical do Dia e da Eucaristia do Senhor est? no centro da vida da Igreja Cat?lica.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImhxV2lkbW1QWVlHS0lSNjcxaVIwTlE9PSIsInZhbHVlIjoiUGNGRUVtbFZabHZOTHpsVmlyTGF4YjFFMk1MV2tES0FJajFRNFBqUGkxOXM5NDlMT2p1Z01XdU1UWXFtbmxZWGVvbVwveWVneXRnRFFUVnVpc05XNDdjZnpPa3R0OTdcL1VZWE1LMEJqbVg2TWNuNVBZU3U2eWtXYzNlSUNuRVhYTXJPbTF4cHFcL2dQXC9FdFBxdmwxRGJLMDY3TVlEaGN0eFE4bFY1anlidHBERWFvWm8yNlwvUm9JbCttdkZ5cnY0YXhKYkpXRVwvZzdWVW5IWitUTmdpS3ArS2QwQ29xYzU5Rk56XC9jRG0zbWk2a2x4UFpBUVRGbCt5d1lmb1ZUbU93b2MiLCJtYWMiOiJlMWZjNWZkYjI4OTYzNzg3NzVhZTY4MDhhY2Q2MGFmMGQ0OWQ3OTU3MDFhMzU5YmMwN2Y4Yzc1YjUwYTgzYTc0In0%3D&amp;signature=758c456c1910e886642bd1b04b7eef57563745f6983e77484263c70e59f933b0</image>
+    <start>10:30AM</start>
+    <finish>11:30AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>Rtp Madeira PT</name>
     <id>RtpMadeira.pt</id>
-    <title>RTP Not?cias (RTP Madeira)</title>
-    <desc></desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IndUUWZxZ3VRWjE5TmkwVGJ2SDBPelE9PSIsInZhbHVlIjoiV3hJbmNuUm9SZVExYm1veEZpWVdlSFVhakcwUWc3K2VJODVZRnVJT1ZsbmZoUUxDaHRtTkxVTXN3enJGRk5YcFM3REUxNTAwUEhiXC9pRGx2TlNvTkFLQUxoeUZCT0R4VTZkYXkreWpET045RTFYeUtVZmdPSHJRRGJnWXlrXC8rWTcxbFpuT2lhNWNkTWxhT29aNDhpSGQzN1ZlSmJJYUJpdVBKcm1lcHo4Rkd0QWNJVVwvR3FtVTZkTmhrMU5nbmsrRTlNczBocVFHOXdiamNwQk9RdDc0M1JRbCtrOFwvZkZ6XC9nTW9rcGVuc0JcL0VxUnNRR2hmbzFGcmVUTWhKOUx1eiIsIm1hYyI6ImM0ZDEzYzcxYWYyZjgzYTViODg5MTc4NTBmNDEwYzM1MjJkNmU5MjM4NGRmMmE3Y2RkNDA4NjY5OGQzNDZiZGMifQ%3D%3D&amp;signature=345f69ad3f3825a39a0dcbc08fa64111063eb246171d207e856d44952efed9fa</image>
-    <start>12:15AM</start>
-    <finish>06:30AM</finish>
+    <title>Eucaristia Dominical</title>
+    <desc>A celebra??o dominical do Dia e da Eucaristia do Senhor est? no centro da vida da Igreja Cat?lica.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkZcL3ZKS3lTanNHTVB1Z3FERXQyUUhRPT0iLCJ2YWx1ZSI6ImRNYmJ3WXhcL0hBYVBpQWVlQ1V0WlAwMDhMZTVMVTNBOXFQQklOTXljeCs5bkJxZXJsR2Rvd0U4TW90Z0JlNUNmamI3VjNQUTc1cE5KQlptNzB5dG03WGg2SDJzRjZMTmVsdTJyaDcrbHVtOXRsaVAyQmhpXC95eG5tU1BUZENTbExHOUExRjlGcnpSTlJTUjRNbmh6VWpodDdGN2NFZnhjVjNETUp1K0Y4NjIyaDFLZFVLcnBzK1FuZUpvMktjcm0zMXBjekx4SFNtSCt1T1cyOTdyRElucjVaMGg4bGp1QVpManlIaTd5ZVBUajJPSlwvUlQzR0hMRGoyNkQxTW5uUTIiLCJtYWMiOiIyYzU4NTcxMTljNzExZDhjNWJiZGEyMWU2ODI3OGYwZTI2ODA1NmYxNTg4MTIyZWNjOTIxYTc4N2E3Y2ViNTNiIn0%3D&amp;signature=b8c811b28dc8a7c365c85d111bd05418498bb084d4eb8092bb1b8716d8f84bfa</image>
+    <start>10:30AM</start>
+    <finish>11:30AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>S4C UK</name>
     <id>S4C.uk</id>
-    <title>..programmes start at 6.00am</title>
-    <desc>programmes start at 6.00am.</desc>
-    <image>https://commons.wikimedia.org/wiki/File:Image_not_available.png</image>
-    <start>01:05AM</start>
-    <finish>06:00AM</finish>
+    <title>Madagascar</title>
+    <desc>Hynt a helynt pedwar anifail anwesog sy'n dianc o'r sw gyda chymorth anfwriadol pedwar pengwin dyfeisgar. Four spoiled animals escape from the zoo with the help of four fugitive penguins.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjJXM2plQ3lXa2tDN0NMcGlDTGw5elE9PSIsInZhbHVlIjoic2gwdkdqWG11bmpEZW5Bejh4TkFBK1hVOGl2bE5CYjIzUHRONkJET2txMzhJblFtdXZtWXRockE5WUhxNXhHbWRUQkNreXd4UVA3cHRUTSs4S2h3Y3ZwR1FFWHNVRE1FSjBmRTkrbnFJelQ4Z1FXbVRZZFNEYXlDSExSXC9lTmJBQlRQME9wbVdxcXpEV3RyK1A5aG85dz09IiwibWFjIjoiYWI3YzhlYzUzNmUxMDNiZDgyZmUxMDQzNDYwNzkyNDk2YTZjYzZmN2NlNDVmZjUyZDBmZmM3ODA2NTk3M2JlOSJ9&amp;signature=8666d50670d144b53ca9a8d9ab476f5ad691a1b6e7924b2bb36e3fa6e4edc115</image>
+    <start>10:30AM</start>
+    <finish>11:55AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>Sky News UK</name>
     <id>SkyNews.uk</id>
-    <title>Sky News</title>
-    <desc>A round up of all the latest news from the UK and around the world.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkdGb0FUcEVhdGRTVnhxVGd1MXJvTkE9PSIsInZhbHVlIjoiTDRDOGppYlwvQkVXU1ZhSjFiMlM3cndLZjR1dnFjeWxRTUZ5cmwxajUyQkV1Z3pBZGV1bDNkVWtxb1NNOEN5MTk1dngzd3FsaVJuNkFIQys3VER2WTFLdUo4Ukp6b01UQjNOTlhhSzNCN0p5VXk5UzB4emtUWHpvRTFjZms1c05cL25teGFTSzdLb1FZU2lCd1psejRUa0E9PSIsIm1hYyI6IjFjM2NmY2ViYjFhMzBjOWM5ZDZlYzkzNTdmYzUwN2I5N2Y4ZDJhZDkwNDhkNDg0NGNjMzUyNjk5NTIyNTRiNDIifQ%3D%3D&amp;signature=d7be8b262b9316bac3186f609833fce3cb76c5e0601b79021b35ba5f2d0b6a53</image>
-    <start>02:00AM</start>
-    <finish>03:00AM</finish>
+    <title>Sky News Today With Matt Barbet</title>
+    <desc>Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJobCtCRDdKenJMejlUVXdnY2NHT0E9PSIsInZhbHVlIjoiOVhUUEVuSk9Yd1FDYlEyVE5GOEhPd3paYlk0dkpJK2JGaTRDQmJ1bjhvTFl2T2E5VDI4QkVtS294dkxHOWRsYko1Y080Y09sYnRlTnBnNDZDT29yV1RrSHZmUE9cL0lCa3RUU0NQM0o2OWlYSE5YdFBtZFEyNzl5WU1VWlFhM2RLVWNnRVN4dUtvaHhBTDFtZnVjSVBTUT09IiwibWFjIjoiMjFiM2Y4MTIzZjMyZjc2MTBhMzA4MmI0MTIxOWZhZGJmZDIwN2FmZTMxOGFlMzQxNTVjNjNkYmEzZWIyNTkxMyJ9&amp;signature=4eb2231906652e02ffc6faf3a8323b98de5bcf958eea060809b4bca527b35d95</image>
+    <start>10:30AM</start>
+    <finish>11:00AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>TF 1 FR</name>
     <id>TF1.fr</id>
-    <title>Programmes de nuit - TF1</title>
-    <desc>Programmes de nuit.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InFwQzZ2RktlZlJYVTV5STBFQ2lLQUE9PSIsInZhbHVlIjoiUnIxS0x6WFZXZ0Y4alMxOWN1S0tQOE9nUDBMRzdhYzMyOGdkcHdVUnJpalhJMm9vUk9SUllCU29mdDQwdzloS2UxSlVWUG0wTFhDc295WHhBazc4ZzR0ekhpbjNpamdzc2lFVlE3MGF1UDRqVm5ndTVvcUE2QXhGc09wM1wvQjg5IiwibWFjIjoiZWFkZWJjZDk5OTgzOTk1N2U4MmY4YjhiMjU5N2ZhMTRhOTYwMGEyNDRlZmM3NjIzZThjMGY0Y2U5MDExZTJlYyJ9&amp;signature=c32a471afd75cab0ac92f3a7b3be24ac79dea919a0e81f8f2ca33d720331b1f4</image>
-    <start>11:45PM</start>
-    <finish>04:50AM</finish>
-    <date>05 December 2026</date>
+    <title>Live: T?l?foot</title>
+    <desc>Les derni?res actualit?s foot du week-end et de la semaine, d?crypt?es ? travers les informations de la r?daction et l'expertise des consultants, une grande interview hebdomadaire ou encore des duplex avec les acteurs footballistiques du moment.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkhURk5SWENTWlZ5MndLTzRWM2lhcVE9PSIsInZhbHVlIjoiVzdTM2FRSE01MUpoY3Ayd290c29abmJQSmNFcjRtK2orWkZoWStCRytTT2d4OTFxajl5SCtiakdhODZqYkFTRmRhRVwvSUVRWGFLK1BsQzBSU2RGaHFPK2E2RlVHeVZCRHg5RDdleklnYno0a2VwTHZHRER6M2wwTWlzd0J4VXlMIiwibWFjIjoiMjczYmFiZThhMDIwYTc1NTk5NzFkY2I0YTNjNzRiYTE1Y2Y5ODg4MGYzMTJjYzg1NmNkZWIwMzlkMmFhNmJlMiJ9&amp;signature=6c6d89c05190bb7a4b1822198a528322f9c2f60f0f2577034526e070d38aa8d3</image>
+    <start>09:50AM</start>
+    <finish>10:50AM</finish>
+    <date>06 December 2026</date>
   </channel>
   <channel>
     <name>TG4 IE</name>
     <id>TG4.ie</id>
-    <title>Nuacht TG4</title>
-    <desc>M?rimeachta? an lae ? Aonad Nuachta TG4.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InFCNkUxbVVLZjg5VjJDajFENXZFUHc9PSIsInZhbHVlIjoiNjdwUTBSc1Y5WGhlcWdVVEdZV1RrNDVzQVlvNzJlZzM1cHJNYm41YWszbnlHVTZUakJ2ZkNmbU9nVlhrZXhnaW85UnNQdEhnOTdtZ0d4dHdjQmZkZUlyUHVjTDMyYnpVbWc3OVVXXC9qbXkyU25KZFwvQ3NJV0lURDB0N1dOVjNmcmgwWnEwOFV3UWM0bzBFTXc4Vk5UV2c9PSIsIm1hYyI6ImZiYWEyYTU4ZjVjYTk1NmY1MDk5NzRhMDZkYjE4MTA1MDdhZmEwMmQ3ZTE4MTM3Mjk5NjNmNTY5MzhlYjFmYmMifQ%3D%3D&amp;signature=a3f07cc6c3588eb91c64cfbc2c945872841f730fbf8e7c5bff42206f6d270852</image>
-    <start>02:00AM</start>
-    <finish>02:15AM</finish>
+    <title>Timpeall na T?re</title>
+    <desc>Achoimre ar chuid de mh?rsc?alta na seachtaine mar a craoladh ar Nuacht TG4.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImpKSXJCZXpzUmZzS0hYcERTd1dOeGc9PSIsInZhbHVlIjoiQkdCZ0IyZDJKQ2NSUEJObVNYWWtkaDRYUUZFbnBhU2xjcnphRjBtdTBSdHlVNlRxd1BFTWFRVjF4VGZPRmZcL2gwaWc1R3ZZRE1vNkVPNTQ5dGpBcStQTldSWTVCN0h3ZCtzNjREZEdmTW1JSHF5QVc1aFo2U0drbW9GQVwvQzQrdzU0WktmS1wvU2EyK0M1UmYrbzA0N29nPT0iLCJtYWMiOiJjNzg4MDJkMGM1MWUwZTQ0NmQxNTIwN2M0ZjI0ZGFhN2MxMTU2Mzc5NDAxMTZkMmRhMWQ3OWUzYjc1N2M4NjY0In0%3D&amp;signature=322d189aa5024cbdf2dc218a6e2edd12507cda0366adec52e845ef34b5447f9b</image>
+    <start>10:15AM</start>
+    <finish>10:45AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
@@ -373,31 +343,31 @@
   <channel>
     <name>TV 5 Monde F-Be-Ch Fr</name>
     <id>TV5Monde.fr</id>
-    <title>TV5Monde, le journal Afrique</title>
-    <desc>Reportages, chroniques, invit?s : l'actualit? africaine ? destination de l'Afrique francophone au quotidien pr?sent?e par Nidhya Paliakara et Dominique Tchimbakala.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjhQZHdiMHR0ZnhqRFAyXC91cmhHcVBRPT0iLCJ2YWx1ZSI6IjRNeUdSYUhHYnV2TE95UGM0cVZcL0oyaTEyMytwV2Y3MEFOc1wvUEUzZ2dGOER2NjJaejBEeVplQTZJeFROSHlRWDFMVE56ckpob3RyOWJWWkhTNFdVb0l3SnFyY2dUSHpTblhhQXRGRmZWVTJTdkRzOXVOQ2lFN2NOU0lvOFZWeG0iLCJtYWMiOiIyN2MwZjJjMmRmNGNkY2U5ZWY3ODI4NGMyYTlmZWIwNzMwNjczYzE3M2U0NjNmZWY2ODE2Nzc4NTk2M2EyZGFlIn0%3D&amp;signature=64f6296c74d011fe2433a9ed1cfe5592610fe825189c01c3978c880f7585a57b</image>
-    <start>02:10AM</start>
-    <finish>02:38AM</finish>
+    <title>?chapp?es belles</title>
+    <desc>Le Maroc, deuxi?me destination touristique d'Afrique, ne cesse de s'illustrer par sa gastronomie. En juillet 2024, elle a ?t? d?sign?e comme la meilleure au monde lors d'un vote r?alis? par une plateforme qui compte plus de 40 millions d'abonn?s.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Iml6V1MyZWcrbnJscFZiME1WUU1YUmc9PSIsInZhbHVlIjoiTEZIK1Z5NkxBc1wvSlBCRmVQT0J1QTBEQ041WmcyK1NTSzV2TmhwbVpGbFwvQ0NLZHpsNDdWdVNkVkljQ0Z5UVdoQXFEUmJYU1Z2YjlQaFRsVHExUkozQldRVEwwVnp3dUJqMVwvampiYVBHUit4VGRjbklpSms0bTI3a0NaRTByWXIiLCJtYWMiOiI1MTQ0YTMzZTZiNTlmNWFjODJmYjQzZWE0ZDgzYjRkNDY0ZTE3NWM5MWQwMDcwYWM5NDUxOWFjZTlhOGE1NjZiIn0%3D&amp;signature=9dcd9c919373649764ca95e0ea0156c80b9ff6a755edb4f62990e74736953081</image>
+    <start>09:30AM</start>
+    <finish>11:06AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>Together TV UK</name>
     <id>TogetherTV.uk</id>
-    <title>Les Patterson Saves The World</title>
-    <desc>A drunk diplomat and Dame Edna Everage team up to thwart a coup in the Middle East and stop a bioterror attack. Dame Edna Everage stars, possums.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkZLQm1JMDNFVnVmT3JiSjczU1JZTmc9PSIsInZhbHVlIjoiQnNcL0Y2ekVuV01maUtJdjVUREZ3MzdZZ2NJaUxrYUtDWk4xRjlOYjVnTVZ2aUlBaWRDT0NGQStnZlV5UDF1Ujl0UHNZM3dEamw4YUJBQkNtWUxxNWRHWWU1SWtWVXhzc3kzVGpWbVRtOFRqU2lWZGFwZG5hMW1ubG03SGRMb283ODlLUHpRWGxcLzltXC83OFwvdEZHZytxQT09IiwibWFjIjoiNjgwZTFkNzg2OGNhNGMyMGJhZDUwZDM0MzAyMjg4Zjg2ZWI5NzVjODRlODM2ZjA1NzU0NTc0M2ZkNzA3NTJhYSJ9&amp;signature=03d596cc3dcf46318579b724713ca13b22a9c32351d07b3830e9f28d71fc9e9a</image>
-    <start>01:45AM</start>
-    <finish>03:30AM</finish>
+    <title>Teleshopping</title>
+    <desc>Teleshopping programming bringing you a selection of innovative products.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjZqdzhJQTh2eHIwekpOYlBpQ1BoOGc9PSIsInZhbHVlIjoieEhwTmQxZytzQkJERGlxUU5RUGh6RGZwZXZYcEY2d2dLYVRnaW9MVW0zRzNcLzlzYnRpOTJqQ2VYWmc1QjJyWnd6ak9OQ1ZzVSs3Nm9GeWtKSTZuNTNqb01hcW1aY1dTZU1va3l4OFd3bUpvcmRlZzNXcTZGYXFyOXVVb3JwOFNTIiwibWFjIjoiYjJmZjBkMzZjMDNjYjdmZGVkMGI1YThjZTA5NGViMzlmNTA1NjE2ZDI4MjgwMGE1YTQxNTFjMjRhZTA4OTQwOSJ9&amp;signature=f43ca89e9edc64db0277fa4a8d342993449de362c1fea72da801039700921df0</image>
+    <start>10:30AM</start>
+    <finish>11:00AM</finish>
     <date>06 December 2026</date>
   </channel>
   <channel>
     <name>Vosges TV Fr</name>
     <id>ViaVosges.fr</id>
-    <title>L?HEBDO ? LE GRAND JOURNAL DES TERRITOIRES - M?T?O - UNE SEMAINE DANS LE GRAND EST - ECO R?GIONS - LA TERRE VUE DU SPORT ? M?DITATION ? P?TIT CAB - LES TOQUES DU SUD - AGIR POUR DEMAIN ? UN DERNIER REGARD</title>
-    <desc>Le magazine d'information de l'agglom?ration spinalienne.</desc>
-    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkhDS05sTHVwNjJBM29RMmNtRGdKTVE9PSIsInZhbHVlIjoiK2VOaDk1XC85S3hPek9ZVXNybnBQRWpNcXhIN3ZDTlFKa1I0K1NsZStZcEEzbDdvXC9tYTBtN2RZMWo5MzVWNUgyWGNaeXdSZGtLQ0M0S2lXY3hqeXpoRDNyRENqSUF5YktzcjhPRlZmcGFMdnYyZlphTnExVmh3anVkUUZwVGJYTCIsIm1hYyI6IjNlYmJhZTRmNmE4OWQ5N2IxOTBmNmQzYTBhNmNmZjVlNDU4ZmFhYjUxY2E3YmZkNzhkNDIzNDhlN2FjMDU5ZmMifQ%3D%3D&amp;signature=3f27908ed4356150b5863dc699582571cdc52eb184116391e60e349c544b649b</image>
-    <start>01:35AM</start>
-    <finish>07:15AM</finish>
+    <title>LA VIE EN VOSGES</title>
+    <desc>L'initiative au coeur de notre d?partement, regard de deux invit?s qui incarnent les Vosges.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjJQQ1JRVE1wMnNGb0xMSlZaSkF4bkE9PSIsInZhbHVlIjoiVzVLdVpwT25STEJ1XC9cL0Z6Wm1hUER5WGYwN09qNGNQSUsxYklWamI3cXpTSzhlbWpLcjJpRCtva2NNTTNIMUVRVDI3ZVhGdVplOU4xWld2a1F1cXZSb1RKN0NjMzlGNm9pZVNITlVHTFBsaEI4cFVxWVoyYlpuUERPU0FZMHZaOSIsIm1hYyI6IjE5NWJkYmI0NTBmZjM3MmU5NDg3ZmZmNWJmM2RiMGNmYWVhZjJlYjM3YjRhODc0MWU3MzI5ODQ3ZTdiNWVkODAifQ%3D%3D&amp;signature=a52b3fdf83a69cea0b66b5436490a05ae4fffacd21db22c2cd54f002b98b0f65</image>
+    <start>10:15AM</start>
+    <finish>10:45AM</finish>
     <date>06 December 2026</date>
   </channel>
 </tv>
