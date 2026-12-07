@@ -1,2 +1,1233 @@
 <?xml version="1.0" ?>
-<tv/>
+<tv>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Mornings</title>
+    <desc>Stay in the know with what's happening this morning. ABC News brings you up-to-the-minute news to fuel your daily conversations so you can stay connected and follow the discussion across the day. Presented by Fauziah Ibrahim.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik96XC8yd2wwNmVMNVgyazNxVVRoSTB3PT0iLCJ2YWx1ZSI6IlpkSVdrT3IyZUo4UHQwNkw5bVdjU24zOU5JbzhRSG9LWVl5OTdPeWJ0OFFWb3NKdDNRUG0wSElVck5wWmVpNFhsYjdZcHRIWXBlbVZ4akJiS2ZuSW8yWGJlaVZFWHZnN3E1MTJyS0VPbUtDZURHWFpXRmtBeHFOOFU4T3JUM2dUVlREeDZsUlpiY0dMUlcrTzlxWmRqQVNQZ1V5aXpxbWNTMEZPc0hvRTNTND0iLCJtYWMiOiIyNzlkMzQ4NzQyODczNmQxNDBmOTBjMWVkYTc0NjkzOTc0YWYxNGUzYTRhNDgwODI1ZjA0ZmQ2ZTM5Nzg3NGU4In0%3D&amp;signature=911bd62ba8d4378a73fa2b3bdc71724d24ca38175b8895b94f04ee8b84917ee7</image>
+    <start>10:00PM</start>
+    <finish>01:00AM</finish>
+    <date>07 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News At Noon</title>
+    <desc>The leading news at lunchtime. Ros Childs brings you the day's top stories and the latest news as it unfolds, with reporters in the community across Australia and around the world reporting on the issues that matter to you.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImZPMkUrUTc1Sm82cUNuRjdrY2s0Ymc9PSIsInZhbHVlIjoiT2pGeW56SzBVdmM3ZFlHZXRaMzBIbEVydG41azZoYlwvZXB1cEcwUmNVaVU2cmRSUFJ1STdLWWtTVmowbXZXaW9rNWFRTmRhZ0Q0ZlRzVGR3RVRTeFFhVTUzdExFeENRelhRcUFGYUErcXZYSmhxRkIyWEoxczlrbVQ0dWxqRjRLbis0aTRUYWtxY2Riem56Q3BLYU4yMmRIVXNvUFVmcVNJM05LVklqRFZ5UT0iLCJtYWMiOiIzZjcxN2QwZDA3NjJlZGQzODJkYTcwZTkwYTlkMGI5NWZhNjRjNmIzNDFkNmE3ZjQyODliMTMxMzg2MWUxYTRlIn0%3D&amp;signature=5e3cdca446f71442ce8a266b6533042dd0077120f796eae647df9281a55d6c5e</image>
+    <start>01:00AM</start>
+    <finish>02:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Day</title>
+    <desc>The home of breaking news, rolling coverage and live updates on the day's top stories. Stay in the know throughout the afternoon as Melissa Mackay brings you the latest news and analysis from reporters and guests.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjNuZ1pWK1l3UzFJaXZQaWtzQURJK0E9PSIsInZhbHVlIjoiUEtZalpjcXZjTnNmcWQ3b2k1VWVjUnJJSmdjbTJUTzBVTll3bGt1MlplZDNXUUplUEpHRzBlbjdRYmVxZG5KN2g1OWZrUWZRYU9tbVRqdEE5VTV0eDBlRlhUNjBMS2doTVI2NDVwQTlyVkVcLzlobmpCcGxlV2FEd1Nxa3RqV0RnTWVxM3oxNGVUaFZocUFwSmFcL1JleUVBU1ZcLys2WVZscFhWYlJLa3Vrcjc0PSIsIm1hYyI6ImFmMDNlM2E4MDk0YjM0ZWM4MzAwMTU0ZWQ0MzkzYjAzYWJmYjgxODcyYTI5OTg5OGU0MWZiODJhYWI2MWYzZTcifQ%3D%3D&amp;signature=4c46d7fa3efd0965f5f3543fbfe2252fe85ada5ec320ff6febc51c3dd2f263f6</image>
+    <start>02:00AM</start>
+    <finish>03:28AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Live: Interest Rate Decision</title>
+    <desc>The Reserve Bank hiked interest rates in November, the fifth rise this year taking the cash rate to an 18-year high. Melissa Mackay, Alicia Barry and David Taylor bring you analysis after the final RBA decision in 2026.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Im96eEp4WVdJTWlobzQ1YXZXUVwvTXVnPT0iLCJ2YWx1ZSI6Im44ZWVadWZxUFgrbm5wOWxGMGNWS3hHbEJJaFUyTHBHSitjbEIxbHc1aGdMWlNBRFo3NWpZNWNJd1RTNEs3cm1iT2FJMndcL1M4NDBnN2RTK0V4TXVjZ3NpZGowTVhFczd1aU13RnMyMnpwZU1pMVV0T3pWdTNDUjdNXC9RR2FBbllsZ1EwNEFPUjFxU21OWTF3dmxPNnRJMXpPWllKRlBYM2kwdDl3MTdxZXp3PSIsIm1hYyI6ImQyMGMyMzk2MTE4ZjQ3MjhhZGEzN2ZmMTI0N2Y3MmY2YTM2OTNiYzZkMDk4MDJjZjU2OTA0MmI1N2U4NTZmZmIifQ%3D%3D&amp;signature=16efbc2a969812be2953b4274c36f02e547ceb23d5b35a9e097e3ba67c17a130</image>
+    <start>03:28AM</start>
+    <finish>04:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Afternoons</title>
+    <desc>Live across Australia, Melissa Mackay brings you the latest from ABC News including the day's top stories and RBA Governor Michele Bullock's media conference after the decision on interest rates.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkZmZnVGNTR5eXg2RStYV0M2Zm9mZ0E9PSIsInZhbHVlIjoiTFlvVGptK3ZWVkZxOGFIZUZkcnUyR2RtNnlYa0c1b29LbGorKzM1ZFl1V2JVQjhjR0RPb0VpakdoUGpYaHcwTEZvdm94eFlMQlZNMkY0c2lMN1FTUEhFMkRGcVNKNjlvSGhOak5qTzFJclBrRVVsbE9OZHBXM1wvcGFcL2ZcL2NsQnRrNFNBNHBBSFFnQWZodk9UOExkRnNwVnRkOGtzSklVbW4yWncxNHRCd0Q0PSIsIm1hYyI6ImQ0YmMwNzdmZjIyNzI3NWUwZWFmZmNjYjZiMDgzNTBmM2RkZTRjNDhiNWM3ZGQ5ZmUyZDNlYmZkNjYyMjFlMmIifQ%3D%3D&amp;signature=6a888176f30bd32cccb3abf6763831d20b15cfa14f480e21a4fe9c4691a82be5</image>
+    <start>04:00AM</start>
+    <finish>05:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Afternoon Briefing</title>
+    <desc>After the Reserve Bank's final interest rate decision for 2026, Patricia Karvelas brings you the latest in politics, national and global affairs, speaking with politicians, economists and guests on the issues making news.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Imk4R2EreG5DOGJNZjA3RlVcLzNSdmZRPT0iLCJ2YWx1ZSI6InhrZEZDUUw3RmdXTllLY1RcL3hTNUZYYjQ1eHN2dmhIMkhqSldhVzJ3cUZsUWlUTUFoOVJOS1ZZOU44Sll3bWZaTTFJdUp1REp5ODVocXFtTjZhWVpCbHFcLzB4bklTcVh4clkxdmU5VUdDajlhYllPbDVQWjNCMUpEU0VcL1VcLytcL1JwQm5tdXQ1TXNcL2xaWFJ3SHI1UGV1dEF5OEVRZnM5MTR3b0tNUDVvTVp6ND0iLCJtYWMiOiI5ZmRhZTQxNjVlMmQ3OTA3OGI1N2UxNTM5MDAzZTY1ZjEwYzkzYTE2ZWNkMjg2ZDA4ZmY5OTZmZDhmY2FhYjZlIn0%3D&amp;signature=313a65a3cdcdaf95ed2f5f1a03d7c3a1f2ae61fc508b506116ad1e37e76403ac</image>
+    <start>05:00AM</start>
+    <finish>06:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News With Joe O'Brien</title>
+    <desc>Joe O'Brien brings you a comprehensive summary of the day's events, with the latest breaking news, in depth coverage of the top stories, live crosses, interviews and explainers to bring you up to speed on what's going on.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjJZajRIaWJIblwvTERXTzFwMXhra09BPT0iLCJ2YWx1ZSI6IkFRZG95XC9SdG5pMjJicFh1UkxJYmpYeG84bjlHR25zYUpheVdielhYSXdIVlp0czd2cEtHcXpEYlRzNHYwalFzbnpNR2NcLzR2d2h2UEhHY0czaWpaRFJcLzlpZzZvaVNGclFlRFlmSnhpNlVlSHQ5ck13M2pyRis5eUNIQSt6MTA5NUcySHFcL2l6c2xmNXFVNmQ4c2h3SHdtTFNFYkFDMHhjZ0pNMk5cL0c4OFJzPSIsIm1hYyI6Ijc4MzVlZmY4ZTE2OThhOTdiMzA3ZDA5OGVmOTc5MWU1YTgyYmFlYTg3MWZiMTdmY2Y0NTRlNjQ0ODNiY2I5ZDUifQ%3D%3D&amp;signature=7ec1aaf67b9658d0d419d9e71eb67f3aedf8e80c3061d2ff0cc03420a7cb7344</image>
+    <start>06:00AM</start>
+    <finish>07:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Hour</title>
+    <desc>Joe O'Brien presents the day's top stories and the latest news. From your neighbourhood, across Australia and around the globe, ABC News has reporters following the stories that matter so you can stay in the know.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJ2ZWhEejE5cUhOd3l4OVRZaThiRlE9PSIsInZhbHVlIjoibUtHOHRXQVlLM1ArblJsd2ZndVlIV3BSNVwvN1JNYUkxNlFDZGozNEdvamprTTcrNGtaS1BHWVBMXC9OekZGR0NEa3hLNStJT09pWHlneU1zMG1XUUlROEFTR3BvVmRkR1JnUUoxaDJCbEQxcnh6UWI5amNOSWVveVRkakJ2Ymppa2dxbUw0b2R5OTllZHhibTZxWVFacyt1NnFnOHY3YkcrbVZkWmhVdEl6Zkk9IiwibWFjIjoiYzg1YTRmNGVlNmQ2ZGRjNWRlNDRkYmNhMzc0NWRkOGQxNjFjMDU3ODJhYmNkN2QyM2FiZGUxMTM4MTdhMDdjMSJ9&amp;signature=c336d99d056937425f4f2d2100d6c0c61e93a6cef17981538b457bbd0d0f5acb</image>
+    <start>07:00AM</start>
+    <finish>08:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC National News</title>
+    <desc>There's never been a more important time for transparency and trust. ABC News brings you the day's top stories and latest news, with more reporters to tell you what's going on and why it matters. Presented by Joe O'Brien.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImFjelFVd3VWdWxDTVdUSzNKZkxEZUE9PSIsInZhbHVlIjoiRWg3eUpLSFJacUJqaUs1U2htYVlwZll5MVA4ak1NMHFsU0hvdUJWV2hNbm5QZHQ1QjdpVFBqM0NPaGlJeFF3RXE4d2ZcL0owZExUZGVNSjJBVmg3aFA4emtNYjVWamFBVm9jdXlEbStnWGtMZFBcL2E4VEFQRk5tVlNTNDI0dUhxSyIsIm1hYyI6Ijg0MWRjZjA1MzhhNmFkYTM3ZTM0MzhjMWNkMjY5Yzg5NmIxZGYzODg5MmIyN2E2N2VmZGVkMWFkMzEyMzRhMTgifQ%3D%3D&amp;signature=7e6c4e16ba94787b998c1b3d6db43cc720dc8c3761371e2f50b2eae417a9fede</image>
+    <start>08:00AM</start>
+    <finish>08:30AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>7.30</title>
+    <desc>Sarah Ferguson presents Australia's premier daily current affairs program, delivering agenda-setting public affairs journalism and interviews that hold the powerful to account. Plus political analysis from Jacob Greber.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ilc0V1Z5K2xtTDBEczhRTjQ0blFkY1E9PSIsInZhbHVlIjoiY3lTNVdMRjBqT1lUc1wvQlVUc3Zwa2RDbzh0cmxNSVYyaDgwR1R6ZFwvYXJiTkFURU5GWlNCdVFDSm5KdEhUeW5hU2E4amNUeCtpaHdkY0hQTkNtNVJZbEczMU1RZUpidGEyQ3R2THdMVVRPbUtCUWVYRXp1NHBOK29GME0zZzU5KyIsIm1hYyI6ImFiOTg3ZjhkYWYwNGE4MjBmY2QxODNiYWJlZmRiODYyYzdmMmZiYTJhNjE0MDNhZTJlN2M3YzQzMmVmM2NhOWQifQ%3D%3D&amp;signature=d7deb451a5c3a5909bc6005dc7aa06d3af4d9990a7fdccc0f980e15b90bc0c35</image>
+    <start>08:30AM</start>
+    <finish>09:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Tonight</title>
+    <desc>The latest breaking news and a comprehensive roundup of the day's best stories from across Australia's states and regions. With reporters in more places ABC News tells the stories that matter to you. Presented by Yvonne Yong.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ijd3dzZZTlRzMmxsMHR5OTZua2IwZFE9PSIsInZhbHVlIjoiVVpBWnpEVnJ0VDBOSVp0Qkx3TU5RNGc3RTUyTnljWGEyaGxEN2dWcFcyb1EzVXc4QjVIWDN0MFwvb09LQk0xV2c1SXB2b1wvUkwxRzAxanFDZGxXdFUxZWlcL0E5XC9OZXhnWURaSzhudG83RUZKVkNlSXVqbWRCWXBYVWtqa3RTM0pDZWczQUNkK2RVNDJBNzQrT0dwNXphTG5nM2RvTDVEUE5TdkdTMXlzbWhYYz0iLCJtYWMiOiJlMjFmMGIyZDJhMTdiZTc4MDVjNGZiMTA0NGM0NDhhYmM3NzI5YTMxNjAzYTNmYmZmYmE2NTUyMTZmNGU3M2JmIn0%3D&amp;signature=7daf55ed339ed08ba54e1c7cda6f345688e307c95ff3f46dd2ee457c2663d5bd</image>
+    <start>09:00AM</start>
+    <finish>09:45AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The Business</title>
+    <desc>David Taylor brings you the latest in business, finance and economic news including reaction and analysis after today's RBA decision on interest rates and Michele Bullock's economic statement to the media.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IitWNjN3elZZMHRhbnljWEtHQnJBWXc9PSIsInZhbHVlIjoiRE5adndFVndZcTVIRmwrRndEaDQ2ZWNNcEhTVWZKQWhjckhZZWNvQkIrejhcL0dcL0ZEc2J3c3hjQUczWVBtclQzdzYwYXdwUTNoYVFnYjN2WUFHMlo3UW5CSmxvank2QVlRa3BpbTlyWTdoVWpcL3RhcU5vQUtUWHR0Y0llZExMUDBxRFZBM291N0VRWWlMSVZiK1IwRzdYUUlTMThcL1RmdjQxNXllVXNMVGVzYz0iLCJtYWMiOiIxYjY2OGYyYzQyM2VjMTQ4NWYyYjlkZDI5NTBiZjVkNjlkMmM5MDg5OGEyYmQyYmNkYzA1M2ViODkzYmY1N2I4In0%3D&amp;signature=2ccab301e59a08255081cd25e34d9255ba61748ceab826d547a4463cd87a19e7</image>
+    <start>09:45AM</start>
+    <finish>10:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The World</title>
+    <desc>There's never been a more important time to stay in touch with what's happening in our world. Girish Sawlani presents the latest international news from ABC News correspondents as well as interviews with experts and guests.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImQrS0pNNmprUENOZStPZVVXTTR5VVE9PSIsInZhbHVlIjoiYkptNzFZQnlpaGoxMW8xS2pxcTFUOTk4UHpEQk9uR3I5UzZiZ1kxWnUyTmp4cmxnOTZrMldvWGU1VnMxRURNYTE3Z2hsWG5aRlwvczJ4bm5UU1I5TXhxMnBlTzZ5YzJxK1NpMnh5ZnNGdHBRbHdEQThxZWNxUnVHdEFnaFZHVW9MeWxDYVhFMTBrMWo3bUNHTlIwRUIwcUFTbnBhb0pidk9nSVp2dnlNNTAyMD0iLCJtYWMiOiIzMThkMTBhMTRmZDk3ZTQyNjNjM2E5MjQ5MTcxZjMwNGQ0ZWRkMzA4MWQ0YzI1OTU3MDE0YTE2MTg1NGY2ZmM1In0%3D&amp;signature=e9c43d9ba7640c83fb695adeb9d8fca089995c600c06cc12c10e98b437c19920</image>
+    <start>10:00AM</start>
+    <finish>11:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Nightly News</title>
+    <desc>The home of breaking news and in-depth coverage of the big stories from across Australia and around the globe. The ABC's network of reporters cover important stories and all the news you need. Presented by Yvonne Yong.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImhWK1JMTWRTODMzTGdXWkRxNGVXUnc9PSIsInZhbHVlIjoiYUpUbEVyN0xKUFRvU3I5em1KaDBIUnRHbUhWc2IxUDZsSnFHWVcwYzBGdHJtWkZuZ3FmQ0pwXC9mNkl4XC8wTTZ4VFRxdG41U3JFVGFXOTJHaUtlSG5PM2V4XC8reTdTT3EwaVprNUpMWjJma2dLWUpZcmgyUGdTOVFVZlJxYlJneSt5Z2I4S0daZE5RTExvYXgyRVMxQkdhVlwvcXpYRHVrNXh3MkhLOTZjODBrYz0iLCJtYWMiOiI4M2E3OGUzNjJkNTFlZGNkMzFjNGMxMTA4MmFhZWNjMDUzMzYzZDFiYzM3Zjk4NjQzODViOTgzMjgxYTFiOWFlIn0%3D&amp;signature=227d2a16c2b7c54486d88603e5203e304e17965db3306c04fd26bde528d3c10a</image>
+    <start>11:00AM</start>
+    <finish>11:32AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Expanse: Disappearing in the Devil's Triangle</title>
+    <desc>When a full-scale search fails to find a trace of flight VH-MDX, people start asking questions. The answers they piece together will set off spirals that last decades and devastate those left behind.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkRvY0kxNGdWSkpFQlZndUZDQWo5Rmc9PSIsInZhbHVlIjoiSEZuVVdSaDFlOTV6WEFtMysyWXdWXC9NXC9sUWFVUVhLNjlDSFFPUkp3b3lWYkRHRzVWNHZjUHRhS2l6QzhOcHYrdFlrVU41enZ3ZWdzSDYwQ1V6XC9TSkNpS0JqSVN2QVRkV2pXb2FsWVV3UEdiMEVWVTJVSElXRm0rZ0RJWkNcL0lvdkhlZzNQclwvUW1BdUZ0OVgxbTlvcXdvWjd2S0RHTGtvdEp1aE95UERWd0U9IiwibWFjIjoiZjAxZmQ4MDNmYzYwYzkxMzY0ZDI3YmYwZWRjYTUzMzEyZGQzMTNiZjA4YjIxOWZhNjJkZjQ0MTQxYmFhMmY0ZCJ9&amp;signature=98600dde1a25d29eb862bbdf78333fe5e7f285a4b7a4ad800ccb2a0111e61ee6</image>
+    <start>11:32AM</start>
+    <finish>12:00PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Late News</title>
+    <desc>End your day with the latest on the day's top stories. ABC News has reporters across Australia and around the globe to uncover what's happening and why it matters. Presented by Jade Barker in Perth.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlcyUjcrQ0w0WEFcL1wvbjA1VHo5QnJ4Zz09IiwidmFsdWUiOiJ0MDI0RDZ5ZDBUQnlOQ2c0Rzh6ODVjTnNSWkhEam5QRGpjbW9IczcxZTZkUkZMY29yMmVxS0lXY1RtSFdteG8wUEc4cTNjSTUxR3l5N2RJc2h3dzg2djErVk9XbTl2WWRKbDNDekZPXC9QXC9LdkxOejVDbjRldU5URTl5TnJpeEFIbGVRM1ZwVVU1YWNvWExnVUxRcXoxWEVTYVpyQ3hlSGNFR3hCV1hoR3dQdz0iLCJtYWMiOiI1MTk5MjIyMGNiZTBlMDY5MzVkNjM3ZGQ4NDI2ZGJmM2VlMDhjYjQ5MDZiZmVlNTgxYmRlMTE3MTEwYmE4ZTM0In0%3D&amp;signature=b0a24912db06f12cb58a7ff3bfc5b2675e7e74cb783d7559cf92d7d0c073dd74</image>
+    <start>12:00PM</start>
+    <finish>12:29PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>7.30</title>
+    <desc>Sarah Ferguson presents Australia's premier daily current affairs program, delivering agenda-setting public affairs journalism and interviews that hold the powerful to account. Plus political analysis from Jacob Greber.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjNzNk9hM2M4UldabGtIeXorWDNDZGc9PSIsInZhbHVlIjoiRFoxV0pOcFVkUGFMbDRUYzFJTmcwcXFGVXZPU2R0MCt0ZUorOHBuUHgwOXJmMWFOaHpoNk43WWRKcVcwXC9aVHFtVmFCMDNhbnFcLzMza1Bmbk53eHlPSEh6OElXQjdRdmt0VXFkU1Q1MDdLYVBUcmhhZU1JNk9cL001bktMSFVFakQiLCJtYWMiOiJjYjU4YmI5NWE1ZWQ5ZTgxNTRjMjc0ZTY5Y2RhYjFlMzg4NjU3YTI3YWVhNDYwYjM5NmM4NDBlZTE2MTkwMThhIn0%3D&amp;signature=26ab4272088c70dbab341d762755b782d4c9a94f28d8e7b692a9d089cb2110d2</image>
+    <start>12:29PM</start>
+    <finish>01:00PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Late News</title>
+    <desc>Know the latest on the day's top stories, as Jade Barker brings you a comprehensive roundup of the news of the day. ABC News has reporters across Australia and around the globe reporting on the issues that matter to you.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImdmTmtcL011TE50blNmWWJvMTViblwvZz09IiwidmFsdWUiOiJOUmNmSnNFWUU3SWRQV1hqaFwvSGxZdVpDbUhQZUtLQ3dvVFlzUG1OV3FVdllzc2h5TmhcL1Y3QkJ4bjY4NGljMlhxUXdwQ25weWlXcFhVMHRUWGpzTUJ6OHRJTGhxZjVodGFyZUd1d1Rsc2gzQ0NNaWFOQm55alUxMUhWS0dhQjdqa2krVGYxV1ZuZmxqdzlZdWc0VmVkSXV6TDYrNkwzWm9jeUNJbU5ZWEtJUT0iLCJtYWMiOiI0OWEwZjMzMjYzOWUxZmY1MWZjMDAzYzRlMDA5NDQ3ZDg2ZjljN2IyMGVkYjYwYTU2MjJiYTM2ZjZkOTY0NzRjIn0%3D&amp;signature=5e7e92b344f329af4961245e83aeb7329f0fd27a27951d328a5f95a0c4356d09</image>
+    <start>01:00PM</start>
+    <finish>01:28PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Planet America</title>
+    <desc>Chas and John cover the big issues facing Americas including affordability, gas prices, tariffs, AI, data centres, and the economy as Donald Trump prepares to host world leaders for the G20 Summit in Miami. (Final for 2026).</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Im5WZXZUVEZ5NDU5Q0VMdndIeGtZUkE9PSIsInZhbHVlIjoiaWtnVjU3ZmZDUTloNEI0Qk1YVHQ5QjY0Q0tBR3AreWwzR1NEUU50RmZ6RTl5VjQxWnFpdXJnaHBXdGV2ZkM1eWU1ZVRBdnZFOFJcL2ZPR0dEcEVvdFIwTmpnclczZ0xtXC9HUFJwajkwZHVCb1Nwd3llTE45REc0aGdZS1BhY3c1diIsIm1hYyI6ImY3MDQ3NzU2ODM1MDhiNzk5MDI5ZmYyYWUxOGY1OTg3NDUxYjIxNGJlYjE1ODg3MjgzMTQyOTIzNTQ0YjRiNmIifQ%3D%3D&amp;signature=e827141e710c4cc45189ad12066bcae5888da2cd7a9d156e69dbbb1ba11d421f</image>
+    <start>01:28PM</start>
+    <finish>02:00PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Late News</title>
+    <desc>End your day with the latest on the day's top stories. ABC News has reporters across Australia and around the globe to uncover what's happening and why it matters. Presented by Jade Barker in Perth.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjJhS2FuM3dFcXoySWFoYkRoUjdIemc9PSIsInZhbHVlIjoiSDMxOFppd2ZqYmhuNGlKYVVjS2c5V1FUQmsrbm9CZnpmTVZkRUJCWVRmc0NuekxzdUtSSVhvSDAzMW9qRVA1bEMwNEZwTFRTNGRzY2hzeE1BOTRmUWNJU1lMZHdXeEtveEt1OHpvXC93Y0NhWlwvQ2lIRmRESFZzVnVKZG5zWStMcVZzTVwvZTRVWHZ4ZVRFdXA1UE1jZ3VDYlpnQ0FuR3ZOVWJDTjQyT2VUODNFPSIsIm1hYyI6IjdiNjA4NDgwNzUwMDRkZGVkM2IwYTM3YjQxM2RkYWUxNDEwYWM1OGJjNDFjODM3ODcyOWRkOGZlOWQ0ZDU5MTAifQ%3D%3D&amp;signature=02e51102d6fc19166cf697e335e61b0bda1c883c85e51776ff0308607bbd8f59</image>
+    <start>02:00PM</start>
+    <finish>02:15PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The Business</title>
+    <desc>David Taylor brings you the latest in business, finance and economic news including reaction and analysis after today's RBA decision on interest rates and Michele Bullock's economic statement to the media.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Im00VVNYcnF6cXFLV0lKZlczS3ZxUGc9PSIsInZhbHVlIjoicVwvN1d1Q3JZZFV0NGEyd1NHUWErVlc0UEZnV0VPOFpnM1FIczhFeXA0ZFJjaEhwdllMYVFrSGlLYXFIdzhLV2k3U3VrYzhYRnAySnp5TnV3NzZvNTg2Y3htb2dIdlFZaXRpRW0wZW1hcVpIQnFQS1ZFcTRVOW1aRmNrVDJJditWdk1tMlE3NHNFYTVFUDVhR1hlTWxhZzNETnBIWHM3ZVB0Wlk1VVhRYUlUND0iLCJtYWMiOiJhMjg0MDZlZDQzYjhhYzExYTBiOTk4NjUwNzgzMWZlZTdlMDAzM2QwZjMxM2YxYzE3NDViZmNiMGZkMjk3ZWQyIn0%3D&amp;signature=35ae33245bf5a5a265fc6cf9c3c12f16102fccd0fde9de9c4b3ddd1acd134af2</image>
+    <start>02:15PM</start>
+    <finish>02:32PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>If You're Listening</title>
+    <desc>Christmas presents are getting a lot more expensive, and it's partly because Nvidia's CEO Jensen Huang has done AI chip deals that have sent the price of RAM, the memory chips inside every computer and games console, soaring.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InJQXC9PNWluZmcydjZSVEM0c3dsRlZBPT0iLCJ2YWx1ZSI6ImpUb05mVlE5NWlMRURSZHBPRkNGSjN2V0cxXC9hSmw5d1BEZmlHNUljc3ZWTWk3NHUxNVNpbWdEY3hLQVdXWllTNHpJWDNRZjZJWUNqektRbGFmdmIzWlZuVEF6a2NQQ2dQa1RHZm9iY2liUmhsdDR2MTJ5VVdRcnRoeDJ0WjF1cSIsIm1hYyI6Ijk2MDA1OGI1OTkzZmYyY2VmZDgyMDRhYzg2ZGIyNGFlYzM5ZTNkY2M5MGM4NDJhZDcxNjQ0NjM4YmFiN2FiOWEifQ%3D%3D&amp;signature=2f7d2324f1b3a56a43a80c37109216912cb53511b86d8b3065e020e68a446dbe</image>
+    <start>02:32PM</start>
+    <finish>03:00PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>DW News</title>
+    <desc>The latest international news and the day's top stories from a European perspective. Our broadcast partner DW brings you live coverage from Berlin with updated reports and expert analysis on the big global issues and events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImNySnJOTE9FODJyamJnVFpSdDJiQlE9PSIsInZhbHVlIjoiZXhOdjFzcGNQaW9lVTI3TkhIdCtSeWNOK2taeVRUcDkxSXlhNUtmWDBFc1dEY2kzWlVndDFaN3JrTm9yejRCRmlZZnI3R0JYUGEwb1ZXZTFhZUF2ZkVpNGdZU3NkT1J1M3JLSXJhSTZKMFwvMjBVUWcrVVo3N0l6UE94Y0ZhbWd2bWhJV213cU9RNDY2RlpSVituaGxQN1BXQk53RHRBdnpCTUFsdVdLY0ZXWT0iLCJtYWMiOiIwM2ZmMmIwOGYyNjViNjE2MWExYmNlY2JkZDQ1MTYzMDI4YTNiYTBjZWZiN2Q5OGM0NDU5ODQ0YWNmNTY1NWMyIn0%3D&amp;signature=6aa7ca05d3ffdf1d328074adcf747b8ac16343164d37adeef454c609d18d3c75</image>
+    <start>03:00PM</start>
+    <finish>03:29PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>7.30</title>
+    <desc>Sarah Ferguson presents Australia's premier daily current affairs program, delivering agenda-setting public affairs journalism and interviews that hold the powerful to account. Plus political analysis from Jacob Greber.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlNMaHZJSGdsZ2pMZ1lFQ3lPT3BWaUE9PSIsInZhbHVlIjoiRUFkUStCMkVmbFFIMHNiYkRlZU5GMjBZYUVwbVRrbEQ2UlhxQUZUUGwxZGtrYVVSQWNkN0ltYkpqeEhpUWszK0JvRVA5anNiYmMzZ3p6RFlnb0xcL1g0K2lNK1lzRUJpTytGdllWT2g3WkNyNUJNQ09SaERtNENZRXBsRFRKY0pUIiwibWFjIjoiNjRlYmM3OGMzMzViYmI4ZDA5OWI1MWNkNTA0NTU0N2I3YTcxNTM1MTI1MzAwZWE5YTZjMGRiYTg1MDAwNjIyZSJ9&amp;signature=1f9e90e39be9487951f4746c401ef11a0893bbcbdc2c5d5b25894b5f109cf89c</image>
+    <start>03:29PM</start>
+    <finish>04:00PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>DW News</title>
+    <desc>The latest international news and the day's top stories from a European perspective. Our broadcast partner DW brings you live coverage from Berlin with updated reports and expert analysis on the big global issues and events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlpMckRVSDN1TkVtaitLNUhzR3hDRVE9PSIsInZhbHVlIjoidHIwWXMyeTJ3ZDA2dFhZZ1djOVFaUzRQS3h6VEZnT0NnTnhyaGo5TVk2NDdrNzV6SWlcL0JoOFwvbFU2OU4zSUhpV1hhRkZrelNyWlB3SWtSSDRpOGtPK0lRakp2WHNGbVwvM1hOTnNPeWRHb2hWbmdQcmp3VnpZdjd1dGNodFR5WUMrRnJWUjhyc0VSTU9MS3RzaU9YbFRcLytqUXV2VnpNK2pTbmFXbUc4aDNoQT0iLCJtYWMiOiJkZDEwYjhlNjUyYTk5MDcxNWFhZjQzOWIxYzg1MzljODIzMDZlODkyOGRmNmViMGRiOTRiNzk3ODIxODY1NDdlIn0%3D&amp;signature=1b764e5a133942067f47ab675281e5a216d9caca8717202977f06ecfafa2d651</image>
+    <start>04:00PM</start>
+    <finish>04:30PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The World</title>
+    <desc>There's never been a more important time to stay in touch with what's happening in our world. Girish Sawlani presents the latest international news from ABC News correspondents as well as interviews with experts and guests.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Imsxa0JtbWFoTHpyZ2kwWlFndWR6SEE9PSIsInZhbHVlIjoiTkVoYnRDRTlCWVMyU1wvMnJGYis2b0dZUmc4WHF1QWpvenR6RVZpQktodTUwcWdpaUdRdGJtcXp6K0c1Unlnb3FyWlNSSWNXa1BmRXFONFlKZ2xwVUY5UUFOMWIrUmROWEdzWTdIWkF1VDNpblQ2SFdLeDRzSkFkQXp0R2lZVkV2dytUZWdFdldHXC9HVHN6VkhYWmRXbW9jMzN2VmpQOEFySFVOaCtOQ3JGM3M9IiwibWFjIjoiZGYxOTg1NGFmYjQ2NTU3YTJjMmE0M2EzN2QzNmFlNmIzZWNkNzBiNjhlNGQ4M2I4MDkwZGM5NWNkMDUyYjlhZCJ9&amp;signature=b596b865f27a14fef753cd0c2c690e3fc2c7149426b4d40b4f68acda11910309</image>
+    <start>04:30PM</start>
+    <finish>05:29PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>7.30</title>
+    <desc>Sarah Ferguson presents Australia's premier daily current affairs program, delivering agenda-setting public affairs journalism and interviews that hold the powerful to account. Plus political analysis from Jacob Greber.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlFQWnBWMTNCZTdHeFZidlpKUVwvMlh3PT0iLCJ2YWx1ZSI6IkI0eVJ4MU5LWlgxR1lpOFN2N2ZuOUJyM3hyVmxscG5LUUZUTE1XaGd5bEpaNUx5R1RrMmJ0QmVhaTFvWHlXWFhVREhcL0RXUEt1SHh3YzlqRzQzSzR2M2ltYjlZQm82UFRvOXRQcmpWckhOVnlNRFVvNTVRUHZcL0FKYnRpUjU4T3giLCJtYWMiOiJhNjhmMDUxNmVkYjE5NGNjY2FmOTViMGRmYzQ3YWI5MThjMWRiY2YzN2MyMTZhYmIwNjE5YTg2MjMwNDcwNjRkIn0%3D&amp;signature=3dcd35339b1befe8b7ef1a9b0a6a01e757e25c2d189b90aa63bc61ec900b1110</image>
+    <start>05:29PM</start>
+    <finish>06:00PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>DW News</title>
+    <desc>The latest international news and the day's top stories from a European perspective. Our broadcast partner DW brings you live coverage from Berlin with updated reports and expert analysis on the big global issues and events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlU5YkY1TkhxNHNKN2VzM3BOYjB0ZXc9PSIsInZhbHVlIjoiUWlGalRVbHJcL1FabXlHZnJiTThEaE05cWJTY3h2ZFRqMXExKzVrb3JDQ0M5MTU1a2ptZGNYWStsSzBhanpjVHJocER5YlF4MVE1RzBjVEpZM1o1dUdJcUZac2lCaXZBdXp1azM3bkRHd3BYRmJpM3RGMHhBUHlRUkdMSDRiN0pYMjFaOTRnVzFzK1RrYUNScUVmRXVEKzBTQ3dkbjhGb2Vha3ZWUEJvU1wvYjA9IiwibWFjIjoiZGRhZjU0YmVkMzVjY2VkNGExMThmZGU2ZjAxZGNmYmUyMjU3YzNmZTBiYWRkNjdiOGNiNDJmNzEyMTYwZTQxYiJ9&amp;signature=02deff8aa3eea1ebb5d2dae02ee905de5d6f2282702e15162292f2581ca3b14d</image>
+    <start>06:00PM</start>
+    <finish>06:30PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Finding Stars</title>
+    <desc>A poetic documentary exploring our connection to the night sky, its ancient stories, modern mysteries, and unexplained lights told through a philosophical lens shaped by mortality and our place in the universe.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJDdVdqdDF1eGpwb2VxQVdoQXJlWFE9PSIsInZhbHVlIjoiaGVId0dFZDBXN0pSd3gxaVd5cTFRTDRFU3dZWGhVVjlUenZZaEJyWkl1Z09pTTBLbEx5T2ZCdWhJeTRqVWtHdzlLT0QzNDkxTmZBZDQ3YU1oQ09NNVFuSDM2c0FjRWpoTHVld2Y1VUROVHJ1cXNvNVNrVE9JZXU3a3VjeU5BTlJiTXNkYjZNakFnZTZ2aTFpRjhJeDV5b2s2Vjh1aitqeUs4cVhPaDZ1d2FBPSIsIm1hYyI6ImMzNTFlYzg4MDkxYTFjOTAzYWJjMGY3MzkxNjRjZjJmM2I1NWFjZWZjNzYwZTY1NGE3MTVkMDFiY2I2YTJkNjUifQ%3D%3D&amp;signature=a16d0775de770a7dfd7cb7cfc5cfb17f623fd430687c8645a17948a3dde3206a</image>
+    <start>06:30PM</start>
+    <finish>07:00PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>News Breakfast</title>
+    <desc>News Breakfast gives you the morning advantage. James Glenday and Emma Rebellato bring you the latest news, sport with Catherine Murphy and weather with Nate Byrne. Don't just start your day informed, start your day in front.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImxSRTRKNnRkK2RucXFhRTdvOGJRZ2c9PSIsInZhbHVlIjoiMUJsQStjUFpzVUhSb0dQY1Z5M3ZSSDRlSWNRWGZiQjRsYmozdG9DZmhnbEdRc0FHTTBMQmhWeUlzc0VWdWFlVlpMaUdacXhmMndCK0lQUGp6Sm1wZFQ2UTB4ZUJDOXNXMnpyaTdncGN1bHZJc1hnUjBIN0dheVJWWUIxS3J3RlF0Qyt2UFhTZ25mdHU1bmJOeWU5OFJEVVFoQ0h4RG53bGwxYTM4M1lFcDkwPSIsIm1hYyI6Ijc5ZjIzYjgxNTNkZDg5MGZjMTMxMmI3YTc4OGE3Y2U0ZTg3NjU5NWNiZjRkNmZkMTcxYzdhYTc4MTUxMTYzMDgifQ%3D%3D&amp;signature=562106343263aa1fa64648a70f81388b9ab5c52249382195c03c52e2128bb742</image>
+    <start>07:00PM</start>
+    <finish>10:00PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Mornings</title>
+    <desc>Stay in the know with what's happening this morning. ABC News brings you up-to-the-minute news to fuel your daily conversations so you can stay connected and follow the discussion across the day. Presented by Gemma Veness.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImNvZFwvY3dQUUJxMWZMdVBVTVlcL1FEQT09IiwidmFsdWUiOiJOVzFQZndjUEtOcE1PWndIZnNwSGJ2dGx2YVEyaVdvb3B6MVQwVkszekkzVXZOREFUb3RBdDlUTGR6QUc1MlwvSnM1d0pjM2RqXC9FMmtIK0VOT25TRmNEVEh1aUJFT1ltSUtINFZaTlROdTQwdEd3ZFJDeXdCWmZqaStRVHh1QXpsOVhIOGpMbGRqZGF2MTdcLzNnSE5zWG9IMTRMeEN2ak9salN5Sk9pbjl4TWc9IiwibWFjIjoiYjE3ZTM3NTBkZThkNDM2MDVlMjFkZWNmY2E2ODc3ODFmMjIyNDEyNzcwMDE3OTA5YzllNmY2YTQxMmE0NjBiYSJ9&amp;signature=fb9743defdca769f2a94454c65410628f5b12b5927e7a86a8a44e2999fd9ca91</image>
+    <start>10:00PM</start>
+    <finish>01:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News At Noon</title>
+    <desc>The leading news at lunchtime. Ros Childs brings you the day's top stories and the latest news as it unfolds, with reporters in the community across Australia and around the world reporting on the issues that matter to you.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InVNUlJ3SzFLZnVkVTVub2NpSEM5eXc9PSIsInZhbHVlIjoic3VnQWZzMTZ5b0o2YWpLWDdGOHNCaU1qZEFUSTU2bFZhQVNmb3A1d1RFcTlxNzY0SEI4T0U2Qk9oSmNER1VKNGFYSnc5Nk9yZUlJQW5ucTA1bVlobFg2T1hYcEI3YjNKTVdFWWI1dFc2VlNnTEVZOFZqYXQ4bU9JWnRYdTV3aTdzZVVpQ2NrM2wwQ1BIRlVzM0ZVRTNDUU80YngzaEtNU2tYZE9iM1R3c1dnPSIsIm1hYyI6ImE5Mjk5NzYyMDgxZTg4NDQ2NmNiMDdlY2E3MWNiNzJjM2UxOWMzZTY5MGRhNDM0Y2M1ZjBjNDA4OGY0MGJhOGYifQ%3D%3D&amp;signature=621f691cb4f0179add680663b653af1cbf7e0dee680507e359c9786067c721e6</image>
+    <start>01:00AM</start>
+    <finish>02:00AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Day</title>
+    <desc>The home of breaking news, rolling coverage and live updates on the day's top stories. Stay in the know throughout the afternoon as Ros Childs brings you the latest news and analysis from reporters and guests.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImZoMDcrNzFXQU1qVEVaS1FQTEYwRnc9PSIsInZhbHVlIjoiUFNaK01Hc3F4bFhTd2p5NHBoTG0xa1M2WkcyRmFqVTRHdGVwU2hoN1VGMk9WcUFQOWdId0hWNHRGVFVcLzFKbWY4eGR0eHpKZmo5RUtjaExkMlJWRitxamorMFE0VThXSit5ZVwvVkcweTBnVXA2c04wREd4dGRncFdweFZESG0xTzlJWDg3ZWpCWGlQRU4rOVMrYUNhTllGOVdSaTV3Z3lYblJ1bWJUVkpKQVU9IiwibWFjIjoiZmNkMDZmMmYxZmM2NmExYWYxMzZkNjg5NmEyNGQxZTYzNmJiZTY1ODc0ZWU2NDAyNTNkN2I2NDQwMTc3ZDg3MCJ9&amp;signature=92e5f8b75b96b322e1e7a4c929fb0608f33722d85a91f8a3ceddaafb02e2960d</image>
+    <start>02:00AM</start>
+    <finish>04:00AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Afternoons</title>
+    <desc>More news, more often. Wherever you are stay in touch with ABC News through the day. We have reporters in more places, to tell you what's happening and why it matters. Ros Childs brings you the latest news and information.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IktLblZPcyswNTdPVGFKSUE3TGxZZFE9PSIsInZhbHVlIjoib2FPN05ibmMrUUwwaitGVW8wVGtFMkhyc1BzWkJ6TE1sWHI5M3F0UkF1TVlkNjJKUVpxYjR3Sko0NjVmalFHRytLZmNUY3d2VElySU1JdVJGTXRSU1EyUkE2VGlXc2ZBdjh4VUp4ekZVNXpvcElwOTFvUDRwZVpRUVc5TXJ6QXF2R0xFSlwvV1lmQjVHcGloeFl0eGdEVTNFRWVxbDcwVTZyMDJqZFdxdnloYz0iLCJtYWMiOiI4NzFlMTUxYzhiMGI5NDViNGExZjA0ZGNkYjMxMzgxM2UzYjBiYTRjMTk1NjBiMmZmMTg5NzE3MWZiMDFiYWMxIn0%3D&amp;signature=c855efca0f6603a12368a7e3ded808f4f42e948f1423cda33e6821af211d8495</image>
+    <start>04:00AM</start>
+    <finish>05:00AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Afternoon Briefing</title>
+    <desc>All eyes will be on the midyear budget update with inflation, interest rates and unemployment rising and consumer confidence, economic growth and the housing market slows. Patricia Karvelas brings you the latest in politics.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InArZmIxZ0tCYlhGbjIzWEF3U1lGQ3c9PSIsInZhbHVlIjoiaG9Ca09LQUxkWUhUUU5MYnF6b055QlI1TFdvN0dFWWtqRlFWQ0FtcW12a05QNXV2Q0NCRU1cLzl4RkNUSkdzTEY2NVFCUTUrdVJBdXlaamN4Tkp2YXBjclhMcHZZVVI3Um1ZTXVUZm5IR2VDMFRFdTJGXC9lYUVtQittWTdBVVBzMGNzMjEzQnhDUk4wRjVxcncrNkppTGNaWFRLXC9HNlZHdFlMOHpKWXpabnM0PSIsIm1hYyI6IjY5MzJhM2MzMmI1OTBhMzlmN2Y4NjBlYjZmODQyNjU1M2Q1NDA3YTEyNTRhNmJkYWQzY2UwMGIzM2IzOGFlODgifQ%3D%3D&amp;signature=ca9cafe8bcd774751d1ddb43626f9f354a4e6ac2535faee73f5b184ba1672ca2</image>
+    <start>05:00AM</start>
+    <finish>06:00AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News With Joe O'Brien</title>
+    <desc>Joe O'Brien brings you a comprehensive summary of the day's events, with the latest breaking news, in depth coverage of the top stories, live crosses, interviews and explainers to bring you up to speed on what's going on.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlFUQlFySzhVcTNCS3pyT3h1Nzh1OFE9PSIsInZhbHVlIjoiRzBhQytoRDc3NUN1QXBSMUJxWEtsNk5sNjRqM0lvc2V4aWVRdTdkdDF1TnVwK3lcL2lYMEtMVTlybWhyV0xxSFRXdlpXUlVXbktCeEFLUEN6SnRRUVwvd0wxdEpWYktNd1NYcTh2Z3o4ekYrTVRsVDBxV2pMem5kNXZGYm9XYXBTZ1pmUkF5Um4ycDlCTlNnSzdXS0RhWVM1d0QyU1VCRDlkc1JSTXpxbWpzRDA9IiwibWFjIjoiODZkYjNmN2IyMDczZWMzNDZjNTNhNDYwMjU0YjBjYzZlYTg5Nzc1ZWFiZTRhYmZiODgzMWNiNTFmZjBiZDBlNyJ9&amp;signature=b09b626fe477a3e00ca024dced6623ae405f0299b6ff9870fc89e1dcf45f5fa2</image>
+    <start>06:00AM</start>
+    <finish>07:00AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Hour</title>
+    <desc>Joe O'Brien presents the day's top stories and the latest news. From your neighbourhood, across Australia and around the globe, ABC News has reporters following the stories that matter so you can stay in the know.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Imc4S2Nnd08ybXFDWENDbE92VGowYWc9PSIsInZhbHVlIjoibVg1ZnVyVVwvcVl2cE4zSEYrc2ozdFppTFwvMTlubUMybFJuQTFDZ0hLMkIxVEVFOUhjSUxmTmdkUnhTNWRpVTdhejZBS1wvZ2JjYVY5dENkWFFMRE4zbGhDMllwM3RzZHVRallEeEtRMStaR1Rha1Ficzl2YzdNRFlPTmtQc3JtcCsxdTdsYzdkWU5zNFwvK1EwSSswaG42SzR1UzFPMGRQcHhVdTErNk1JUzhndz0iLCJtYWMiOiI4NTgxN2UxZDQxNmE2YTA0ZmE0Y2U3ZDYxYzMzZTNhNTgwMTAwNzg2MmJmYzMxNDZmZTJjNWI4NjcxNjlkNjhhIn0%3D&amp;signature=ddf0325fb032a05e2ce6b41990b6798dbe2a4f03b1908e3306dbde991ee14341</image>
+    <start>07:00AM</start>
+    <finish>08:00AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC National News</title>
+    <desc>There's never been a more important time for transparency and trust. ABC News brings you the day's top stories and latest news, with more reporters to tell you what's going on and why it matters. Presented by Joe O'Brien.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkNjc0J4cjlFTGF3SnVFQ3FHWEppZlE9PSIsInZhbHVlIjoiR0plVkZiMDBxUk51aytyWjRFNWwxckhMTmprZlNpT2pKdjFXN0hNMkk3THdBRnA3aHJ5ckRpTVFJSVwvMVNDa09IQlk5WFYreHZnNGlsWWI5VTZqU2dnZUtBV0N1ZWxXc1o2S1VGdEdlQ3FUaEV0K0pGbEtqb2pcL1BPY0o1TU8zSSIsIm1hYyI6IjRiMzVhNmZkOThiZGY5NWE1NmFkYWUzNzcxMTgxN2E5MjdkNjdlMGIwYmM3NGRlN2ExZTZiZWQ0NDExZTI2YmEifQ%3D%3D&amp;signature=11d5462f63bc44ba9d707fa6b88c60b2daa88c1cf345565029b86a09203974e4</image>
+    <start>08:00AM</start>
+    <finish>08:30AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>7.30</title>
+    <desc>Sarah Ferguson presents Australia's premier daily current affairs program, delivering agenda-setting public affairs journalism and interviews that hold the powerful to account. Plus political analysis from Jacob Greber.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlRMNTlDNUljT1J3Y1BhZVdERXVMd1E9PSIsInZhbHVlIjoiU3hVMEJyWlhiYkdCMGlUbVpTQk5tTSt5K2xmdVNRNXVcL2U5V1NITzRtS1F0MUFEMDdGUFVHTlwvdXlzZzBXSDhpQTJ1Wm9YalBydDkrOU8zOTE5bGFwUytLdzc0UktVckNub1kyK1RIY0ExNVBSb1VmQnQ0MFlzeEJwbmNpYWlqayIsIm1hYyI6IjA3NGNmM2Q0YjNlYjA3Zjg0NmJlNDM4MDEwMThkMjUzNDE4YjU5NzkzMmMzNDZhZGVjNDcyMjQ1NDMwMzNhMWEifQ%3D%3D&amp;signature=2a3f4275f441b364a5ce4ff904781c47292fc5f808b30a3cbb3bc1bffc4fbca8</image>
+    <start>08:30AM</start>
+    <finish>09:00AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Tonight</title>
+    <desc>The latest breaking news and a comprehensive roundup of the day's best stories from across Australia's states and regions. With reporters in more places ABC News tells the stories that matter to you. Presented by Yvonne Yong.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InZqYlg4clFZY2hNZ1BvMllsTDBEWnc9PSIsInZhbHVlIjoiWUxBbGttXC9yVGc5S3RLNm5BSFRoZFJwZWRcL0xiMk52ejYzTFBNbUt6c3pxN2VOVWNNOFdzVXNVWmVWTGZiZEVFdGZ3ZlpydmJCTHd4ZDNBNnQreVlJem5lYks5akx2WVpcL0hkUlVcL0NoMTZqRWZvRUVTMkJGRHBtZjFsTXRhMDdLdUIxbjkxOFcwSzJES0d3WGJPcWZFZDBkd3oyaVdxcDZMTENyNk5CdEluZz0iLCJtYWMiOiJlYmQzZDk0MWI4MWU1NmM1ZmZlZTliMjhiYjBjYjViYWFhMzhmOWExNjM1M2Q5MTY5YjAyMDA5MDY5NWY0ZjMzIn0%3D&amp;signature=11084d7f1ded5c5141e600678bc91cfed590184838200dd6f6b1d799485fb4d1</image>
+    <start>09:00AM</start>
+    <finish>09:45AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The Business</title>
+    <desc>Alicia Barry brings you the latest in business, finance and economic news.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImFzUGozUzNxNzNrSTJUdGxYRHNmbFE9PSIsInZhbHVlIjoiQVdFUklvQms1eTJnNDV4ZmtyOFwvNEpnM2NIWjQ2WlFsa1o0MDJESU14M3F2S1prak1uaGhGbTV2djhhVFNhU3FLcnZNN2xMcVZkeklMNFNIeVViZ2NUTVg5TE5tNHVFeW53VVpDZ1BqRmdZejlZbzlicWoxSCtzSGl6RmxkY3VvVmw4eFk0M2NuM2VoVzlWU1dDZmlhTEJGb0hEdFhpSkQrNG9Xb2VHdWdpRT0iLCJtYWMiOiJkMzRlZDBjNzZlNDRhMGY0ZTAwYmQ0ZjNiODY5NjU0YTUxYmI1YWEzNDVjMjQ3MjY1ODkwMzBlNzYxNjNkZDBlIn0%3D&amp;signature=b08757f63e429475174053b51c4a2223d7ed39cfc54d825301f341c712a186ed</image>
+    <start>09:45AM</start>
+    <finish>10:00AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The World</title>
+    <desc>There's never been a more important time to stay in touch with what's happening in our world. Girish Sawlani presents the latest international news from ABC News correspondents as well as interviews with experts and guests.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InU4d2JZOVNmREJIcFhrV1RMRzAxTVE9PSIsInZhbHVlIjoiVExsU1BjWHA5UUk2Y3A2WHJpZVQydTlTUWRHR3JzZ1pHU09LY3dDSnJScjE3TnVCbCsrRnhGS0VCcXZPWjNTS0tKZVRcL003NnY2SlZqSkVQeVlVTEN3QzRRTjMrUjN2V284MENEWFc3eEw1V1lHQjBPVlo4MXYrXC95bER3RnpWVmRqemNDdHkzMUg3UmNrUHh5MkVaU2pOTGpwVVdQNVZjRTJBQzJOV0JtRTg9IiwibWFjIjoiMjJiMTAyYTdlNDE3ZjdkOGU5ZjNkYTI0NDFhY2E4OTVjMGM0NzNlNzliMzYyNTVjOGUxYzhkOGI5OWE3MjdlYSJ9&amp;signature=93efc47f222714a3269f87e19588ac865baf45c18d0ecc35dd173a1e8b6c3c7b</image>
+    <start>10:00AM</start>
+    <finish>11:00AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Nightly News</title>
+    <desc>The home of breaking news and in-depth coverage of the big stories from across Australia and around the globe. The ABC's network of reporters cover important stories and all the news you need. Presented by Yvonne Yong.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImM1NVFGMTAyUksyRzU1RXlldGxKM0E9PSIsInZhbHVlIjoianptQ3lOU2JIYmwrVUJsRkxDYWFoWlU2KzlmZXhONjdTR2o1SFJvOXhySWpGZ1ZwUkVOMzRISmFOdGhtRXByWlwvSVdEVWk2azI2bEhydFdpM3hOZFBsQnllNGZHK2RQaERvOGpBTU5GS2NSNFhYc09QS0VXWlZKNjhEMDhTbHRRTUlKa3l6eUtcL2tWR0ZZT0NQTzFIUjgwaitkV3EwSUQ3TkdSaUpJNHk5TVU9IiwibWFjIjoiYzNhNTNlZmYwODk5MDU4NDQzZGFmYzM2YTJlYjgwZTQzMTg0MGIyNzExYTUyN2UxMjY4YTc5NGU0YzlhYWNkYiJ9&amp;signature=ae2d3b8659dc44e5e2a108f07462d16ad7fdb43fd1f807faa53c3116a94f7ae4</image>
+    <start>11:00AM</start>
+    <finish>11:30AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Creative Types With Virginia Trioli</title>
+    <desc>Trail-blazing comedian Nazeem Hussain wants the \.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlBjdGJJZEk3YU5zR25kMlF6TGdHeVE9PSIsInZhbHVlIjoib2Ryd3Y3TnZoUTdBSGJmK1NlNHl0dHNIVFFTK0ViRno3SVJBU0cyOHQ0MlJQOGE1TU5oRnJhZXNTR2VDeUdqa0N3S082bjgrTVRxSXhGNk1LZmh1WlJ3ZktiNXlBbDEzOTVCeFhaeG1HM0V2N3ByZm5KVFhqUW43em45dHJ3YjJSU0JIbVZQRmoxZjhIYjVcL3BVMkZENHZYNUZQcHorclFzd3FzVHRIZGJIND0iLCJtYWMiOiIyMDVhODZlZDQ1MGMwMWEwNTc2NGQ2NGVhNjE5MTdhMTU2MmVmZjNmM2Y0ZDEzYjE3ZDI2ODExMTZlYmFlMGZlIn0%3D&amp;signature=6b8f47509ce35211dcb79f06b801d9f4840a7909fafdb66b20512404085ab1b8</image>
+    <start>11:30AM</start>
+    <finish>12:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Late News</title>
+    <desc>End your day with the latest on the day's top stories. ABC News has reporters across Australia and around the globe to uncover what's happening and why it matters. Presented by Jade Barker in Perth.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InJ4XC9NVFRRZ1BTTThSVmptMFRQSFRBPT0iLCJ2YWx1ZSI6Im9IbjhEcEIxVlp6RXFjWXY2R1ZtNGlZalRZMmtEV3J6XC90ZnQrWWpBTHR5cWNTb0g0QzlRMkoza09HblRtRldWbFprYUNqSXpzeWdnK1FUV3Y0WmtVODFTak9TazlqRVl2SEFzWnY2UWdiZUw4MFA0SUUyZjV2aEN1T0twNGdGU3B0MXhtXC9qZzZcL3dRcFIrcmRQUUxDYkRkR3BEbWs0cld3dlF2cllUT3I2TT0iLCJtYWMiOiIwNjlkYWZhODM4NzM5MGZiZjMxNDliNzgwN2FmZjJjMDgwZDg5OTY2ODJiNzIzODgyYTcwMzU4NWNjNTU3ZGUyIn0%3D&amp;signature=368ddb0067805bd6e0c8ad773a505712822f1c564e9bce189b66406d7b900aeb</image>
+    <start>12:00PM</start>
+    <finish>12:29PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>7.30</title>
+    <desc>Sarah Ferguson presents Australia's premier daily current affairs program, delivering agenda-setting public affairs journalism and interviews that hold the powerful to account. Plus political analysis from Jacob Greber.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkRKZk1ma1pSdlhtdnZTMlNcLzNlSmxnPT0iLCJ2YWx1ZSI6IkhWNGFlaklcL2hUVU96VXJsd25UYzd4Qld0VitlYm9HcERaaVwvS2o5VVk0YkxZXC84K1hWbVhcL1RLdW83d1FzR1wvZncyMWlmV3NQOUlCS2hsK3NjWUNmbmxaTENSNVlzSE9scFZiYnJZOTQ0cEJ2ZG45U1J1YnhhOHFJRWI2c0p4c2ciLCJtYWMiOiI5OWU2ZGViNDFhNzBiMGIyYTBjMzJmNGFjZjhjODFjZWNmNTIxMzkyZGRlMDY0MmZjMTAxOTgxMzRkMmI2ZWU4In0%3D&amp;signature=54b5f0fee5012fcd2258cae8e95ab4d223232d84b38e16efe1e6a611284ba30c</image>
+    <start>12:29PM</start>
+    <finish>01:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Late News</title>
+    <desc>Know the latest on the day's top stories, as Jade Barker brings you a comprehensive roundup of the news of the day. ABC News has reporters across Australia and around the globe reporting on the issues that matter to you.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Illha1pIWXpiM0ZyclwvbmxIVExTSlwvdz09IiwidmFsdWUiOiJOMFlENExvdThyNjc5WUJLR3lsRUxuUTJhR1QzMlpcL0RHSE9SRWRsSjdQeDRrVkpLclVMNjVHU2xINk1ycjNYQ0puWHQwSGRDSHNuN29ZbU5JVmZKTU52UXBZQ3hcL0pHVERxOGNrV0tkaEk0OGJNNEtoVEpcL2RIWVZNc0xhT1dkMEVjTUJSSGlXT0htdmFOQnJQNU40RFBqZGxpQldzaDZmN2tWT3BSWkpOTDg9IiwibWFjIjoiNjI5M2MxYTA5YTI1YTRkOWVhMjU2MTg2ZWVhZjcyNjY5MDdkNGZhNDA3NGNhMzdjNzI2YmFlOTY2ZWFhMWQyOCJ9&amp;signature=ba69d33625609959a589e66c8946a853f91060c13564ea5e9ea2431b2c37d03b</image>
+    <start>01:00PM</start>
+    <finish>01:30PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Play On</title>
+    <desc>In episode three, Play On features a former Sri Lankan test cricketers now living and coaching in Australia, and we look at the boom in semi-professional Ice Hockey down under - featuring a Japanese goalie and American star.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJ3ZXlNQm1ucER6ellKUjg3OWxGZXc9PSIsInZhbHVlIjoiXC9VS2d6RU03WXVFRWhnb3FUSVg5WGg0dVBrRzhieFJhWFBcL1I4cjFXdkF6cDV5dFZ4eXJHQ21kUFY0YitoaTJGd2lhcW1wTzdHY0w2UXFGWmt0WWlhVm5KTXg4bWxoWGFSbnU2NVBrSUJETG84UGE3R3JVRE1DTDZJVTFvSTdnamEwWTdXcnNGZXQ0ZjJcL3JQNXBMWkxiMGt5V2ZCSll0THZDdVBwTVFjSGlJPSIsIm1hYyI6ImVlYjBiOTdjZjAzNDE5Njk5N2M3YTQ4ZDVkMzg2NGVmNjVmMWIyNGI5NTIxMmU5NzVhMDc1NjUwZTgwZmQ3MGYifQ%3D%3D&amp;signature=9a519a3daeb450d42fea52517f005f2342de4d853331d85f7296e91708d1bae0</image>
+    <start>01:30PM</start>
+    <finish>02:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Late News</title>
+    <desc>End your day with the latest on the day's top stories. ABC News has reporters across Australia and around the globe to uncover what's happening and why it matters. Presented by Jade Barker in Perth.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ijl5T0piVFN4ZzdMRXlxcDU5NEE4Tnc9PSIsInZhbHVlIjoielM1VXZ2QnExMDFZdGVSTnBpKysxY0w3NWMxaUorUGVRSmIzUnNvdHFiN1hGdTNDSko3ZnhtYWxyOHFUSmJMVVwvMTVwRU1IcHdPK3VJc3dEaUV2Y1VnMWI3cUJFeENyZ09UXC9na1V3M0NnQjhSWlF3Qnh0NnpyT05cL0RBWHA1RklDZ2RGa21cLzFBZ3dTT2JhRDk5QkpXNVd0cWUxRTgxOGhiQkpsYVArNlc4bz0iLCJtYWMiOiJlMDkwMzQxMmZiODM5MTNjZjkwMTIwNGQzNmNjZTIyYWY1ZDBiZWZhNTJhYTNkNzM0MGQ1MThmNmI2ODYwNTI3In0%3D&amp;signature=a0f13d1d5c6363e2cc3b94f4880629b21234e27831ba99fb519e37bdd0fb089c</image>
+    <start>02:00PM</start>
+    <finish>02:15PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The Business</title>
+    <desc>Alicia Barry brings you the latest in business, finance and economic news.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImUrNzFLbTJFdG10bEhKbzRVdjVOc3c9PSIsInZhbHVlIjoiNkR1XC84SUZESlFKN3o5Q0RXTmZoXC9xWGVnTG45NjlLY0lRVUNJbEdEWlR6cHRLWEhiRTAwcnFpRE1WOEdPM01wNFhJQkJWYkU5NHk1U0VRN1JUOXpmaXJXaFdHZTdEYlRuRUtGZjhFVE1RcHkzQk15VUo1SkVhZDZoMjJTM2IwYzlzR0FtSUdRYlFMTEF3eCtzR1cxTWRHcFwvaVQxT3QyNXMxeEtwdWx0VURVPSIsIm1hYyI6IjBiMjhlZGZmMjg3ODU0M2YyNzQ3ODc4YmU2NTEyZjVkNmM0YjEzOTAzZDkxYzk2OTdhOTZmZjgyYzdlYWY4MzAifQ%3D%3D&amp;signature=a33d16e47574981fc30c6ea8607e4d04966e9c26744e638e36ba6e66b0da1edf</image>
+    <start>02:15PM</start>
+    <finish>02:31PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The Breakfast Couch</title>
+    <desc>James Glenday, Emma Rebellato, Catherine Murphy and Nate Byrne hear from some of the guests who have appeared on News Breakfast. Plus regulars including our film critic Zak Hepburn and resident foodie Alice Zaslavsky.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkthbHJ4K2xYMGdPMVBFdnFRMDc5VGc9PSIsInZhbHVlIjoicmxJZktUOUljSDZkSkQ3VEp3MkNqNHhBNVVQdTJZbW5hQ0ZUMlFYWXUzQ2NyWWpWNFRabmVsUXVVQ1dXblwvYnZLYXgybGRvb3FDTWtoZjBIV1NBWlFtYjhQeW5abFwva2gzdm0zU1J4ZmJIK0xnTlZWa3U1WEhMdU1Jd1BOSWsxVTBVNWZyRCs3YlAremhpXC9DSUNURGt1YWZtVUhQUnZ3UHZldmorcDVVbWRnPSIsIm1hYyI6IjYzMTQ4YWE3ZDgyN2E1ZmEwY2UwMjJlMzg2MzJiNTJiYmQzNTE0NGZlZjQxOTA5OGRiYWVkZjdhMmI4M2E1ZWQifQ%3D%3D&amp;signature=7b55a02b66a9346cf3acbc1b07c0b7c160460d77b92ba6333cbb1cf066929bfb</image>
+    <start>02:31PM</start>
+    <finish>03:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>DW News</title>
+    <desc>The latest international news and the day's top stories from a European perspective. Our broadcast partner DW brings you live coverage from Berlin with updated reports and expert analysis on the big global issues and events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ilo0OVFtSXBDOWxPSFBTbXRoVDhwb1E9PSIsInZhbHVlIjoiQnJ0bnFnOExnTDZqUFU2b1NUOHM0ZWxvXC9wRW1HcXRoc3NRTWpyS00wU0U4cytaak5TWVBHT3NyYW1HUFdsd3hSWTBXdnFjUmJ1UmZzemltMXQzaEc1dzQ5OWdvN2FtSXdPa1pzMWFjTVwvMHZSaDFRSXdRYXhcL25TUGtGZE5BUG9cL1NiTEpQb25oNkRxRWU2NXY5SCs2dzhoanMzWmRHTWxhNnZINGtoUFh3MD0iLCJtYWMiOiI0NDVjMDViNGFkMGQ3MjAxMDM3NzRjYzg1MDI5YzI5ZjcyNWVjYzMyYmUyMWM2MzRlYTg0NDE2ZGIwOWU3ZjA3In0%3D&amp;signature=d455044dcc9f1e179a5be137d6ce59c54c467cc07ca1c599cc06281450824e35</image>
+    <start>03:00PM</start>
+    <finish>03:29PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>7.30</title>
+    <desc>Sarah Ferguson presents Australia's premier daily current affairs program, delivering agenda-setting public affairs journalism and interviews that hold the powerful to account. Plus political analysis from Jacob Greber.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlNlb2JHbmZKZnM4VVZCRnRUZ0NkTmc9PSIsInZhbHVlIjoiU3d4eFVGTkZsVFVsbU5KOTNabitvdFU3REFyaEp0Vnp4NTZsc2k1dXRlMEIrb1F5UHJOZ3ozdkRxZWJGNTFIa1ArNWVNMDVzQ3VMUXM3ckJteDBjdWI2TUhxalA0Vml0b1RYUDZqNkFnU0cwY1lqZXI4UXdUb1p2dlptWSt3UWIiLCJtYWMiOiI4ZDVlZTIzYmQ1YjgxNzZlNmFmMTIwMzY3YjcxZTNiZDRlYmUyOGU1NWMzZGVhN2Q2MjJjOGI4ZTdlOWM2OGU0In0%3D&amp;signature=a851e152d6297ae46301cdf284c91c1a91387790777098674f685abe0579a575</image>
+    <start>03:29PM</start>
+    <finish>04:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>DW News</title>
+    <desc>The latest international news and the day's top stories from a European perspective. Our broadcast partner DW brings you live coverage from Berlin with updated reports and expert analysis on the big global issues and events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImdOVTE2YnNYcHE0b0ZjQ3ljdDJXbVE9PSIsInZhbHVlIjoiQisyYjJNYzErXC96cW1WeCtndmhvSVNmdU5sYmxZVUFsbHpQelZzNlBFTEhpZStKSkVaWjE3bWQrUkVlXC8zU3FtQnVVRkxqMWpGTm9TdHc4MjY5ZWpVemhMeWtLdjJ6aDRUMEloaElRSmk5RVc0M2E4b1FHYzZJYVYrS1k3UWNjdTVcL3Jid1p6VTdhWmpaWU9TMG13d0V1QkNqeTY2ZEFSNjRIN2txamVnQldrPSIsIm1hYyI6Ijc0OTA1YzdmMTNlMGUwNjI3ZTYwNjQ1ODJhOGM1N2E1YzA1YTc4YjhjOWQyM2FlY2EyZjVhNzU2OWNlZjRiMGYifQ%3D%3D&amp;signature=8a37557b627bc5de85efe4e6dd84b6bf4e13d77d91ca283525bbc69708c69328</image>
+    <start>04:00PM</start>
+    <finish>04:30PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The World</title>
+    <desc>There's never been a more important time to stay in touch with what's happening in our world. Girish Sawlani presents the latest international news from ABC News correspondents as well as interviews with experts and guests.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJiRmdqNHlTOWR3WjdEUFdtSlZzc0E9PSIsInZhbHVlIjoiTHIwdGtJajhGalFsRklMZEhcL0ZBR1FIUE5RYjhVYkVIQ0k1MWVSRCtUY0lFdVV1Qit2aytXVDNNaXo4Qk1teEU1SlVWaXd3M2FXbTBQaWFNNWRHUmtrTE9xVUlXbnJBRVh3WFdsUmRlZFVOTGpUaFhNTWxodTJka0x6b1ZzSklCbSt0a0UzXC9qT0tiOHphTVFRV2dLU2VWUWVLbk1vYStMK1FoM3J1bnJyM2M9IiwibWFjIjoiOGI3OGNiYTA1ZTQzMDc1OWVkZGM1MDIwODNjMTIyNmFkYjlhZmM4MTNkZDM4NDFiNWQ3ZWE0NDJiYjIyMGU1NSJ9&amp;signature=ac04fe514e5190c66139ecddb5528ae2f906a10c8d497db447103fb235e643a2</image>
+    <start>04:30PM</start>
+    <finish>05:29PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>7.30</title>
+    <desc>Sarah Ferguson presents Australia's premier daily current affairs program, delivering agenda-setting public affairs journalism and interviews that hold the powerful to account. Plus political analysis from Jacob Greber.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ikh3RmZUQ1JUMStOMU1Pak1mQnRscEE9PSIsInZhbHVlIjoicU9HV2RvdGw4VUhLTXI0MDRuNklGMjFnMTVSd1N0QzlzUjdaY29XR2c3Y0V4SnE5T0t1S0xPM1p6dWRYSjNPOUdiVzR6TlRncXA2SkQ2RUNyWjJNbTVBazVabjdHTnMrSUVVckZqR3pscjJ6QlBqOVJ2R2VaQXZsRlwvOWZHY0oxIiwibWFjIjoiZTA1ZDcxMmZjMTAxYTA0ZWNmMTk0NzY0M2ZkNzQ2MWZlM2VmYTE2ODNkYTgzNzlmZTUwMjRiZjA0YTY4NDFhYSJ9&amp;signature=1567f8ae8fddb7ea381abf1f11c6f79c85058d8fea19029031a0cff86090e2d5</image>
+    <start>05:29PM</start>
+    <finish>06:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>DW News</title>
+    <desc>The latest international news and the day's top stories from a European perspective. Our broadcast partner DW brings you live coverage from Berlin with updated reports and expert analysis on the big global issues and events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlBxb0dZNDF0cytSSVwvOFJ6bzlneW5nPT0iLCJ2YWx1ZSI6ImE0cTJ1TVZ6NmxwTmVaQzJXeXhDMm91Mlo0R1Y3SXJINFFMd0paZHp0UFdUVWNhcUN0K2tKbzZGd0FSdnczeWpZYXNPVDRPQnpWSyt4RVZrSkxSVlJRbldWU3JORGtOT2d6QzJEMkFscU1kZjlvTGduMThmV1N4S1N3bmxYTERnM2tCd2NkaUFVK2lScHNtRlIyZXNkZUpmMGh5eDZNeVlPWXpSbUc2aGJoVT0iLCJtYWMiOiJlOWMxZGQ3NGU3OTQ3Yzk4ZDI3YTRjYjRlODQ3MDZjYTlhNzliZTg3MDYxYjhiZGZjNTJkY2Y3YWY5MGU0ZWY0In0%3D&amp;signature=2a3b18e97a0310ae615ba4cd1454356c3fd40d71d7d459b0eb9d291acc9a32eb</image>
+    <start>06:00PM</start>
+    <finish>06:29PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Heywire</title>
+    <desc>Young rodeo rider Lane dreams of becoming a world-class competitor. Last year he got injured in the finals, but that hasn't stopped him pursuing his dream of competing in the USA.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkhpQk5lQ1V2WTMrMEpkczFEZ0NoOVE9PSIsInZhbHVlIjoiaHZnaEp4SnNqbVJ3aldYeThmSXV0Rkg4RGhwc2EzQ09hdmFGVVdmaVVLbkJXN3lIcXhWbVpaWjlCcEFrSGxTUlVheDdKbGdUcVNcL2VSQ0V2Rm9YN3ZQWnk1RldBNG4wd0pIZXFzRE9SZTJsdWJ0d0NxWEtcLzNGVTVcL3BqY0trY0pwYm85NzJrdmphOGFOSjBmTVwvbncwRlNGc0cyQXRwZ2g1OU10aWlnZXQrdz0iLCJtYWMiOiJiMTViNGYzMjk4ZDg2MWNmNzg0YjI1ZmU5OTkyOTZjYmNiNDg2YTgyODJlYTBlMmE5N2VmM2Y5ZDQ3YjMxMzYyIn0%3D&amp;signature=b367f6b0829b78c2f3bff3e5d612eac53bd6f9142e731af539c90c223b013ac2</image>
+    <start>06:29PM</start>
+    <finish>06:33PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>If You're Listening</title>
+    <desc>Nvidia's CEO Jensen Huang loves Korean fried chicken so much his meetings over it have helped send RAM prices up 500%. Games consoles are getting pricier and manufacturers are turning away customers. Welcome to RAM-mageddon.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImZBV2VFdFhLanBOYWtGcDJsQk1QVFE9PSIsInZhbHVlIjoib0hnVVloZk5acDU3eHdsaDdcL1lRUUc5ZTJuellIVHByc3ZqUk9EQW1lTWdIZG1UcGdjSDA1RXVQMHh1TXRyaHNsbXBRUVNcLzlEK2RKdEpDZ3pBMUVcL2RFcjJHekRVQWlnOFQxQ3Z6eGF5emppY1hoN0lueUlxakdqOW9yT2ZHcUgiLCJtYWMiOiJkNWFkZDJiYWJhZmVhZjIxNWYxMWE1YWRiOWEzYWVlMjIzNWYzZjJmMDk1NzdkMmYzMWFmMTRmMTI1NmVkNjc5In0%3D&amp;signature=744a252d5e235433c0da65560c8d9189eabba99889eea7aaca7bd0efeb00e236</image>
+    <start>06:33PM</start>
+    <finish>07:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>News Breakfast</title>
+    <desc>News Breakfast gives you the morning advantage. James Glenday and Emma Rebellato bring you the latest news, sport with Catherine Murphy and weather with Nate Byrne. Don't just start your day informed, start your day in front.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkNnSnF2ZmFCNTEyMWlyNktaakEzRkE9PSIsInZhbHVlIjoiRjdKVWI3VFpqM1wvYzJYTXRZVm13cHdaN21mdW96bGc5XC9mZmpLSlZ2cXhySUx2MVphV2tKTWErRXl1T21BV1ZHcVNBa3VxWlRnbGF5NzFWTUhzbGtLM1FNZWN2dkt0OHdybG5BQlNGY3B1QmZqNDEyWUdNaHlhckdQTU1xZGdoK3Y3UHdqaUtzalowRTFJTmhJTkNpTFVcLzRtSjMxUWJBSXJJNkhZREFPbTl3PSIsIm1hYyI6IjUxZDZhNDUxOWE1Mjk0Yjg2NDEyMjAwNWRiYzI2ZDFjMGFlMDMxZDY3ZDI1MDMzODg2YTJiN2I1NWIwMDY1ZTYifQ%3D%3D&amp;signature=96248fac287b712b0e5e6bd39f9d0dd5ce759443f3ac50d562bf4fe7b64e80d8</image>
+    <start>07:00PM</start>
+    <finish>10:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Mornings</title>
+    <desc>Stay in the know with what's going on this morning. ABC News brings you up-to-the-minute news to fuel your daily conversations so you can stay connected and follow the discussion across the day. Presented by Kathryn Robinson.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ilh3cjBHUHdpUHNNalIxcGdIQUVXdnc9PSIsInZhbHVlIjoiMXRCWDNNaXBFMXU1MnhDVE5ZSXhXQmFraUJRQ0FPRU5IOE12NUM0N1FkNnhBRXF5eXdOQlhtWUdtVnR1ZDhCXC92aUJ5bVducEtPc0pCUWtJVVpYMHVoS0lONWFzdklYNlNqcFkyazNOZHl5eFRVakNTZmNPdml5Z3Z5Um15ZUJYT1wvYVdMMTJrTEp6dndyT09RSFwvUURtYUdmdTNpOWRhRVNBcSt4ZlZjcFY4PSIsIm1hYyI6IjYyZjkzNGMxNzUyNTZmNzM2NzE1MWYzMDQ1MzE5YzAzZjk4YTMzMzIyNzY4NTBjNDZiMDRhODAwNjFlZTQ5NzgifQ%3D%3D&amp;signature=f29ab608824881e3e232ba06b17521290d7c6904e58177620390f895578d0cf3</image>
+    <start>10:00PM</start>
+    <finish>01:00AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News At Noon</title>
+    <desc>The leading news at lunchtime. Ros Childs brings you the day's top stories and the latest news as it unfolds, with reporters in the community across Australia and around the world reporting on the issues that matter to you.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjNSMXJpUU9mZDhyYkI0NWFjcm5MR0E9PSIsInZhbHVlIjoiQjZxNjRIZXY0NHVHVHZcL1puUHZsOGt0Tm94NlFZZkNhS1wvSkJ0RHVLZ29wenJaVVRoXC9HRnlHaGtJZGl4MEhPUjkzb2sydDVXRno5UkRFNXZ3bWRmblFRVmg5SzBLNFwveVpza3VTdnlpUHVuRU5MaXpRMkRXNjRYTUtMdmFxZUxpM3pSKzYwelQxUDRxc3krbnRzT3VvcDAySE9JR1N2ZzBHaEFHSmJnRGZScz0iLCJtYWMiOiJiY2FmNWUzMDA5NTYxZDRmZmRmNDVkZDNlYWY2YzU4ODI0YzVlYjE5MjY4Njc1NmZiODI5MzE4ZTU2NWU0NTcxIn0%3D&amp;signature=19e08dead27ea728aa07d5af5e33d8cb62d2fd9e115722a18e6edd815e7849e5</image>
+    <start>01:00AM</start>
+    <finish>02:00AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Day</title>
+    <desc>The home of breaking news, rolling coverage and live updates on the day's top stories. Stay in the know throughout the afternoon as Fauziah Ibrahim brings you the latest news and analysis from reporters and guests.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImdUTDJRREk0VEo3eGdVQ2w3U1BkSUE9PSIsInZhbHVlIjoiSlNxckw1N21CaUxrSStcL3l6VW5NK1NJU0RDUEY3aUlSZ3dIQTk5TmlVNjBOYUUxSTVPWW11SlwvdFlPWDcrSU1OdzJYRU9tRVwvV2lNQWhIU1J3eWhFbDVHbW9ITFwvNit0Y2NcL0YxbjVtSVBRQmY3YW1vMEMzTlBHRE56c1FFZVBWaWdkeUFFdis0ZFVDNG1TcVRBRklHNGRxaUhSM1wvUHFTbE1zYWJJUjUxZWZnPSIsIm1hYyI6IjBmYTlhOTdhNWRmNTJhY2M1ZDJmN2M2ZDM3ZGUwMWRhMThhZDAwOTU2NzljNDMyYWE1YjNhMzMyMDM2NmY4NGUifQ%3D%3D&amp;signature=3e28add8d7cecfea6887e8e1645296b773a9cc3bd60cbc6f21f8e9a00a15bb31</image>
+    <start>02:00AM</start>
+    <finish>04:00AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Afternoons</title>
+    <desc>Wherever you are stay in touch with ABC News through the day. We have reporters in more places, to tell you what's happening. Fauziah Ibrahim brings you the latest news and information, interviews and live reports.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkpDMEVZdVRUVDVDNVJVUlpZbkNyeHc9PSIsInZhbHVlIjoiWE1ja0I5S1B3R1wvendUb0RKQUNab1hhSmxVdE4yVUFQZSt3T3U1cldEWTluamVzelh2Njl4Q0puQXRhTURtTEM1RVNcL0I3MW41VjhzT2VrYWwzV1ZodEVWMmZXdU8yMGo5RlNLVWhVVHVsTU9waUtiYUYwVmJhTWM2OFwvMU5hYzdkeGFtaURMeElYOWFGc1dQN2pIZmJOaHllSjc2NEtyRWoydDNVQUJUeDNrPSIsIm1hYyI6ImYwOGNjYzk4MmE1MmY4ZmZhNzIxMTRmZjQ3MjMzMjM2YTViYmY4NTA0MGY2NTdjMzE1N2ZkMWYxNzhmYzc5M2UifQ%3D%3D&amp;signature=c704c9ffc25b55701c04172be13c0777c48a2d79bb407a2d830ae98c142bf505</image>
+    <start>04:00AM</start>
+    <finish>05:00AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Afternoon Briefing</title>
+    <desc>All eyes will be on the midyear budget update with inflation, interest rates and unemployment rising and consumer confidence, economic growth and the housing market slows. Patricia Karvelas brings you the latest in politics.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjZZSWZsMHc1SldLOUVlVkZSYVU1cFE9PSIsInZhbHVlIjoiNDkrZ1lLQVFVbGtEbXpmVWtWdWdBTWhMSkM4dTVRXC80c2FDV25kbXc5eEZyTkl1elVvQVU2YzRvT25SMnlvUkY3Y1g5VVZDNUlLVkVrTmF1NnB4em02MVNUemxCRzVnYlNWSVZrWjBrMEdKOWFpRDdXMWlhSG1kT2FNNkVGS2Y0MkxcL0NLZ1VSSldlUWRTVFhzaUhyeDFzSjRWTXBQYWxEKzRcL0Z3N1wvb1NxWT0iLCJtYWMiOiIwOTUxMTY2ZWY4ZjUyMGQxNWY0NjA1NDg2MWI2ZDdjNzUwNWUzMDkxMjk4NGJlYTk2YTU4MWE5ZmZmZjdkMjU2In0%3D&amp;signature=c83135097944401e2f88d6534a7efdc7e60c1f7a6985d0ad405cfbe273443a0c</image>
+    <start>05:00AM</start>
+    <finish>06:00AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News With Joe O'Brien</title>
+    <desc>Joe O'Brien brings you a comprehensive summary of the day's events, with the latest breaking news, in depth coverage of the top stories, live crosses, interviews and explainers to bring you up to speed on what's going on.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IitFR2x6Q1A2c1FpY01Ta0NKKzd2UFE9PSIsInZhbHVlIjoiMThMRENDbVBXaU1zRG0yRlNpcW1ZTXhHYW9VbmFBUlpBbElKVnJmNzlIQ2t3bzVVMzFqZ2dtVnE2XC9IVnZ4bGpqM0tabEd0SlVNS0xKbGpqNEd6NnluZVczQmtKSVZjTmd1MXdhWGNSTFp4NnBSV1NFTVZIdGJGZWlmU0prTU96UEw0c2dzVktmVkVvUlJZWUJFbUJlcHBSUzdVN2ljVmhPa2N4M1o5TFZNND0iLCJtYWMiOiI2NmZjOGU0YWU4NjI5MjlkMjcxMTlkNGFhOThlYmEwMmZhNTVkNmQyYzZiZTRkOGVhNmI3YzFiODEzNmUyMTA4In0%3D&amp;signature=c3d7add7cfa5ae4db905b4ba00641ac0dc908a9d1f81948108f4e47bf7fac510</image>
+    <start>06:00AM</start>
+    <finish>07:00AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Hour</title>
+    <desc>Joe O'Brien presents the day's top stories and the latest news. From your neighbourhood, across Australia and around the globe, ABC News has reporters following the stories that matter so you can stay in the know.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik42XC95S2pxWktOMkc1TkEwdmVSZ1NBPT0iLCJ2YWx1ZSI6ImdZd1Yxc1Z4cDRqelNGejFBeFlUSjRHV3FIXC93RTdJMXNtYml2aDBkMlNKbWdYTzZPWlh3SFJYYzRldW5uczlBTWFOMnpjRUR6TmhcL2poelpvZWttVFJkb25QYUJLWFZHXC8xeU9qTnE5Z3dsbnBBVk5wTEdtNEVNa1wvOVZoQUR2SFZqMmhQSkl6b1VHOVlcL0kzZk4zZ1AwMXp6cDBDemc5TFB3MlJNaE5xK0pFPSIsIm1hYyI6ImQ0ODkxMTYwZTNmZDViODU5ZDRkNDk0YWU4NmY2YWU1YmMzMjU4ZGJiYjdiOWYyNzU4ZWRkZWU0MjQ4OTI4NzAifQ%3D%3D&amp;signature=73409ee368220826060fbe4bdec0cefa45fe8c14a0e78aec581bcf71ffd7ee67</image>
+    <start>07:00AM</start>
+    <finish>08:00AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC National News</title>
+    <desc>There's never been a more important time for transparency and trust. ABC News brings you the day's top stories and latest news, with more reporters to tell you what's going on and why it matters. Presented by Joe O'Brien.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Im9QWmJUVFhIVDdtTTlTTkV0OVNGSHc9PSIsInZhbHVlIjoibjhTelRaS25MUEtvZG5EclZURGFqQlJITFpSbzFxc05hOXd3YmNDQ0NWNHUzbzhWaXlwckFRVXJvdUFhSlVLYzFMRk40QlRLcHM4WFcyXC9VOUFySllDREdBU3NxUldOMEtMY1ZuSXJBWEZUejN6ZXRpRjNtd1NKaHg0VWxBSHlYIiwibWFjIjoiYzk5MGM3ZmMyNDYwODFiYjkzNDk1OTgxOWQ4ZDcyODJkMzYzZmQ2ZjcyZDIwOWZhYmM2MTNkMGE3NGIyZTgxYSJ9&amp;signature=658e34836730e8f2e34aca8cfcc3398c7d026b52f8b11f70792943ead0f54fff</image>
+    <start>08:00AM</start>
+    <finish>08:30AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>7.30</title>
+    <desc>Sarah Ferguson presents Australia's premier daily current affairs program, delivering agenda-setting public affairs journalism and interviews that hold the powerful to account. Plus political analysis from Jacob Greber.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjVRaE5ncHQxd1JJY1VKVXZrYk5CVHc9PSIsInZhbHVlIjoiV3ZDODJXS1dNM2JDXC93V1JDeTBZK2dQdnhpdmlNeUNhWG8wbzRJRVh2aTg4UkVDUEZUWll0RVlZK2IrZmVaUDErYVFJa21VaUtUUWFyUjBvbDNHQ0Z4KzloXC83TVlSY0M0ZDZENUc2ckdnaUp6ZXJ4SUl1TGl2N0V5VjZoNjYzaCIsIm1hYyI6IjkwMmVlY2I3MDdlNDkzNTcwNWZkMWEzZTVmNDc4NzFmZjNjYzNjM2Y3MTM2Njk3ZGE1ZDMzYzg0YTI3NTJmZjkifQ%3D%3D&amp;signature=cc266fa472bab880e2ece74482dc026c0668ec1d15906670f400b935472305c4</image>
+    <start>08:30AM</start>
+    <finish>09:00AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Tonight</title>
+    <desc>The latest breaking news and a comprehensive roundup of today's best stories from across Australia's states and regions. With reporters in more places ABC News tells the stories that matter to you. Presented by Manny Tsigas.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IncxQW9aUTl3aytFSVlsWjI1U0p5cWc9PSIsInZhbHVlIjoiMnJPRVM3d0NCWm5YY0hZT3FxMW5Ua1kraXJiaTZhZmZmakt6RDF5YkVrMFNaWDd4M204eVExV3dsMzlXUjVsY1wvOThQN0VLa2ZwXC9iOFdGRWVqYWZYQTFocUo3WGFzcmtFS1NFTWZ0dXFUaWJvUzB2ZWxuVVlQb2lVTmNrUmJ5MTh4V01FU2tJRkVLVHRPVUd0Q1JYaGlsUFRFK3hPMlRLXC9OdFlldTVKbVRBPSIsIm1hYyI6IjJiZDM5OWRlOTAyMjMzN2EzNDc5ZGYyYzZiZWNjZjdmMDVhODVlMWJiZmNmMmExOTgzMDQ0YjI3NjA4MjEyYWMifQ%3D%3D&amp;signature=496f27e73414e2589439e1b161c38c3bdc00086bdf5f85618a5bece3fa016fbb</image>
+    <start>09:00AM</start>
+    <finish>09:45AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The Business</title>
+    <desc>Alicia Barry brings you the latest in business, finance and economic news. (Final).</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Im5CZURoMHNBVk9qc1hzWlZKTkpxM1E9PSIsInZhbHVlIjoiR1NRU0h6d1FqUCtkcWxWbmwxNkdWY3krTSttVVE1MUl6UlFWdnpEcGVYMHU5RElIR1Y0TXRManB1SFwvd2pldjZkbUttcjZmb2RIdjNmZVF2RlVubFBCT2taMFFKVDFNRDlpSHJkQUdHXC9iOXcyU0hKZUhIaXFWaVNhcXdQcSthWmpxbkdlWWVIbEtPc0VsWktOMkR4NlZ6K1wvU0RBSmNOb04yN0ZpeEZoTzJzPSIsIm1hYyI6IjQ3ZTVlMmM4YjAwN2Q1MWY1MmU4MDkxYWFmMzZkZGJhNTQ3ZDY5ZGQ0YWU2NDU1NDdiMmJhM2E1ZWQ5MzYyOTQifQ%3D%3D&amp;signature=193d590b026a4d9605457cc74084714e90a9511b796bd5867f703fed4d0bb105</image>
+    <start>09:45AM</start>
+    <finish>10:00AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The World</title>
+    <desc>There's never been a more important time to stay in touch with what's happening in our world. Girish Sawlani presents the latest international news from ABC News correspondents as well as interviews with experts and guests.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IitYSTJVbWFUNWMzbXl6cG4yTUNHblE9PSIsInZhbHVlIjoiWDFMRjU5bXJcL1BQelwvYlJvK1VxK01mVktYbzlqOHU2ODdqXC9CeithZ1FjTW12NkdLeUFRM202eXNaRTdkWkVhQXdVMFhQMEk5YWlyWmJDQnZvMDdMdm4xbjkzbmFsNjA3RGlxYThKK1ZnaXFRR2M1VlwvRnBJVDJEQkoycjNNZUFreWUwNmVGNjZDQWdnWTVOWFN2ZGhTdVlYYUkwcFFlNWtSRVpCdWlsT1lwdz0iLCJtYWMiOiJjMTNhMDI3MDE2Mzg5MDdjM2YyZDI3M2ZkZTViYzUxOGZjYTJiMDg3MDJjMGQzNmEwNGM3MmU4ZmVmNWU1ZjUzIn0%3D&amp;signature=62191ab5fd81bffa6581f37095675b21c99738d32dbcc9525f2ce701d69254e6</image>
+    <start>10:00AM</start>
+    <finish>11:00AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Nightly News</title>
+    <desc>The home of breaking news and in-depth coverage of the big stories from across Australia and around the globe. The ABC's network of reporters cover important stories and all the news you need. Presented by Manny Tsigas.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkZVQ3VrdWxEcmtOVDAxZGQzdHZnRkE9PSIsInZhbHVlIjoiUWxPQW9qTit3WlRPS2hPSG40Z2RNNFVGYTU4c1JMWWMzekREd3VWUVJSdDVGQzIyTDZxeVJaRkNOUDZqNWlJU1wvXC9SaHhzakt1TGVmYUxuUWZPVk1qeDBDKzE4TXRaeStPa251S21zSkx4WVdvWElIblZwRnNsR2R6bWNCS2k0MnVxYjVIK2g1Z0FRZEtmaFJDSVVKVGdHUElSdERJbEs4RFlvcGhFY0tyeVE9IiwibWFjIjoiNWMxYTY0NmY2NzI3NjAwY2E0OTFhYmQ1ZTYxNmVmNmQ5ZDJjNWE3NzlkMTY3YmQ5MDdmYWQ3MTE0MWEzYzMyNiJ9&amp;signature=32a533405cde8824ed60190cd3b7e350de903dbf0ec4d3f819a4f36b64575501</image>
+    <start>11:00AM</start>
+    <finish>11:30AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Compass</title>
+    <desc>Indian PM Modi has once again visited Australia and ties between the two countries are strengthening. Hinduism is now the fastest growing religion here, but tensions rise between ancient beliefs and modern politics.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InVPT3ZhMmpZS0xmZ0hORm84b3l3dUE9PSIsInZhbHVlIjoiVExCWXUzaFprUUZkTW1pMkxWSFZNeUtCXC83ZGNhbEhOMTFUSFNNS1BZelJ3SW5aejRwZmYxV0k0bDdwemdESm9EY1ozRU5Yc0MrM3pEbEtPaXdQaHBIY1MwTXRjakEwdVlcL3hqaVF2XC9cL20zcEFKeGVWck16ZTdnZjczMlZ0akZTIiwibWFjIjoiNWQ2ZDJjYjc1NmUwYjhiNTMxY2U2Njg2OTYyNTVjY2IzODM0ZDU2MGU0MGQwNDY5ZGUxZjVkZTg0NjE4NjkxOSJ9&amp;signature=9b5a05dba0baf45f03039df13895274cb4c60e3473ed6b4a6190dbfaa196aea9</image>
+    <start>11:30AM</start>
+    <finish>12:00PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Late News</title>
+    <desc>End your day with the latest on the day's top stories. ABC News has reporters across Australia and around the globe to uncover what's happening and why it matters. Presented by Craig Smart in Perth.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkVmQ2NBREh6M09ObGQza01CNklhYmc9PSIsInZhbHVlIjoicjNmcGl5eHBEemdWSjFhQnJ6NWRjWktBdXRNRnlDSzdcL2pmN1ZMK2VZV0NlclZoOHR2V0U0RG5ReUI4YnVcLzNYREdTZGJkMTI5QUpLOU8xcVF1XC9ZeUtWNFVkUE8wWk02cnUyNEdhWGxtOFVFaFhoYzBmR3h3M2NlS3BKWXpqZXNneW9ndWY5M1lnUjdYdWZyWHVWbllMQW1sbm53YmlDRmhmN0JURENHRjhrPSIsIm1hYyI6ImI5NWEwOGE5NzFhNDk4N2Q5ZjkxMjExNWQ5MDk5OGUyY2QyOWJhOTZhY2IzZGNmYWVlMWQ0N2I1OWE4NDE5NzcifQ%3D%3D&amp;signature=0ab89823e4e9f1d1121853ab1715ca69a7bbea6385593837ca09dd180ae7f240</image>
+    <start>12:00PM</start>
+    <finish>12:29PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>7.30</title>
+    <desc>Sarah Ferguson presents Australia's premier daily current affairs program, delivering agenda-setting public affairs journalism and interviews that hold the powerful to account. Plus political analysis from Jacob Greber.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik8xYXhPMUU3Zk93anZyV1lrQXdyaXc9PSIsInZhbHVlIjoiblwvTnlObVJkXC9YUDF0SEtBaURkYWNrM3E4dHk0ZGZJc1dhWUhXdTdrMFlJM0NzdGhadlRDRWlyb0MwY1hcL2J0emFSYTRQVFp5Z0liVHZEMmJkR3FFR3c2SWFrNkhEMEYybFRrUGNlXC9yNTJMeHFndThOSktyYStSYlwvZURZcklnKyIsIm1hYyI6IjY5NTA1MDc4ZWQ3ODgzOTY0NmFiNjRiODIxMTE0ZDU2OTZlZjg2ZDU2NjhjOTNhN2E1ZTU0NTZkYjQ0MmZhMzUifQ%3D%3D&amp;signature=21d0cd601c7ca95efcf8e599920a05563b6eec9212d10c1a2bd38049e4922e40</image>
+    <start>12:29PM</start>
+    <finish>01:00PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Late News</title>
+    <desc>Know the latest on the day's top stories, as Craig Smart brings you a comprehensive roundup of the news of the day. ABC News has reporters across Australia and around the globe reporting on the issues that matter to you.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkplWGt3MTVicFNzOUdSZFlESWNLSnc9PSIsInZhbHVlIjoibHU4d2NMZmpCaHc2elUrVnc5cDR3U0xYVk4rWVNIaUN5dUY2RDdzQVBDaG83V0NRaUxwcXRFXC9CSkhRa1orK0tsUFEyY1U0Nk5IZUF1YWpJRzBOOElUNmZOSHVkWjdNSGM0WERcL0FINXc0ZEY5SWlXWUZseTFQcW1LVmhzazd4bTJCYnRYQXZIMnlMSmNiZ0hvMjBoVEFUNDVRNStCVDM5Wm53aTVKU3RoQ0E9IiwibWFjIjoiYjg1ZjBiMTMyZjU4YWQxZDMyYTk4ZGQwYzExYzZjYzlhZGQ3MzdlNjJkYmVkMjcxNjEyMTEzZjM3ZmUzODVmOSJ9&amp;signature=a116becb69fc5f790dee226aeacc79f2868270d59f8f64e00af6a35fed377af8</image>
+    <start>01:00PM</start>
+    <finish>01:30PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Culture by Design</title>
+    <desc>Old art forms find bold new lives as raw local materials become cultural icons. Anthony Burke explores Vietnamese paper art Truchigraphy, Sri Lankan metalwork, and the lantern making traditions of Hoi An.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjlISUpGeDZYQXl5V1lrcnBRZ0pUQ0E9PSIsInZhbHVlIjoicDhpNVdiT0w0VmFiNWJhTDFCZjYrT2loNVZqb0hnK0ZRYSs4YVZSR2xpUWpteHoyb2V1REhFZ1ZiTEl0aENCdU83eWl4T1d1b21rWW9GNXNCQUl6QTUyMXFEYlRnbGJXdGFoajRpb1dOQ3JRV09uaWJadUorT1ZySDFjMlowYUthdmdLU1pyODN6eWZFZTNRQ1R5ZU5RNkwrMVMwZmdVNmJxMU9nbmRaeFdNPSIsIm1hYyI6ImZhZmU0MjA3ZTA3ZGFjYmI2ODZjYzNjNTVjMzkwYTdmOTAxZjk2NGYwNDQxMmJiNmU4NzQyY2EyZjFmODJjY2MifQ%3D%3D&amp;signature=9452d2e2fd6736eb1025a2a38ac3f4064e6e80c5f111079642fd589247d298f3</image>
+    <start>01:30PM</start>
+    <finish>02:00PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Late News</title>
+    <desc>End your day with the latest on the day's top stories. ABC News has reporters across Australia and around the globe to uncover what's happening and why it matters. Presented by Craig Smart in Perth.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InVPYW1PMEVVOCt1aGQzQ2xBSVFQZUE9PSIsInZhbHVlIjoid1YwV0MrK1lZT0Uxc2tYUmxPYXNITms2a0JVTDUxaFdFalZLQzB5aWw3S3dGWjA2MlwvREgwV0p2VlJ3U1F3a2Vya3gyVVlLQ05oNllhYWpzNHdPK1wva21HTnNRZ2dSeCtrVExtYW9IRUJoXC9Hclg2MURiQkFMTVAzTHBOMWsxdWh6SDlWa2UwOUkxbGN4TGczQWRsZHU3cGZlaTlnUWNmTTdyRitIRVwvcmxuQT0iLCJtYWMiOiIzMzBlM2RhZjFjNDJjMjVlYjAzZTIxYjlkYWMyMjM2MGU3ZTFjY2I2ZmNlYzAxMmM5MDlkZmUyZTk3NDE1YzgzIn0%3D&amp;signature=68ee4be28431adbb736ec46a79c862237370a206fa62d103f834cf7095260c4f</image>
+    <start>02:00PM</start>
+    <finish>02:15PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The Business</title>
+    <desc>Alicia Barry brings you the latest in business, finance and economic news. (Final).</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImZzaWU1TFlTRkpQejZsSHNqSzM1aUE9PSIsInZhbHVlIjoic3RPVzlkbm92TWJoaFhqM1wvcHNza216andGZ0dvTUpyU2NIQTh2ZGNER2dqSHFVcnJNMEorNG12SUxoTVBqS1NQd1Z2cStudVdtaW1LZUx2NVFkV1g0UnFFY0pWSjJWakR4ajU5NFA5cmhBQmYxNVFubk9MM0lOMDVPZlBVZjMzZWFMa2RFcEFEekY3eE9TS1pcL1o0cHl1RXdJdHAzWHY1Umtubm5RNm1cL1hZPSIsIm1hYyI6Ijk4ZDNmZGE3ZDMxNDNkMWIzN2I3YWE1MzhmYThkOTdmYjQyN2IwNTBkMTQzNGIyZGQ3NWU1OWExNzVkZjMzNzcifQ%3D%3D&amp;signature=ee80a4b6f40b61a755d85f7b089feeb197af3dfb769ade0a6a5dc138b3d50abf</image>
+    <start>02:15PM</start>
+    <finish>02:30PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Takeover Kalgoorlie</title>
+    <desc>A rare insight into life in outback Australia, as six Kalgoorlie teenagers share their stories, aspirations and ideas during a transformative five-day youth summit. From the team behind ABC Heywire.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlwvQVwvaXFmZExlMjNOUzM1MHlFR3VZUT09IiwidmFsdWUiOiJSbGQwSlFzaHpTNGNaOWxnc3ZcL09mVDFrTlhGZzljY0Q1U20rcTJTTFlzQlVqSXRDcG1pczhzcmh6a0ZYTWp2U2h5WllHZm40dHo0VjBrcjlyREZuSUNDSDFLcHFpYzJnQUkxSFh3XC82dWpqUFdYbVc5djNhdUhXT3FCMXhMZjJxNSthazhlcXZCakRXcnJXZklwTmRGQ0VPUnZsc1FRQWI1SXNNNDlMUHY3Zz0iLCJtYWMiOiJjNDk0NDNlNTE1YmE3ZTE0Y2NiNjc3NTlkZmRkMmMxNGVkMWZiMWY2MmRhZDBhNTFiZTMyMmY4NTJiMzM2OTM2In0%3D&amp;signature=67498800a1a5af25b99150f7787110214f210e3e2f57d73e94f92473e44d8861</image>
+    <start>02:30PM</start>
+    <finish>03:00PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>DW News</title>
+    <desc>The latest international news and the day's top stories from a European perspective. Our broadcast partner DW brings you live coverage from Berlin with updated reports and expert analysis on the big global issues and events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IitvNXB6VU9mUFZPNDZzS25iYUc2R0E9PSIsInZhbHVlIjoiQWVcL29aaDlZQUtpRW9Ja3QrXC9Vd1wvMHIrczBWQXNWRVJEN0ZUU1ZiUTlhdXF6R0lqMm1LU0ZQaFBwVGs4eFRvQjdOU1ZvSlkzckhCekhhVzhteVJYMU9nNDh3YTJNSDlQMENMZzJKMFBkVElva1hhVExjblg5ZnIyTDJGUXMrKysweDJ0Qjc5WkVVUkFCSUlxUGMzZWNicmRGbzZSZ0xhMytiV3d3aCtVaFwvRT0iLCJtYWMiOiI2YTJmZDkxMzQ4OTg2NDMzZjRkZDFiOTA2MWM2YjVlYjhlZWNmOWRjMDQyMGEwNTM3MGJlODE1ZGExNmY4M2Q1In0%3D&amp;signature=0a55315370303ce3ae313165abe9e2581efa2ddfdf55caa4e2d41b5652897570</image>
+    <start>03:00PM</start>
+    <finish>03:29PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>7.30</title>
+    <desc>Sarah Ferguson presents Australia's premier daily current affairs program, delivering agenda-setting public affairs journalism and interviews that hold the powerful to account. Plus political analysis from Jacob Greber.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJWa3NkcDBQdm1KVGZRWDI4MHNGR0E9PSIsInZhbHVlIjoiYThCQ0lwVHpvdHkzekp3RGNVNkw4Z0IyREdSOTZKc1NjVlwvRGdITUM2Z3pYRERzamVvNUxiUHkxTWh0Z1FoSEUyNFhvZ3J1dmJpZHpCbVRtSVVRc1dUUUF2OFVNODA2ODkxWDFmb3BJdHd1MWtOR0VpTkhaeGJObGE5Y0l6dkJ0IiwibWFjIjoiZDBhMmFkMTY2YTZiYzc5ZDdlMGUyZGZlN2FiNGQ2N2NmMzlkMDJkNTllNjEwMjU5NzFjYzc1ZTIwMjhkMzQyMyJ9&amp;signature=43f3344fbffe012464a263aebbd2529bc0425248d09f06bcfc8116f9d0159ea9</image>
+    <start>03:29PM</start>
+    <finish>04:00PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>DW News</title>
+    <desc>The latest international news and the day's top stories from a European perspective. Our broadcast partner DW brings you live coverage from Berlin with updated reports and expert analysis on the big global issues and events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkxYeHBEdTRPYmZ2SytmSHp4TXZVUEE9PSIsInZhbHVlIjoiTEJcLzVNXC8wd1wvRG84ajVuR2RUNlM5UTRWZ1A2MHNmbjBLXC9JUXdRTHdZdUkyc211RkF4OHlLcDdPSjZYbVVBTTc3MEMzTWViSTMwd1lsVzk2c1k0enFhcTRFMFc3bkZBTllpK2Fub21UZE9zR0VoQllxRW9ONVlmUVVEaHJpTmVGc2cwWUpleXJsYnIrSFQ4cXZtZE1cL1I1ZHp2Wm83OUZ4aENQQUg3Z0t0Ync9IiwibWFjIjoiNzA3NmZmMzEwMWI3N2NlNzhiMmVjOWZjNTgwNWZjMzgxNmQxODVmNjM3NTI0YmE3MjI1MmEwOWY1NTlhNzVlMSJ9&amp;signature=70a3da08f769f918d4aecde7eeeed20ae493f0b2294f5612497bf55a13c6ad80</image>
+    <start>04:00PM</start>
+    <finish>04:30PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The World</title>
+    <desc>There's never been a more important time to stay in touch with what's happening in our world. Girish Sawlani presents the latest international news from ABC News correspondents as well as interviews with experts and guests.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjJSWjBxbzZlRGR5R0MySFJ3alRhSVE9PSIsInZhbHVlIjoiWWVxZEdvXC9HSEJMYm1zZm5OdkN5dVJwaVAwekNLZWhkWVJSWVVJb3IzWEIxSGhoMkQxTkowQUJPb3BtR3hEeEVVM05qZVNEeTAzdlwvQzJmeGRMZFdcL1BaR29ERzV3TlJSaW5nRDJSa05POVNqSnNVK3ZZalZrNERWNUExTDdpUlNwSU5iejZwN3pBNTZQclYwb1pHWDh2dXF4bGRBclVvQjd2NEgxMUhoM2RZPSIsIm1hYyI6ImFlMGVmZWQ3NzI3ZmU5NzhjMzhhYWI5YTQ3MGI3MjFiOTMyZjFmOGQ5MWQyM2EwMjg0MWZhNTQxYjVlNzUxZmMifQ%3D%3D&amp;signature=8828fd63c10d9cafd02127ba47af69922a6d189f115337fd171d9cae9027c7fb</image>
+    <start>04:30PM</start>
+    <finish>05:29PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>7.30</title>
+    <desc>Sarah Ferguson presents Australia's premier daily current affairs program, delivering agenda-setting public affairs journalism and interviews that hold the powerful to account. Plus political analysis from Jacob Greber.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik1tZTNLNTZIK1JEXC9ZdVwvNEJjS1ViZz09IiwidmFsdWUiOiJUNnpQSVJzdnc4Z0tBTGxVZ01PSzBPZWV2d0pWTmVsQWgwN253TkRuYnhBNFh4Z3RDUjJjWEhJUjRJOTBjV3JSMzE5Z252QnNpdVNkRjUyaUdSYlpuUytmS2s5TXhlYldSWTZ3dnJWcHpJK3ZCRWEzNzBKY3JhQ25ESlIwaVY4WiIsIm1hYyI6ImM2YmZkNzdlNjdiYTRkYzRjMTBhMzQ4NGJlZDhjMmYyODQ4YTcyZGI1MzZlOGNlZWRhM2JiM2QyYWQ0NDA3NTEifQ%3D%3D&amp;signature=9588227d9bc89bea861b9ecb74f8561a8cd18d7db521238f7acf174e147b2262</image>
+    <start>05:29PM</start>
+    <finish>06:00PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>DW News</title>
+    <desc>The latest international news and the day's top stories from a European perspective. Our broadcast partner DW brings you live coverage from Berlin with updated reports and expert analysis on the big global issues and events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Im9uZFFxS0pMaGlubXNpN2F1YXBpSXc9PSIsInZhbHVlIjoiQ0w0U1U3UGNMS29jYUdJdW1wT21ncVJsQ0oyVGxxMnd2MWR4WFwvSk5iNWpWcEFEbkN3dlFqbGUxUGR3eDk1R1l0OG12QXlPYW1jVk8xbUVKK2c4WFozM1BVN2VWZkE4WUdncEhra3FpdlpDNDlWVWFtTm9SWklNQTdENGtUVmRWMklTR3FtSDVJYlhvVHhxcHdUMUVJUks0QmxvNVZYa1wvaDVseVJvMXdMMXc9IiwibWFjIjoiYmIyMDBjYzJhMTE4YjJiNmI5NTU0ZThkZGM3ZTNkMGI2OGIzYjUwY2QwMDU5MmNjYWYyYzFiMjIwYWZhMmJiOCJ9&amp;signature=3eb31a936a45f4a40802556ddcdb04afbaf7eed3f57f28e5dec170e256cd1603</image>
+    <start>06:00PM</start>
+    <finish>06:28PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Expanse: Nowhere Man</title>
+    <desc>In 1999 a young American dumped his bicycle and walked out into the Great Sandy Desert in remote northern Australia. Why did he go out in the wilderness alone? And how do you search for someone who doesn't want to be found?</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InRPXC9LSllUdjBLNitEV28yMFNvOGlnPT0iLCJ2YWx1ZSI6IkU0ZFJKUkNDNEs2bk1WMXZZQmlvZFlFSlBqRWNhVFBTQTJaNCsxQjBRaHErWiszN0l3Uk1QQm9Pa2xNVzFrcVFlQkQ4Vzl1SERrT045bG1zVzY0dmlYOTVCQkoxQ3NSVkwrQ3N2c2JLcTFHWDVYWVJaWVpPcFdObUZvQkN2dnVnVElhbXdqajZRYWVWdXh6ZVRMZDFJcVNhSGluVTZRQmF1UlVHNUljQ3NcL0U9IiwibWFjIjoiMTYwZWM5OWUwNDkxOWU1ZGRmMjljNjVjZmRmYWExMzZmMDI5YjU3NDE1ZTQ4NDJlY2Y1OWI3NDYzNDk4ZjM3OCJ9&amp;signature=5de2114886b305734498987a440654667349e3005a29e4749768b401fc168644</image>
+    <start>06:28PM</start>
+    <finish>07:00PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>News Breakfast</title>
+    <desc>News Breakfast gives you the morning advantage. James Glenday and Emma Rebellato bring you the latest news, sport with Catherine Murphy and weather with Nate Byrne. Don't just start your day informed, start your day in front.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik5QTjNna0xvVFwvcHNPZlJMWHVvUllnPT0iLCJ2YWx1ZSI6IkRPM3hZU0F4eGk1N0VzZGIyTERUN1FGSU94ZUFxTTdkNVFNY2JldWphN1B3SmZNYllmdjRieUV3c1pJR21iZlwvY2FLemNcL0xGMzVwdEJRWVJaQXNIMGpFcHh1VFcwTkFjSlBLdDBoMXhDXC95T1lRVFhcL2FoSDc4aWxiT2VSR2YyMHN3XC93cGhzb2NQQkxQMm1UbWFDaDBsTkVKR0xVQ2U5aVpJRVJhdDMrZWdrPSIsIm1hYyI6IjQzYmVhYTE2Y2U3M2NjNmIwN2E1MmViNzJkMWUyNzBiYWVjZmQzOWJmZWFlMTIxM2VkYzk2ZjM2MDQyOGEyODcifQ%3D%3D&amp;signature=e2f5d2187e7028dd86acde20eef15aa7e679e46a8c6b6f6072524584c16acb9d</image>
+    <start>07:00PM</start>
+    <finish>10:00PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Mornings</title>
+    <desc>Stay in the know with what's going on this morning. ABC News brings you up-to-the-minute news to fuel your daily conversations so you can stay connected and follow the discussion across the day. Presented by Kathryn Robinson.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlMydUpzTkRBNHZzdlltWUJZRExaa1E9PSIsInZhbHVlIjoiVyt1NXM4bFZScnBCejIrMFY1UlJmemxaVml2b3FmOFk1VTUyYWhESUpIbFZWcUNuZWx6UXFBZXVcL1ZabWZ2WFNCSXkwTUo3UVhvQ051ck1uNnJUV01maW1XRjBoWWJBU1dxR1ZhVkdJWFhhT3NZT0Z1XC9BTFwvb0FuYTczWmhGSnRUWm1ZSTZIQkdOVkN2ckcrcVl4b2ZMYThCVXpuUXhtNVVVZW9QZE5ZTHpNPSIsIm1hYyI6IjBlODc4ZDdkZGZmZmM5MTBhZDJjMWE3YTIxMjQ4MDQxOTE2MjZjNGJjZTQyMjgyZjJjODI2YzM5MGZlODFhZWUifQ%3D%3D&amp;signature=a05f78779ebfeae181be7875fad9149bc84ac0b030c61ef5a0a21b1dded05be8</image>
+    <start>10:00PM</start>
+    <finish>01:00AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News At Noon</title>
+    <desc>The leading news at lunchtime. Ros Childs brings you the day's top stories and the latest news as it unfolds, with reporters in the community across Australia and around the world reporting on the issues that matter to you.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ikhabk9QMFRjZzl0UXB2SklMNGtvXC93PT0iLCJ2YWx1ZSI6IitDXC9xSURndzF2SkI0Wm5PVHpkZjJXSWNKQXdnTUQzMGFpeVJJVTFTWGtoUEdMN3NcL1NNVjN6V3B3SHpKSDZOS3FBc2YySlVnUTlhNUdNeVpDaTBabEhXUTN4N2trUm04ZkIzVUxpMnNYK1ZsN3BQamJjWTZUVTdYYWdzZSs4OFBIWlBBQU5jckZcL2c0RDEzeWxpZGlBM1FSN0FROHpGeHZKQWhcLzZ1elI5ekU9IiwibWFjIjoiNWI2N2Y1MzJiNTc4MGE0ZmY1MzEyNTkzNzhiOWUxYTk1NzY2Y2VjOWFlYzFmMTQxYWVmOGYxYzhlNmNjZjZkMSJ9&amp;signature=f368f6db7288451a695f2d0bd8a4c3934d31b7c14109a8f7c179edfa6bb162a5</image>
+    <start>01:00AM</start>
+    <finish>02:00AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Day</title>
+    <desc>The home of breaking news, rolling coverage and live updates on the day's top stories. Stay in the know throughout the afternoon as Fauziah Ibrahim brings you the latest news and analysis from reporters and guests.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkhGK24wS25qXC9cLzFRZ0V3Y21MSGNHdz09IiwidmFsdWUiOiJjZm9YWEQyUzNySExKUU1mbGZrVTdCcTg3QVdsXC9vN3RraXZsWklmQWVDT25TYnhhVUFcL0U1TVpxcU5odTJnWkMwVlpZOXFvWXpNdzFkYVlUVkJ4VkNnS0h2TENhUjZzS3hDRXl2NTAycGVkOTJrRTl0N0lFMEh6Qjh1QmxsUzh2aE1QVnpxYXgyKzN4OGZrSDR3RU5DN1hCWlhrblwvaUpCOUtMMGRwRUc5bUU9IiwibWFjIjoiZDQ3MzE0ODliM2M2NjFhYzBjZGZjZTI3ZGZiOTJkNzBmYWQzMTVmMjQ5ZTcwMWMzZDlhMmNlYTE1NTcwMmRmOSJ9&amp;signature=7387c1029a2b8a604fc16ab7209f4ef95ac7e29aed7c99100c695a8832c668d7</image>
+    <start>02:00AM</start>
+    <finish>04:00AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Afternoons</title>
+    <desc>Wherever you are stay in touch with ABC News through the day. We have reporters in more places, to tell you what's happening. Fauziah Ibrahim brings you the latest news and information, interviews and live reports.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Imxlbkh2NkpQd085UHd3c1Q2NzZpR2c9PSIsInZhbHVlIjoiMjlMSEhzblFJcHNpbFNFK3J0aWNzQ3JISWFTbitZTmxBeHk1eWVrVmtNb282elN3M2xFOFVYcnBsYWM0V3JEQ3paWmtOY2UxVjZlclwvRE1SRUQ1VTFsVzk1UEVGYlN3dStaNmh2Q2pNeXdMck9zQTdwQXpjUWxsNm92VngydzFmeUY0M0dRNDlEYWJtZU0xbzhVVXlOZjl0M1ViS1hwUDB2TFBJRW9acm9aTT0iLCJtYWMiOiIxYjAxYjJhNDMzYTc3OWY5Y2M0MjI5ODkzZDlmNTdmZmM0MTgwODcwY2U0MmJmYmU4OTgzMjZjMDg0MzFjZjkzIn0%3D&amp;signature=983deb6cbbcc32e2f42e922cd90c477a813c07d97d4c138956558a46d0dcd4a2</image>
+    <start>04:00AM</start>
+    <finish>05:00AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Afternoon Briefing</title>
+    <desc>Everything you need to know about politics, national and global affairs. Patricia Karvelas asks politicians the tough questions and talks to key players and experts on the issues driving the news cycle. (Final for 2026).</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik5OMGx2SzR1VjIzVW9hMW13Zjg2MHc9PSIsInZhbHVlIjoiZXlwRHdNVlB5N1h1ZE90K0QyZVdoSUlTVjVYT1Y5aFMxbVVaNklCTm5TRmNOenM4K1llb1llXC9hWGhKT0lJUEFhalBRZzc4dnc3NzV1XC9nVGZrK3FZclFoT3FocXB2eTArM3B4T0Fld2F2OG1ZeWFOelNxcFVIdm56WkF0d0RFTW5DSDRCVGdLRWNoYU9ldTlYUUE0eGxXalRVMlQ2djlRVmJIQW1Hc2lsaU09IiwibWFjIjoiMTM4NjZiNTliYTdhZTRiZWYzMGMwYmRjMGYyNTYyMjA5MzMxYjU3NDE5MDRiMmVhMzE1M2E0ZWU5ZjkxYzhhMCJ9&amp;signature=811d946f99caab5998c4698affbdb88b2ca0d4a34263d3a852d52144e2452710</image>
+    <start>05:00AM</start>
+    <finish>06:00AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News With Joe O'Brien</title>
+    <desc>Joe O'Brien brings you a comprehensive summary of the day's events, with the latest breaking news, in depth coverage of the top stories, live crosses, interviews and explainers to bring you up to speed on what's going on.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImRHZkRhN2o2TmlTZVwvcWJOVWpSckVBPT0iLCJ2YWx1ZSI6IjhGYkk5NUFVZkVlTDdoT2tmeitcL0hWNjBxRW00XC9RMmxIeUhlZ2NPYkk0R0NmdXFEd1lcLzU4UE12N201bHRtY0YxVTlUYkRcL1prbUFsVE9IbzM1YmdENkJpWWI4eWk0YVVZZ0ExV0I4Nk5OWXlIN1dsbTEwRzBsaE1GUEpKaFlcL3Y2akhjZTBuRTBrN1ZNUjNweDVvZXBcL05TcjRYekthbGlHMHlWdGUrdlZYQT0iLCJtYWMiOiI3MjY5MWQxYzJkZTIxN2JlYWY5ZmIzNzg2Njk3MGI2MjIxYjlkODNiNThlZDBiMDAwYzE2MGMyOTY5YzRlZTI3In0%3D&amp;signature=86b700d1697b558adacc2766c024e1cfc99e2a6e729e0ed9523efd267d1fb475</image>
+    <start>06:00AM</start>
+    <finish>07:00AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Hour</title>
+    <desc>Joe O'Brien presents the day's top stories and the latest news. From your neighbourhood, across Australia and around the globe, ABC News has reporters following the stories that matter so you can stay in the know.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Inh0M2pZN2RVSVY1MCs0QVlNUWIyNWc9PSIsInZhbHVlIjoiY296QmRhTkt4a0pTN2lpSTVJWGRrRG1PN3NldFdWRzlKVHU1eFN6OTd4KzU2M0dWbW1wZUdoZ1YzdVoyZGpUYkUrSlhWc2dnVnlCRDhpVzhCcHVjaUphdjAyaXpzQm9cLys1UzRTXC9cL2l0ZkJ6MjQ0dGlkbFZrcEhtWjhmSnFGTk9ONHViZmp2WWFPbzlmWVFmTVFmSWVmSXlXWFZWdUVndHZHeURFUUdiR3VNPSIsIm1hYyI6ImY1YjY3NzgzOTBlZmQ2ZGQyNDVmZTU1MWFlNjc5OTVjNDQxMTE2NWQ0OThiM2M1NzEzNDkzMDdkMDFlYzc3NzYifQ%3D%3D&amp;signature=cae22948d37757189cd02369bc87ea5549759403f7ad57e417b43355782ab623</image>
+    <start>07:00AM</start>
+    <finish>08:00AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC National News</title>
+    <desc>There's never been a more important time for transparency and trust. ABC News brings you the day's top stories and latest news, with more reporters to tell you what's going on and why it matters. Presented by Joe O'Brien.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjQwUDRXa2ZkSmlGVGxQZmF6dHB2U1E9PSIsInZhbHVlIjoiRFA4UnZIMFhRTVhQOWI4bWc5RG0zR0FkbFRcL04wYTNLWWR2OVBKT05aeGZmQktiRWhzSW5ZNXBcL3NIWThyYXFYUk1DMEx0K1N6QU1qZHc1dU1wd0d1Y1JoRDZEUWk4REw3UThXWlVRcWFLY0J3SXJwOXdIT0Zqb2pwdFwvZmptZXorNXV0bjdaSmt4YmR1cFVoMEduZkhtUEk2N244V0FGUEVXU2Y2TWZcLzJ3cz0iLCJtYWMiOiJlNDRiZjk4OTYzYjMzYmNkZDI3ZGQ4ODk0N2M2OWQ5MzBmYTlkOGY2ZGJmNWJmNDcwNDA3MWQyZjcxZTQzNTUzIn0%3D&amp;signature=abd82904e40ed919213864788525b088d0bbbf21c7990f05dc3bd4a9103b2761</image>
+    <start>08:00AM</start>
+    <finish>08:30AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Evening News</title>
+    <desc>When you need to know what's going on across the country and around the globe, turn to Joe O'Brien for a comprehensive roundup of the day's news plus original reporting on the issues that affect you.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImcrT3c4eFRLemx5cTZ4K05WejJ4TWc9PSIsInZhbHVlIjoiWWRRd2M0NWxOUlFEcFRKMFM5MU0xNmgrS05mbGZcL0VDN21oV2RsaHhkMnIxRjlsWENwZGhCMGF2eWFvK2RXSE90MHdhMUwzOUc1Nm1heGlvR3NYeUFWWklMWG5ib29cL21Qa0tOTm1LT2k4M2lWZzBhXC9EQ0htUlNNbzJQYlR6WTN2QXlTdGIrNjFDejFFYmdPMnNweThHZlF4dllUcjN1RFpUU29tMFRUM0hFPSIsIm1hYyI6IjU4MjRkZDUyMDNlOGIzOTY1NTdjY2I4N2ZjMjVhM2FjNDA3ODA1NjNjOWZiZGQ4OTlmNzE4OWEyNmE0ZWJjZTIifQ%3D%3D&amp;signature=1e54f0fd7d57e3c09dd5d6069e7f710709df8a2ff21a0827fde5a46b3f77a5de</image>
+    <start>08:30AM</start>
+    <finish>09:00AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Tonight</title>
+    <desc>The latest breaking news and a comprehensive roundup of today's best stories from across Australia's states and regions. With reporters in more places ABC News tells the stories that matter to you. Presented by Manny Tsigas.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkNXOVo4MkprUUh4SStacWl3UUtsblE9PSIsInZhbHVlIjoiZlBIOWNpdkZXak53bnp1N1AraVZCd0xJNkhXanFtaktaYzNPVnUzQ0lJXC9YNzRrTGhDV1V2QkhXOW0weTRpSHZRY0R5bXFPTTIrbWhKV2VWcUVPVG9jdDVnY24yQ3RzbVpNSkdJeGV0RVhuUlQzUzdtS004endOY1FMRVwvaFc2Zys5MmVZSVUzYUV4SUtEMFNWVUxCd2xVSzdBVlE3dzV2VnQwM1M3aWp1OHc9IiwibWFjIjoiNTBiYzJiODc2MTQ1OTI5ODIxM2RlNGExZTc3MDk3NjY3ODgxODFlMjQxMDM0MmI5YjZjMzc5ODc2YjBlZWQ5ZCJ9&amp;signature=d4795e65f7aabe86859c89d4e261a0b44bfc017e7fdffdcaa325b3f1bc62de4b</image>
+    <start>09:00AM</start>
+    <finish>09:32AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>If You're Listening</title>
+    <desc>'Unprecedented' is a word we hear a lot lately. But the topics in the news are rarely unprecedented, often we've seen it all before. What can we learn from history? Matt Bevan digs into the past to understand current events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IklZQmdcL2dlbE03Y3R6bUhTSlVXY1B3PT0iLCJ2YWx1ZSI6Ilwvb01icEZlSlUyOVgxb0NjY1BrdGRXMndmdlpOeFFycnQxMEp5NDhKeWk4NXFZZzBsR0ptTzcrNVN1Z3lFWGtCYzBCZmJEc0poMm9iNEYraFpoeW1MUDVhc0xqSlRkdVkzSGpWMDBFQ1R4azhmQnZaMCtBcTA4Y1UxNU8wRlhRS2hhUEd4QmMra0VEcGNpbVpaSFhXQStTajREbVAxQVNFVzlZdUFpT0VqVFk9IiwibWFjIjoiMDdmMjc2ZWIzZjdhN2JmNTkwN2Y4YzE0MmVlMjJhZTBhMzdhNzZkZmEzMTIyMGZhYWIzZjQxMzE4NmFiNjM2NyJ9&amp;signature=58179a0b6f525ef6638f7e2ab62d32cd2f880e456dc9bfc44c1a6d191d045b99</image>
+    <start>09:32AM</start>
+    <finish>10:00AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The World</title>
+    <desc>There's never been a more important time to stay in touch with what's happening in our world. Manny Tsigas presents the latest international news from ABC News correspondents as well as interviews with experts and guests.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InJ2R08zWHNYYnkza2NhamJWUTJOY2c9PSIsInZhbHVlIjoiM1lKcnN4d05hU0ZRS0U4eVU5czRKdUpuOXF6b0xXVDhmc2N0T2FwbWNZaXp0a01GWTNWdWl4cGxKbFp5N2VhTWtETnowcmRpaUVtZmI3UlVicGRGcno4bVNZUlNiR0NBbVlCcWhsODhOUzFpT2U5TFdnRHJud1hYNUJ5Q241SDFFSUFUYkdiTTkzXC95ZXZYOVhUODA5QXptelRvOFdUYzdZd1NIeWxKMCtoQT0iLCJtYWMiOiI4YTI4MTdmNjg4ZmJiMGNiMGU5ZTE5NWYyNjU1YmY5YmJkMDcyYmU0ODFlNDc4M2QxMTNiMTFlY2MyYWU1NzIyIn0%3D&amp;signature=47d0928991f57a8b30cfdd407cc108c2f6ceea7312d9a594af6bffaf5c88bed2</image>
+    <start>10:00AM</start>
+    <finish>10:29AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Foreign Correspondent</title>
+    <desc>Thousands of Ukrainian kids have been stolen by Russia since the war began with many ending up on Russian adoption websites. We embed with the undercover rescue network working in a race against time to save Ukraine's kids.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ijgwb0xhUmZCOXZyeEt6QWcrVkFWanc9PSIsInZhbHVlIjoiN1ZXV2xcL1FVTVd2N1JKclZuNUJ3cE85VUJnK3VDK1ZUMVdMTFwvWEdvZFFEaWNQQTFxT2JnUFNRU256T1dpWEJZUFpUMGRmbEhuazd6U1laYjhuQ1B1Uko1WDRVUDhZR0ZGVlVFVSs5amJLWXh3SjFwNUViYjJHXC9CK3hUU3hRaVdnYUUzRmxMUDFqeGd1cXgwOUduYmxBTjc4bDB5WnhyblhEdjI4MUlXZ3FjPSIsIm1hYyI6Ijk4MzUwNTE5NjY1N2E5NjkwMjQzZDA2YTE0NjAxNmI4YzIxOTk3NTZmZjU3YmQyODU3ZjJjYWMxYTg5Y2E5YmYifQ%3D%3D&amp;signature=3099d9857af096cb6c1c1c0fc2c15f4fe3250ce81c0d47a215e650ed6aa1743d</image>
+    <start>10:29AM</start>
+    <finish>11:00AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Nightly News</title>
+    <desc>The home of breaking news and in-depth coverage of the big stories from across Australia and around the globe. The ABC's network of reporters cover important stories and all the news you need. Presented by Manny Tsigas.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InRxZ0tiXC9MS3RxTmlOQVN6d2oxMFlRPT0iLCJ2YWx1ZSI6InhCQXRBUHF5TFhBQnJpcGg1RXhJcmUwQVk3VHdBOExsY2QraFhZdHRvYkxEM2M3ZFhTVjNydkhYTVwvanUwSzRxT2pGUEV0K294SU9wcmRrRVRBY3hFSDlCQmFpN1JqYzJENWNBOEV4ZEI5ZVd2RGxRZDZ1OWtyNmFXNUFwS1JSdXd3XC9KZnRJR3FmS3dhd1VCaElvcXowU0lucHdyVVh0XC9MMnQwRzgwTUt6TT0iLCJtYWMiOiJkMGE5YjE5NjdkNGRiYjQ1YmQ1ZDM3MDg3NzA1Zjg3OTUzZDJjZmVhMmZkN2NiZmY5YzFlNzE1ZTRlNTUwZDIyIn0%3D&amp;signature=114a01c0f2712827de6e6e56d728b1824f96bfb93bd1fcdd541af2c50de20e7d</image>
+    <start>11:00AM</start>
+    <finish>11:30AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Asia News Week</title>
+    <desc>From China's advancements in humanoid robots and the workers training them, to Indonesia's Australian-inspired coffee scene and Singapore's hawker heritage, join Yvonne Yong for the best of Asia News Week from 2026. (Final).</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkhqV2RnV1ExOVNXcVpJd3gzdjNOZmc9PSIsInZhbHVlIjoiV1JFMm43alZ4eEVzWFNIejg1YmFSdWN5YnhSbGNmc2QraUhveFlVUEVDWVJERkhOdTZDSVwvVTgza3VcLzFHWWVId2h5WDJcL2ZlbnZcL2UzQ0VsNkIzb3Nrb1QrY0hPYXIrN1N5TENpUVRpTVdyWTRIZ1BraHU2U3hkaWJ3R0Z1elljNUZFR1YzYjc2ZFExNytcL0hLaThUNXhBVHllZHZKV2tBSERodEMrT2kzNzg9IiwibWFjIjoiZWUyOGI4MTRkM2M5MzAxOGIxZmE5NDdmYTEwYTA1OGYxOWM4ZmMxODBlN2M1ZmZmOTdmZWVjMTJjOTM4MzdmYSJ9&amp;signature=6de130e4cdf23decb6750712fa4ffbcd1084c9c9ee2b182a61d3483cabda70b7</image>
+    <start>11:30AM</start>
+    <finish>12:00PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Late News</title>
+    <desc>End your day with the latest on the day's top stories. ABC News has reporters across Australia and around the globe to uncover what's happening and why it matters. Presented by Craig Smart in Perth.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InhxcFpHRTdZdUtcL0d1XC82RlhEMENLdz09IiwidmFsdWUiOiJORXNCRlhENGE4OFlubUhBeUhaclFPdm1vS1Fud3NydlwvRzQ3d2l5VVE5aFA2XC9yaWVZM0cwYnhodU1hODFIM0NkMktsMzBvcXlROWRlZmQ3S3gwcGhGcEJXSFViVXorRndHeHhZS3A1VWlWQUVkUEhXYnRzdXppWkEzQk02RTVtXC9KUTErSzNaWCtIYmhoNGhUU3lPN0p4T28wOHN3eXRZQU1IMmlkV1N4XC9zPSIsIm1hYyI6ImEzNTgyODRjMGNmOWQ0Zjc3YTAwNzgwODQxMGE1NGU3NDFmYmUyMzFjYmE1Nzg0OTZhNGJhMTlhNWJiMGUxZTEifQ%3D%3D&amp;signature=1636d6d0e9ec6a413e4d488d6c15101e0adaab32d51671f5d67745b6d88141fa</image>
+    <start>12:00PM</start>
+    <finish>12:30PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The World This Week</title>
+    <desc>Girish Sawlani brings you a weekly roundup of international news from an Australian perspective as reported by ABC News correspondents covering the Indo Pacific, Europe, North America, the Middle East, India and Indonesia.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlQxOUpjZWVTXC94WmdYQmtRaDYwRkd3PT0iLCJ2YWx1ZSI6ImxQWnI4c0xRdFVQeWdDb3ZIZ28yR3RcL05UWWJiZlRUYmNsODB0bGlmb2tsTUxxTTVPeTltdHdDN0liRTRyRUtJKzZWWG9RVmFubGQ4U3dMemx1Q1JSV09scCtjNlZmSWs5d3d4ZGdyWDU0aFpzTmZEdElVYVFRNVdcL1h5XC9MQXJJQUJiaDRFeEdpWjQ2V3ljMzNLRVVhMGlSNWdBVmtJQzVnUG1jK2dvR1lTbz0iLCJtYWMiOiI3ZDg0MDQxYTZlMGI5OWM2ZDU5ODA1Nzg1MmVlNTViYjFkM2VjYzNmNjFhOTQ0OTY5Y2RmMGZmODhlYjU0MzQ3In0%3D&amp;signature=2e33d780fd6c9e84264fb2fc11fdabfd614a628dc19bdb2d51e944fbd4c628f0</image>
+    <start>12:30PM</start>
+    <finish>01:00PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Late News</title>
+    <desc>End your day with the latest on the day's top stories. ABC News has reporters across Australia and around the globe to uncover what's happening and why it matters. Presented by Craig Smart in Perth.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlA4WTlZekpsclZzR2gwMVdqaDdwTVE9PSIsInZhbHVlIjoiQkV4YjJXSFwvYlZEMlEwZ0VJNURFbVA3emJITFwvZHBMOExzaEZLR3c4SWU0NDNsNUR2K09mVkdzSEpRMTNSVG1nblhJZVQwSlpac3BTWW9SNkQ0ZllCdFNLZ3oxU2VHM014SEQwdlgxT0dsT25BdEhXdUx4Q1FMUFFIWGRlSUhjRzErejQxWGNFTXhYbCtKMTFQXC9ma2pITldGUERZS3E1UDFvWVFxUWx0M2g4PSIsIm1hYyI6ImNlZjY2YmNiZDY0YjU5N2E3MWMyNTM1YWNlY2I5NGE4MGYwNzU5YjJjNTFhNjYwNTdlNWI4NWUwNjM4N2MyNmQifQ%3D%3D&amp;signature=c91cbee05641bf9ba0d957f2219ec8d2d97014853c6c0f4f09f7896d37b3505a</image>
+    <start>01:00PM</start>
+    <finish>01:16PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The Breakfast Couch</title>
+    <desc>James Glenday, Bridget Brennan, Emma Rebellato and the team hear from some of the guests who have appeared on News Breakfast. Plus regulars including our film critic Zak Hepburn and foodie Alice Zaslavsky. (Final for 2026).</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IitBcit0MzdsS0x1bnY4bnY5aUZ4K1E9PSIsInZhbHVlIjoiTlN1Z09xa2l2UFZKYllKT1dLZmhiMmw4NVQ1SldEdDFJWGE2RXZuek9hWlpETVBFRGxPeEMrTkV5QkI4cEZOYWdmcjJpR1oyVmgwa3luc1dsdEpKWVZhS3ZjNUx6RFdtYVlQNzJnSDE5bWcrQ04zYTBJNlZpZDM0bEpPS2l2S2lxdVhicTlCZ2E2cndjTVJtYTRPdHZETW5RaDV6bit1REZHMG5WRmV5MDNBPSIsIm1hYyI6ImU1Nzc2NzFiNmZmYTU5MGRjYmY3ZjZjMWRmZDg4M2E5MjViOTRmNWY1NjEwYzIzY2RkMzM0ZGE1MTQ2ODU0MDEifQ%3D%3D&amp;signature=cd297b5bc00cd5c7058832153bfea707ae3f72e00a0d075aaec2daf2ca2d708c</image>
+    <start>01:16PM</start>
+    <finish>01:46PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>If You're Listening</title>
+    <desc>'Unprecedented' is a word we hear a lot lately. But the topics in the news are rarely unprecedented, often we've seen it all before. What can we learn from history? Matt Bevan digs into the past to understand current events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IngrUHNMdHhDc0xlUmhrRVJ3N3piS3c9PSIsInZhbHVlIjoidTdxbkJ4NEVhSlg5QUJBcGwySmFvM1MydlI4S2wrZE1hK25KWjdDd1c4cDlLYjFpQUhibmZFcjJVNEp3MDhwR3M3U015Q3NJQlJ4cHI3cWpcL3JadjNkRWtyQThBOWZ5M1creHNmeHV3SXJMUFR0RUczdzQ1YjhVOVBMYVNvdTdJMTllRHR0TmxPb0tRSEp1Nm1qbG5cLzYwK3VicFNJTkJVMFwvd2c4b2Iyd0tjPSIsIm1hYyI6ImM0OGQwNDBmYmMwZDYzODBiYTM5MGU1OThlMTM2YmEyODZlYzk5ODNkY2I0OGRmMzc5MmMwYmQ0NDQ0MWVjNmEifQ%3D%3D&amp;signature=dbad1a8ad8ae5af5e7e517af1715e0ac6e617e1d73f68bf512ef443e3ffeb2fe</image>
+    <start>01:46PM</start>
+    <finish>02:12PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The Pacific</title>
+    <desc>Guam faces a massive U.S. military buildup aimed at deterring China, but the expansion is driving up costs, threatening ecosystems and raising questions about sovereignty for the island's Indigenous people.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkVBSGZsTXJzbWVaWDRIa0ZOMFdFUXc9PSIsInZhbHVlIjoiSGxoaTE2SjgzVThMblUxblFHVjJvSzBReGNBUjVVdW1HQ1BVY0pyRWNjQ3NEV0RIWmJxTHNFaGxhMlV3ZHNmQk9FYXEzZkZhNHVFc3pvQWlteEtJS2FjeFJkaVRoUXg4WDZ4bTVHbUR1ejlNSXB2YmgwV3poYmhjM0RBSlVEXC95YlRKdm9PN0MwZTB6bXVkbjRNcU9DUU1odHRpenEyUXdMK2hXMUFTRkpOZz0iLCJtYWMiOiI1NjQ4ZTgxYmRhYjVhNmEzMWU5Y2MzMDBkNWIzZWQxMjI5MTI3ZjQ4NjhhZmE5OTViMzdmNzhmYjc5MGE3YmI3In0%3D&amp;signature=881a426e39067cd2218524919da21cb4ee21671f1be2a53c01b4c9d0270efe86</image>
+    <start>02:12PM</start>
+    <finish>02:43PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC Late News</title>
+    <desc>End your day with the latest on the day's top stories. ABC News has reporters across Australia and around the globe to uncover what's happening and why it matters. Presented by Craig Smart in Perth.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjRVeWdjanlZSFZ3WmxhWEJ3NFVwR2c9PSIsInZhbHVlIjoiaVZBWjRsK29YSWMxU2k0aDlYY0FDQ1B2Y1luM2ZFVzRDT2ozSkJuZVwvcFwvK3U3eWxsaldkZ3A2N0hpSzJpejZUcFB5aHBUekgzQ2hFYTlBbUdBak9ER3RZU0JJSmRwOG5xM3lHNmhQWVNiMXBqb1dNN0JkcUk4bmw0UTFRXC9RQjJ1NkkwV2E2QytCK3pacnA4SGxYTEpqS2ZvbEk5WUlWNnd6blZ1ZnZBUWtvPSIsIm1hYyI6ImNlMmQ4ZDUwNjRmNWUxOWNkMWJmODA5NTlhZWU3MjgwZjgyZGI2NmI4MjViYzJhYmQyZmQwZDA4YzQyZDNjMzUifQ%3D%3D&amp;signature=89554c5696fede10149d2f974ed4efdc716ab4e975e58de0c2b968313ccd10c9</image>
+    <start>02:43PM</start>
+    <finish>03:00PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>DW News</title>
+    <desc>The latest international news and the day's top stories from a European perspective. Our broadcast partner DW brings you live coverage from Berlin with updated reports and expert analysis on the big global issues and events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik1OYVZObzhYZExaSmVFYzIyc0ZYYlE9PSIsInZhbHVlIjoia1paOWNoYVYyTkRXRzlKcVwvZkNVQ1JQMEZvT1hqcUYwdnVqc2FJUmRGdmFUWGFsSitvU0tkTEZXNHg0M21ENWNoczd6TjlmTzZUblErcWhjaFJQSVJPT3hwXC9BbW1MR1wvbnVlUElIcTRkcm9zNmRUamozMFY3dEdiRDkyOFF3Q1EzQ2xjbGJwMHh3VTRKQVNLTXUrcGViUERleXZtT1VVVWM2ZXVsckRNR29zPSIsIm1hYyI6ImZjOTE5ODQxYTAzYjg2YjQyYzA2ZDY0OGU2MjY3M2QwNTRkYTI5ZTRmZjYxN2IyZjgzZmJmNzJjNGI1YTA0NWEifQ%3D%3D&amp;signature=377902c6c7815227b97e54ab10fa1f7f56dbe6e7b1e5f51c082d757b80fb85db</image>
+    <start>03:00PM</start>
+    <finish>03:30PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Focus on Europe</title>
+    <desc>What drives people in Europe - politically, socially and culturally? How do Europeans lead their lives? Stories on the diversity of the continent's people and places. From our broadcast partner DW.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImRzeGlnQUNzaENLS1NYampTb0ZNUFE9PSIsInZhbHVlIjoicjdmcXhmcVBzeU5DejhQajVCSFNoTXl5cE5SVklcL2tXbDBKZ2h1eXZkZlRmeFV3bnE4SDBWaStWWnZBWkhyTUdJVlc0UmZcL0xEYjBlTEluY3JWVDJPblRGS0lYZDhuVUVERERFZHBoV1I0WWFDVm9kbzIrMDRRM3hjSFZ5QmZKYlF1T2U2OWNLN1ppeFliNGIzb3F4d3RSUk5QMEx3RmQ4K2NMQjQrbW50Z009IiwibWFjIjoiZTU0ZjlkYzlmMjA1ODQ3ZmIxY2NkYjJmMGZjYzlkOWRmYjRhYjQwNzFjYmQ2MTczMjllYzE5NjhhYTllNjg0MiJ9&amp;signature=7983d39d601bb450d81fd241a812a60771c3e4981008b39aeaf169d0af735bb9</image>
+    <start>03:30PM</start>
+    <finish>04:00PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>DW News</title>
+    <desc>The latest international news and the day's top stories from a European perspective. Our broadcast partner DW brings you live coverage from Berlin with updated reports and expert analysis on the big global issues and events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImlZeFwvRW5CeFJjSDNXZVN5WkZ3MmNnPT0iLCJ2YWx1ZSI6IlF4UUF3K201bFB1OXVmUmdwdGR6U3dXWXJnVFNiMUxtSjJDbjBNQjVjWGdcL3JJMHA1N0pjUlFiK0VQNFwvaGdLdUNoK2JMMWxxemR3RjlZdzVIZFhJZUZSbGhZdW9DZ2ljaW5EdjVZVGF4eWNLR3d0V1Fld083OEpvUXJMdDFTMlwvZEc4M0lkMnh4dTlqWWdPTmNrRnRkYWs2eFwvdjhVdjhMY3MxbitqcU5vRjA9IiwibWFjIjoiNjA0ZGE2OWIwOWFkYzBjMmFhYzI0Yzg5NTk4MmM5OWIzODRhZmQ4YjI3NjYxNWUwN2I4MDE5NjE1NDg2NmZmNiJ9&amp;signature=6a383311b3732c4a631603c974211988249ce611337ac23fd144e425a09808e1</image>
+    <start>04:00PM</start>
+    <finish>04:30PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The World</title>
+    <desc>There's never been a more important time to stay in touch with what's happening in our world. Manny Tsigas presents the latest international news from ABC News correspondents as well as interviews with experts and guests.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InplNlU5VytLTWpPQVNmc3hHWlMxSnc9PSIsInZhbHVlIjoienRzOHcrZjhweHpyQ3VUQUVaVnllK0w3Z3dMOU5MbEJNSHFVSE9pYVVybWJUbytNNHFWVEdOZW0xb1BtQWNoczJ2ckwwaE5CVXlCZFNRV3BBQU44dXNjc0xPVDNCd1VcL0lETFdQWnUwNnY5V2p0TXZwek9jUE5pOHBLMCtNZG5aSmptb2pJSFVwRUpCVlFcL0dWRFphcDNrc2dvaGREUVdmVWJac1wvM3ZqU1JFPSIsIm1hYyI6IjNkYzIzN2I1ODcyZThkM2RiYTJiYTAyMTFjOTkxY2E3NzY2ODQ5OGUxZTY0ZDY3MzRlYmFhMjIxNDNkNTM0M2MifQ%3D%3D&amp;signature=e1d23084394b11e5716fdb72f3282c0eb4520a52a2cdb0b1754e99b39ceedcf9</image>
+    <start>04:30PM</start>
+    <finish>05:00PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The World This Week</title>
+    <desc>Girish Sawlani brings you a weekly roundup of international news from an Australian perspective as reported by ABC News correspondents covering the Indo Pacific, Europe, North America, the Middle East, India and Indonesia.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IktqOW1vWStVSDE2aHUzTmVyRzR6b3c9PSIsInZhbHVlIjoiXC9jaU1JaDZHODlVWTNDZVROd1wvRWd1NnNPdktMdjBVK2ltem8xS2tlVlZUUzRYcG90bVwvakVqSENDRUFLNW1mVm9lOXJFVllUdDRrZDZvNGdhSHpxMmp5SjM2RDBUSzhJYzJIekZVdDF4S0I4ZG5zVWUrZFZrczZhbjV0VUNKcUV5SUo2YUtRMGVObkVLRlwvcnFya05kRnQ0VzZaMndOTVwvQzRoTEtTdDdYWEE9IiwibWFjIjoiMThkMzc2ZjQ5ZjYzYTk3ODVlZDhlMWVhNDFhYjE5ZTZiNmRhNDY0ZTdiNGY2YjRlNzM3M2I1YmMzZjY1MjhkNiJ9&amp;signature=8ee161cf406787b167c1c65aa593d95a1bcb649e0882b18ccb4464787afbe56e</image>
+    <start>05:00PM</start>
+    <finish>05:30PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Asia News Week</title>
+    <desc>From China's advancements in humanoid robots and the workers training them, to Indonesia's Australian-inspired coffee scene and Singapore's hawker heritage, join Yvonne Yong for the best of Asia News Week from 2026. (Final).</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ijljb3hpamVqZnNxdDZHZVV3N25PWnc9PSIsInZhbHVlIjoidlZSREFTOWI4OHFqTGpcL3hIaisxZGJncnhvYXFCbzgzRWRRRXpWN3g0eCs5VXZWSnAzSVBKbmdEVWRQbmhHb2laZjBXMmRuN3dSemhPb05OYkE4WHNXMklwSVUyRlk5ZXNSajhZeVdJcEpLMXRRSEhvTGJYYnF6WmV1VzhuNmRoSFN0K2kyZ3ZsdEVnZEU5YkRqNjZ0R0ZEQ0hSOWdZeEx5XC9kQXZxKzcreTQ9IiwibWFjIjoiZmRmMTliZDA1ODhjODE3ZTIxNDU0Yjk2MTQzNWE5YTg5YzYyMTVmMDYxNTEwODA3MzAxNjYwNTcyNzQ2NTdhNCJ9&amp;signature=d38dccde4effbb4b49963b8083a54270c110cbe702b0240d007f973313f10b78</image>
+    <start>05:30PM</start>
+    <finish>06:00PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>DW News</title>
+    <desc>The latest international news and the day's top stories from a European perspective. Our broadcast partner DW brings you live coverage from Berlin with updated reports and expert analysis on the big global issues and events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ims4c0daeUkzMFBxSzBIRVA1NmlaK0E9PSIsInZhbHVlIjoiYlpWT0tsY2o3dHkzZk9VXC9aZ05pOUZGeU84cnBEMkVhcTB0S010NTlGUHo2MW5zXC9PTHlSYW8rK2h0XC9qYjFQT05kSGlZcG1wXC9HM2p3TUNRTHVSNnZGOFYzaGxjXC9EZkpnSlp4WHdGbmxMdFwvYTZRclwvOHdaMitFXC9hRTdJeFRoQytoR2h4VkZVWmhoWkd1UHZXU1lwU1liVjc5U25PRFwvelZuazRcL3RxRnZsND0iLCJtYWMiOiI5YzVkM2Q2NzhlMDg0MTFjNTUxM2NkZTlmMmMwOWIxZTNkNTcwNjIzYzM3OTAyZGMxYTAxOGQyYjY1MDk5ZWFkIn0%3D&amp;signature=cfe1a6fff77cf5a0dc2c0a2ccc8841a1659112d08afcf4d0f6f15e6c5fad77ed</image>
+    <start>06:00PM</start>
+    <finish>06:30PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>That Pacific Sports Show</title>
+    <desc>Tiana Penitani Gray and Sam Wykes wrap up 2026, revisiting their favourite stories from the year. Plus guests Toea Wisil and Mitch Cooper reflect on their journeys through sport, adversity and inspiring the next generation.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlVaQnc4bDVzWTJ2cFZBbW9MeGdLdXc9PSIsInZhbHVlIjoiWDFIR3pCRUhpdGpZQVwvR3JrSzVFUXhYc2gyTzdhd1pDMGNaOFNoU0VEOERmSGllT1BYK2c3V3NHRFJSNnhydlwvK01rOExwRWlKVHBTbWJ4WElxNjJ2b0pRc0JlOFdPSTc1U1F5bHZubG5KMHd5WTlNOEN5S1huNzR3dmNRVkw3UVl3MmRWeE9xMHV3R1wvQUxKUTk2dzdQUE1rQzVzS1djd2hwK3FabFwvWDF4dz0iLCJtYWMiOiI1NTViNWNiODM1ZmFlMmRhNGM4YjViNzhjYTYzM2NmNjA4NDcxYzc1M2MwNDIwOGU4NTRjMzgzMzFjYjRjMWNmIn0%3D&amp;signature=254a38853c1a2f4f1090d674ee76fff74f61a33c1907459ceda63f47cba5c67a</image>
+    <start>06:30PM</start>
+    <finish>07:00PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>ABC News Update</title>
+    <desc>Start your morning with the latest headlines from ABC News, updating you on the day's top stories and the overnight news from across Australia and around the world.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJXQnNQXC9uRUxJbzRpamx2dzRkRmFRPT0iLCJ2YWx1ZSI6IkhWc080WkdSbTN1RzFOTnc2UjZ4R3IwSFArd3pJQW9BQUQ1MERlS0lQUGdWTWQxMUFseUNnNWZudzVFODZDS2hBZ1wvWWFBOEQ5SHB2RHlhR2NtMXhPQ2NrY1pmZGRFTVR5c0pGZE0yNzdXaFpLazFJRkZONGZIeFREVHVtemxDNWp6M1wvUEk1ZVNEMUVxU2xsOHdLY1wvZExCS29ZVVZyZVRNaDJzTG4rU3hVaz0iLCJtYWMiOiI0NDM5ZGNhNTQzYzk2ZTBjYWJlMjQ3MWU5YzNiZGExMjUzZjJkM2Q2YTY3Y2M4N2UxNmVmNDRmMDhhNmFiNWE5In0%3D&amp;signature=f503dc579b822c3b846882eb6cc9ee954b10ecbf7a39f5cab62f59b357102731</image>
+    <start>07:00PM</start>
+    <finish>07:03PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Btn High Specials</title>
+    <desc>In a BTN Special we ask young people about investing, explore the history of gold and why its value fluctuates, and find out what multi-level marketing is as well as cryptocurrency.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlJXcDJcLzA1RG9XR2JDY1NmSEtcL2FKdz09IiwidmFsdWUiOiJ2YkVyRm9aZ08ycUdQYVdVbVdHRGdQUXhlRVJpMjdXS2FxNGxKVStsVlRsOW51RnZEcWMwSkFRRXpaSk1zckc5Z1dDNzZjcGsrcFdnc3k4MitDUHlxSjFxdlFlSU9vTlA2ZERDUDZyS2s4R0xXVGpabjc0RkdQSE5KeWZMaElcL2xrbU03MW9YQlM5bXJhWktuMFRjYkVoUXlhQk1RT3ViVEt2UzBMTkVNeFlNPSIsIm1hYyI6ImRlZmZhNzAzZjMzMzg5MzNhODNmOTI5MTM3ODI0ZWRiZjdkMzc3OGQ3MjY1OGUwOGMzYzFjNjM4M2QyM2E1M2QifQ%3D%3D&amp;signature=535ffea0426f9301701dbe460941acee6cbdd37787fbd0a262eef34715e9a923</image>
+    <start>07:03PM</start>
+    <finish>07:30PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>The Breakfast Couch</title>
+    <desc>James Glenday, Bridget Brennan, Emma Rebellato and the team hear from some of the guests who have appeared on News Breakfast. Plus regulars including our film critic Zak Hepburn and foodie Alice Zaslavsky. (Final for 2026).</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IldVUkt6SFNKcitYZEg4QTB6clFHb1E9PSIsInZhbHVlIjoiK0JKb3RqS3VmaGtOdFYxaXJmTVlSeThCS1o0VUEwaTZpSEpqWGlIejJmbVVLMWgzN3VOcTQ1ZFZ6THBidFwvanFJRXVQVExIbWpZamZEUlQ1MkVtc243QkRhdGRtYWtBODZMNVR4T0pGdkszbldnbnF4djd6S1NscHFWWXJkQ1M4bDJNeTNtWlFabGZIUFkwSWQ1QUFNa3lYMlJMRGZRYWpadjdNXC80UUgwdVk9IiwibWFjIjoiYzdkYmRmYjhiMTRjNTlmY2I0YWZiMDkzM2I3NDdhMzEyNTcxMTBhZjczOGQ3ZDEwMDA5NmQyM2I2NmUzOWQxNSJ9&amp;signature=5b93c9ceccd673beeb7d822bec04995a5ffb29c26580190a24e77d08c87c3a2b</image>
+    <start>07:30PM</start>
+    <finish>08:00PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>ABC News 24 AU</name>
+    <id>ABCNews24.au</id>
+    <title>Weekend Breakfast</title>
+    <desc>All the news you need to start your weekend. Johanna Nicholson and Melissa Mackay bring you the latest news, interviews, politics, culture, weather and global affairs. Plus sport with Daniela Intili.[(96057)] </desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlY4aFJVdmdjRkx6MDgyUWN4b0d3c2c9PSIsInZhbHVlIjoiMlg5aTBWd0NMWlBQV2JBbWZ1VHVWSVpHZHh2QWhZVXlCM3dHcUdXUUR1Y09EYk11OVwvUHJJdDNFRFFSXC9vdldnemJIM25BWUVSbHluSnh1NkpxNXNldkdxaWFxWnNxZGlHYkhpMk5BblFPejNrUENrRW5LeGdNQ1lrR2ltNVY2VzZRMDlMdkZhWVNheTJ3N2ZreDhxUnZFNGdqaXU4N3ZmT3kzdkE1ZE1EYWM9IiwibWFjIjoiNDljZDA1NGMxOTM4NTJjMTgwODUyMDhmZjc1YmJhMDUyMmIzY2M1ZWFlNWJlYzc0Mjk1ODg1ODBjMGY4NDA0MSJ9&amp;signature=5585aeda67ab17b433ddcbc37217946a0da9cc7ff4904db2f379383d74db16b8</image>
+    <start>08:00PM</start>
+    <finish>11:57PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+</tv>

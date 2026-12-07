@@ -1,2 +1,733 @@
 <?xml version="1.0" ?>
-<tv/>
+<tv>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Noite Desportiva</title>
+    <desc>Exibi??o e repeti??o de eventos, resumos e jogos comentados das modalidades do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImE4MzI3bUR6OCtlRTZXU1dCWUdzMXc9PSIsInZhbHVlIjoiVGg4SlFxZGJYSmZ2VHV2eXNlYUc2b2xLa0hvZ1NhdmFBZHNxcHV1eTNnNVBleTQ5UGsrY1hyZ1IwaFFMTTZpREFXbnRZckdrTzdKakJjSUdRWWtUMTNhQWJQMFJIODZzY0ZPTGRodDVXM002Yko3QTRMVEh6dUNDRno1dTFzaVMiLCJtYWMiOiI0YjQ3YThmZWZhYzIwMzkwZTU1Y2I0MjczYTc4N2QwZDMyN2U3OWE2YzZlZjU4ZDIxZjI4MmRiNGI2YTY1OWQyIn0%3D&amp;signature=71ba5d574f48cb9de6aaa0cf2345f773259edad4282282a762b06bed03cdd082</image>
+    <start>11:00PM</start>
+    <finish>05:30AM</finish>
+    <date>07 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Flash Porto</title>
+    <desc>Programa de not?cias e coment?rio do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjdyWlduMjRpcXU5RnY3dnYydVdxZkE9PSIsInZhbHVlIjoiYjJnXC9wcWhKUFJCUjVKSEVXSmZXNjZtR3ByRGhoNldxTDlmQTFJV0JiUFVIN3kzQWl0ckExSmdzXC8wbVh5VXpYU1ZkNDJcL1BaUlNlZmM5M2dST2ZUKzhaZmNaVWZqRGRmZ0dVQldRTVJGSENsMUFUcld6eDZNenEzSllkclZkQm5sV0ZNeTF6TEk0VnhOSjlIYnBiYmxpaURqbWhLOGRaMHhFMTZNWTRPUEhTeHJGZnF0VzhibHpwNlRRVnBvcHR2U3drRExhZVFpcElJcUNvUGhIQnpoSnhVU1lHVHdycE9JVXlwdlUrNm93M29sOStLV244eHltTVhlcE8ySzcwMiIsIm1hYyI6IjgwOGU3NzM4NjQ0ODk0YjFjMzJmMzY3OGMwNzY1NDBhNTBkOGY4N2M1ZTJlNWQxODE2ZjNkY2IxZWVlYzgyMjMifQ%3D%3D&amp;signature=5a4bb5691c43ca869cf9434386abd9a3a0f37625f09d5bcf4b4795b1cb482c47</image>
+    <start>05:30AM</start>
+    <finish>06:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Consult?rio Compacto</title>
+    <desc>Rubrica de sa?de e bem-estar do ?Porto Canal. Emiss?o regular durante a tarde; o formato conta com especialistas para debater temas m?dicos, promover a literacia para a sa?de e responder ?s quest?es dos telespectadores.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjNcL2ErY1YrZXM3OEtCNFVVZjFjRXBRPT0iLCJ2YWx1ZSI6ImVvcFVRc0IzSnhPYkVUXC9tSll5S0FseDJhQ1lEOFwvdWZMOVRXbnFiWWRjR0c5d0ZZWDM4bkRNaXl2NlZTYVIrZFlWNnBlRmZKWmpLbldLZ2t3WG00aVJNT0p2OFRiWnRMdlg5SEE1a0VuM3VEcmtkUlJKdnZYSUhWTjhUZVRxZWs0MmM3dGZJXC9UM1Z2WkQwa0FzTlJjZFZlSnNmNlQwVHdhbnlwS3YzOURuaitqdDB4VlROdHdYTzFjNnBTSkVxSTBJNEg2Um9mUU44QUREWVg3RFwvSXBpOUJrbEhUUFFKTEdzeG5Vb0wxMnpnSUI1bHZ3N0pCaWxzbmVjeXVGNGp5IiwibWFjIjoiZGZjZWQyMTY3YzIxY2UwZjI3ZWUwOWMwNzhmMjVhZjhiNjA1MzA5OTdiMmJkY2JlOTQ0ZmNjZGU4ZmM0MDAxMiJ9&amp;signature=379bf6695d44969313b5877fb66b046238fdf1c4c5498019dfe8035255879a17</image>
+    <start>06:00AM</start>
+    <finish>08:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Especial FC Porto</title>
+    <desc>Toda atualidade sobre o FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InB6NGVOaU5LR3lwTU1WNzRtenMzeUE9PSIsInZhbHVlIjoiejN1Y2t5Qk1oTHF3c0wzU1g5bFBBMkhqbkl3cWJuVlBBTUh2QTd4aGMzWndCemFBQjFCQ01ad2JkcmUwbXM4Nm9DRitIZ0V2WEVNQ2tGblNKa0UyXC81OEdZK08zRVJSbVwvWU1FY2dKZ1J6eWVJd1lCa1loUlR5U1hKK3pIZjRqeCIsIm1hYyI6ImVjZjE2YjBkYzdjMDM1OTE0NTY5ZDBjYjU1ZWZkNzgyZWIyMjlhOTU0NmZhOTAxYjRiYzYyOGIwOTZhY2M2YWMifQ%3D%3D&amp;signature=1a07a4b3fb78806068d2ad078a745f5112a6d1face3a5f74590c2139d8f76f12</image>
+    <start>08:00AM</start>
+    <finish>09:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Vencedores Como Sempre</title>
+    <desc>Programa de entrevista aos Campe?es do FC Porto nas diversas modalidades.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkE5TmpoZGcyZUxMKzVqK3I1TUJDamc9PSIsInZhbHVlIjoiVGxVT0tjVjZPM2l6akNLNnNrVlJDbFk0Z3JlZXZsYW5na3laQmhPTnNSRzdHV0h4SjdXMkhDQkNJcjI1emtxbGZMSWl6K3cybDM1eGtaRSs4SjAwNkFPV092RTBLV3o1NFBwRUc1cHFrU0JMdmRKU09KWkl5TjdvRVcxM3c3RDg1RW5TaHdzVytPVVBwYktDb0s3d3BSNHJXSTNkY0FGZ0ZMQnllZzBGOVg0cE5VdER2XC9uMDhPMVk5VXJDZmxUcUc1bVZkR3lWTjRGYW5jUTUxb3QrZXAxaDVLXC95YjlISzk4enR2MHIxbVlyWk5vYjR0Wk9yNk91R0tEcUZuaHpWIiwibWFjIjoiOTE3ZTgyYzI3MjU1ODZjOGI2NmUxYWFlNTdhYWE1MzhhOGZhN2YzNmZmNTgzYmM1MDU3YmE5NDUyOTI0NTQ4YiJ9&amp;signature=fac734e894f616604f087d5535e9c461fdbd8337ae752eb98755cc34a8aadd38</image>
+    <start>09:00AM</start>
+    <finish>10:00AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Manh? Desportiva</title>
+    <desc>Espac?o dedicado a repeti??es desportivas dos jogos do FC Porto B, FC Porto sub 15, FC Porto Sub 17, FC Porto Sub 19, Andebol, Basquetebol, Ho?quei em Patins, BCR , Voleibol Feminino e Futebol Feminino.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik5CbkgxQXZTNFdlMkFiYXRobTZiTUE9PSIsInZhbHVlIjoiRVpBdHRhc2xrdExWXC85M1gzbmRKSUlJK0NsUjVsQWVVVk5LdUNwczZZazArUTJzV1N4RkhDUW42d1Y3U3FaNnVkb0RHbnVYcTFJVzg5ZWNOK3VrdVwvbkZ1VWRsNEpFTlRsRWtzQjhrdlR6T2FSWXUydGtLellPc3RlUThTXC9LZEJBalpLbGdkNTJjbHlzcHlNM1BnNzJlXC9WVlpSMkN6ZllrQ1VHKzh1U1dOdXpZYXhFK20zWTNOWU1uUUFyS3Z0NW5Xa1B6TVVjWjFleVpxanZ1NWppSVVKeVBKaFdEK21uK0FIMjNKTUpFTzNxTjEyK0NibXUrR2tPd0JHSklieEsiLCJtYWMiOiI0NTg0ODAwMDdlMDA3NWM4YWY5MTM0MjNhYzM5MDJhZDJhMGJjNjQ3Njg1N2I1OWMwNWUwOTQ2ZWZlZTMzOWU2In0%3D&amp;signature=b8807b5c3c46269dfe6bb0f6035d33cd61048bbfbfce2d043617db2c4a94b5e7</image>
+    <start>10:00AM</start>
+    <finish>01:30PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Pole Position</title>
+    <desc>'Pole Position' traz as novidades do desporto autom?vel, a adrenalina das corridas, as hist?rias dos pilotos, os treinos, a luta pela vit?ria em todos os Campeonatos de Portugal da modalidade.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Imp2dWlNZTl5NmtsVFg3VjhkWkJ5RVE9PSIsInZhbHVlIjoiemNqMGJGQ1hmR1JzeEtiNHJSZWlZTGZnajRzVGN5c2NrcVpWMjFoWWsySjJCdGVOXC9WOWVYVU9wYjg2K0s2TFcxYTFBQ043R3gyXC8rbTNRcmxPT2UzajdCSFcwWFlIV09JQ0o5T2g1eFlPaTZzRjZ0VmtPRWJiMm9EQXdtWVF5eiIsIm1hYyI6ImViY2VjODIxMzljOWU3NTI1NTYwNThjMzNjZjliODUzZjUzNjkxZGMzZTc2ZDI2MmY4NWEwNzQ3OWMwZmI4YjUifQ%3D%3D&amp;signature=bf759ae9b9a921cf373415e4876741e7c12b347271f36c403cac513e23a0f4bf</image>
+    <start>01:30PM</start>
+    <finish>02:00PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Entrevista Revista Drag?es</title>
+    <desc>Entrevista Revista Drag?es traz para televis?o as grandes entrevistas da revista oficial do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlwvZk55bWUweFg1bTBBWHBOQjRudnNnPT0iLCJ2YWx1ZSI6IlRzd3EzOHBtcXFyMWVBbnpCNktaemp2amNudERNR0w4ZDR6NkhNNnRybjY4V3hBcXdqR1RSNEo2cjJrSGRxbkZIZVZwMmxGM0I3UUxEeUpZdjdGZkdESlRtazJTTGdObk5jaklBV3VJdDd2QW9WdzRPb1BuaUhoK2YrRENyRTlqTTg4WkdHV0JzaGNtSXQxMHV3V2gzMytlRGZMdUZKTFZ3TGZyYkpBamIzVEJXUGNKQmlnU1pHS3lIY3hHQnZSK0V2Zm50NTZLVktzZDNxbkxRWmVETGt4YTN4Wk9sNExCdExmbVVrTTVCTEVqcEptTTFtZEp3T0srVlZYcEJNOVAiLCJtYWMiOiJkMWE3ZGZjNDg5MjFjM2NmMDEzMjU0YjMwYzc5NWMzNmUzNjkxODk0MjhmN2FjNWVhNDEwYjQ5ODE3N2QzZjEwIn0%3D&amp;signature=cc4d64324f74fcf2a83c6124bf5f403f1a1d367d93ad1e070813084f49c11a9a</image>
+    <start>02:00PM</start>
+    <finish>02:55PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Desporto Em Direto</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ijl3U2ZlNkpua2lNVWNsRmN5ZXh5c0E9PSIsInZhbHVlIjoieHFXa09cL1BsVjFpNkFNOW9wcnhKYjRuQU5XWjNsSnBaMDNUY0tWXC94OGx6ZGVERTkrbkdDQWhHbzVXYzFLUVBHaUo2dDNlNmRCTDZqNE4zQ0l2RXdYaGhsdXBkMnAyQmU0dlEzbWplWlRCdFNtQzJxZlJmbTRZcWt3OFVjdjc3R2Z0Y0gxVTFHTGkwWEVMTno3ektxT2sxTG9SRUVBVkUxMEdweGxWYXlCN0dNM21xcVR4M1FGcUl2WjJBQzBaRGVHb1Bva09DWit6VWpYTjkzajZGdEVyY1wvUzV1UnRoN1RjTUJoSWJzM0liOWpzQ1B4ZmFBYU5PZ09JOVpONVhORyIsIm1hYyI6IjUwMWY3YTNjY2FkNGM1MzQzMWYzY2MxMDhlNDlkNDMxNTEyN2VmYjE4ZWI5ZDk2M2I4OTFjYmIzZWIzODk5MWEifQ%3D%3D&amp;signature=eec6c32180b2f965e1cb97bfb3dc1c79996b430e1d4bf9a17facb9dac2e8d499</image>
+    <start>02:55PM</start>
+    <finish>04:45PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Especial FC Porto</title>
+    <desc>Toda atualidade sobre o FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkFFTWZYN2Fpd3M3a0EzdVl2RkpkY2c9PSIsInZhbHVlIjoiUEhpUGsyU1FjUGVLTzRLa2lzaTd3VStrWCtCcjh3NllabUFWdVdPZ1wvVGJWWDhpTVpJZW1OV2d2ekhHYUJTbnhFUGlBVXB1bzcxVlhYU25JQW9GcTNpMWFVQW85UGNaNEx0WUtaRU9XUFYwRWd4Q3BIbU5uY1wveHREbHZyY1hDdiIsIm1hYyI6Ijc1YWE3YzIxMjg5ZjZlMzFjZTg1MDZlZjlmOTM4YWUyN2ZiOGQ2NGU3YjRjODVjNDViOTBhNDlmYTlkZTE5MTkifQ%3D%3D&amp;signature=9ad29bd0fd69cf186b22633368a66677c72f0ee8140486026b85ebf27b32457f</image>
+    <start>04:45PM</start>
+    <finish>06:25PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Desporto Em Direto</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik95V05zeHhPTXJHRkJHTG9UbE0xS0E9PSIsInZhbHVlIjoiZGVjTUdwME5CSXJUTUViTWpZelg2ZnM5ZzBOWW1zQjlQUUFtKzc2UXQ1eWw5T1MzWVVmR3Y0eHkzb0Q2cWNQZEU1SjRjK1lEZm50TVBWdTRsSFRpNGs5XC8wVW5RZ1NiOFM2WGNib2xTWHo1Nk92OFlOVktidyswa3hrNG5xeTBrYlh2dTVrbnpJQXp1MXFFTWtMY0haWE9DQ3BqZVJ0Y1h3eVNsQVdzVGp0NWlCbDB0OEVSQ3hESFh4ZzgxWnlWbkRyNEFUOUNjdU5zcFdBRE5CTDFPOUh6dzgzdkpOMWtYTjFqZWZ2UDVrQ2tTWnJBSExUdTdBbEdRZjQyQ0dnQksiLCJtYWMiOiI5Y2M1M2M2ZGVlMmJiYzFjMjE4NzQ3OGEzNTljNWY0YzY2YTNjY2NiODdiNTM1NGI0ZjNlNDg3ZTE1YTAzNmI0In0%3D&amp;signature=d8f0eee49623eb75ef2b3bbdb13afa28b62da82fa8f00500f3dc13082bc67f8f</image>
+    <start>06:25PM</start>
+    <finish>08:30PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Vencedores Como Sempre</title>
+    <desc>Programa de entrevista aos Campe?es do FC Porto nas diversas modalidades.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjlvZ0hTa1h0SmpPOVU2aitlN3lyXC9nPT0iLCJ2YWx1ZSI6IlZQeTZWWHJhUG41dzVPY0IweWpnT2VpOHJ5eVZydHVoWlwvZk1DcU83SG0yM0lOanVQQVFTZDRUSFFaUDFDVWp6ZHp0SlNaRHA0dEtMZTFjeXFQSjc3T1kxZ3E5Nkd3a3VsciswelpRcDU1NTRZN0Fma1wvOEFrUkFNV3JVNTR4ME1wSHVKMHM0c1lPTUkyMSt0eVVXYTlQR1R0OG0zT08rbWVzTmp5ZnBqcmFSdFBNaThuRmp5NE43cVlJNGxIY29mTjNYVVduV0pBVjZmSTk2NndWS3QySWZHN0FoTFlsWDlBTkQ4bWMyZlBSV2VuQjZLSUM1a2FHcUM5Yk4yK2VlNCIsIm1hYyI6ImQ3MTdlZjdlNDU4MTY4OGY3NDcxZDRiNWY0YmY3MjhiMWI0NGNjYzVhY2JmYjYyYWVhMTJkM2JkMDIyMGI4N2IifQ%3D%3D&amp;signature=1f00a91ad9d3e912554cd0877a574fae49b105a4186de27449b216d7aca1646f</image>
+    <start>08:30PM</start>
+    <finish>09:30PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Especial FC Porto</title>
+    <desc>Toda atualidade sobre o FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImVPU1YyYlh4T2FvVmpVbTNlbUlVXC9RPT0iLCJ2YWx1ZSI6IkhmbExWZUpRQzB3Y1A5VUtNeTlidlFBQzkxOGNjTXFZbUZhUkJqTXJYOFhmbjNacjdUSkQ0TzA0ZGk5OHFOZlRHb014SmdFMXV4OTYxdTR6WEF5WWttYnh0S1wvVXEyS3I2OWxVS1ZRbVRrY0M0bllkVUJ5S0kzaGZnKyt2VVl4KyIsIm1hYyI6IjdhOWFmOGFlMmVlYmZjZWM4MjcwOTNhN2I2YzExNDBjYjgzYTUzODdjYTU2ODM5ZTMyMzBkOWVkY2RmMGI4ZWEifQ%3D%3D&amp;signature=3610e32dcbedc32634146e023dd28b399eb71bd74c9f7890aa9b729e2c6d1f3c</image>
+    <start>09:30PM</start>
+    <finish>10:30PM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Noite Desportiva</title>
+    <desc>Exibi??o e repeti??o de eventos, resumos e jogos comentados das modalidades do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjFhRzVycnJUOVNJMEloRitTNkk3M0E9PSIsInZhbHVlIjoiUW9TYkRyTFlhQTZoaHI4Z1lBVkNYVDJiSEFcL3Y5MU0wSSt2a3Zxd3VGd1JNXC9EOGNmQnFOcGxIRTFzZkpEVW9veitTaW1xUE05TTBCc0ExVVI5XC91Ym8yRGo0Wlcrd0dqVTFNK3cxUjJiN3loakZtUGlQTUFSQW9LM1lnZEdienEiLCJtYWMiOiIzNjVjMWY4MzBhOWM1NjIxZDMwYWFlYTVhMWFmYTU2Y2U3MzExMGZiNjVhYmQzZDQ4MTIxMWIwM2YxNWNjNWRjIn0%3D&amp;signature=1824cd02c0f4ebdd456ec285a6d7c25a8293f2c1530cc403c15706ca4c38a72f</image>
+    <start>10:30PM</start>
+    <finish>05:30AM</finish>
+    <date>08 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Entrevista Revista Drag?es</title>
+    <desc>Entrevista Revista Drag?es traz para televis?o as grandes entrevistas da revista oficial do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlNqVkZSNG9PNFlQRFVpU09ueTdYWHc9PSIsInZhbHVlIjoid1dlblFBOWdoMGVDMHhuMXN3MXM2Zk9yWVJ2RDBGTGVMdFJWTGFIZEtEaGF0VENja3NQM09zMkRuXC95NEkxczVmNXJCZVwvTXFnTWpPMVJZSHQ3dEs4N0Z5WlpWN1wvRVwvV0UrdmJkYXBJZXpFU3RcL1piNUo5OUNXNjhLdHA2WGU4NXNPZEE4dHNyQXNQN2JEWWxQaTh4SDZxVFBnS004M3NBNmxmaSthN05qZkw5WXM1SDFWTEZ6aUNtd0oza3R4Z0Y4OUtGZjg0MGFHNkRSdGhjcDBhOWN1ckQzeW5wbDZ1ZEpSMVkwcHNoTFF3V21hWWtvbFo2NFwvV0hzZEZFU29BcCIsIm1hYyI6IjFhMWNjODFiZTQwYTgzZGY0NWZkMWZhZWY2NGZkYjJlNDY2MTVjMzNmNWY4YTgyOTA1YjU0ODUzNTRhODc2YmMifQ%3D%3D&amp;signature=225e35fed5b1d7b9cd3209ac5ad8b02a55376d7632a8d92feb8cf7652cf6e8cf</image>
+    <start>05:30AM</start>
+    <finish>06:00AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Universo Porto Entrevista</title>
+    <desc>Entrevistas aos principais intervenientes no Universo do Futebol Clube do Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImxVcEFoc2lTQ0VXMGErTVhhYUxhWXc9PSIsInZhbHVlIjoiNTEwalhHVk5hVTVDcDF3ZVNYOTE0dWh2QWNPb0RlNHUxUGltV2VWTmlyV0U0cXR6ZnpEeWM2QWx1NEprWUVoRHkzYThlbEx6enBzaEdpbitKSzZuQUIzR2N6QktpNGx3SkljWU9vb3Z1NEc4Sk0yckNPcTdlVjF0RHE0M3FLNU9ickV6ZVF1ejhtbUp3VEdKXC9BeExESkl3WDBOazdseldDV1hZNGcwY2F5SVczR2VuNTV5Y0RUQitsTDVmT3FzWHhYR1poRHYzSXFvV0hiSG13OUlGZlJOMVwvRFwvUHpSdWZ5QVdQREpuMEdoM2NHdmFQMHg4UmtYV25HRHpNV2pCRCIsIm1hYyI6IjFiMTYxZTE0NDE5NTk1MTA2ZWRiYzJjNTgyYTVkNWViOWU5OWRmNjMzMmQyMDU4OGRlYWJiM2Q1Y2ZhMTkzYjkifQ%3D%3D&amp;signature=451d49d0f73c954ed6634bb55cf1dfaccf96d3d1eb9003160b013f83173554b4</image>
+    <start>06:00AM</start>
+    <finish>08:00AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Especial FC Porto</title>
+    <desc>Toda atualidade sobre o FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjJzd2lwQkdqQnR0SytCNjVBMmVrekE9PSIsInZhbHVlIjoicHVqM3VnRzFrbFZjdUt1TElmOXpNVThheFVGR0M5dllJYk41enMrQmNneFJKbmRqZkY4YkxFbWlaaksrYnNFVXVrMnJhN1ZVYlJWdUVSbDhya1VCM0Z4UWh2SE9lOFJRYXNQZ0NZQ290M09KZzdrdTFnazF1aWtXcFNHWStWZFAiLCJtYWMiOiJlYTVlMzE3MTc1NmRkZGMxZmQ0YWEwNGI2MTg4NTQ3ZWQ2MjNlMDc5MWVkNjViNDFkMDYxOWY5Zjg0NGY5ZDgzIn0%3D&amp;signature=2e4f36b6971ac3ce3b7e4357d2bb9db03d26e57678e77b5c08e62d934a2cab88</image>
+    <start>08:00AM</start>
+    <finish>09:00AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Manh? Desportiva</title>
+    <desc>Espac?o dedicado a repeti??es desportivas dos jogos do FC Porto B, FC Porto sub 15, FC Porto Sub 17, FC Porto Sub 19, Andebol, Basquetebol, Ho?quei em Patins, BCR , Voleibol Feminino e Futebol Feminino.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImxiSGpibU9kMWkzOUxHWEI3UkU1Z0E9PSIsInZhbHVlIjoiVjZzdnR3OGlzVlJsR2cxR0VFN1hJNUFXcWtvZlFqYkViZ0hWY0wxZmozc2U5empkSjV0dlo4UWdoWks1VjVQMVJ6a1F0a2pWOVQ5NmFjVUJDNk9cLzYyNFJld2JacGNKTVNPcUMxeDhNa0UzdWFTQlwvN2xocWNOVkxtK2lzNFlBU0QxUnFaZHlxb0w0ZGI2ZWRPUXhwWk5manJNXC80VFVcL2plbzJneHdQa2tGSjBmOXlsWHdXdEpBQ2MrR0hqT282OXhHSzhwM1I4NFg0bFVsTTBuREQ0SFVRcmxYcEdFXC9mT0pDXC9RWUl4Umc5cnVQS2pocklkajdpVGJ1T2pHVGtwRiIsIm1hYyI6Ijk0MmFjZjRkZGVmZmMwNmQ3NzZhZGY1OTliM2U1OWMxMTJjMTQxYWFjN2YzNDA2NGU3ZjdmZGI5YTc1ZjczNjkifQ%3D%3D&amp;signature=874e457b12a0ea40f545374238efcc9efd8bc9c06bc29a29fd1554bc35ed4b6f</image>
+    <start>09:00AM</start>
+    <finish>01:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Pole Position</title>
+    <desc>'Pole Position' traz as novidades do desporto autom?vel, a adrenalina das corridas, as hist?rias dos pilotos, os treinos, a luta pela vit?ria em todos os Campeonatos de Portugal da modalidade.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImN5cTJSRUZkSHNcL1lTc1hseFpvbmh3PT0iLCJ2YWx1ZSI6IjNTaEZPUHJHeXEzemxJckdOT0hVaXpvMDRCVk41c2JSbkZMSnRjZkpYUGx6SUV5bXdMTTJRS3dVR240Szl5R2hKR3dBZWxMOVdWXC96TUN5V0NqSUJiT1NhZDVCbVZ2cjFEa2pUTklnamVIVDZEdmV3b3JhWHBXZVBLWDYxb1wvS0ciLCJtYWMiOiJlYWQyMzU1ZWNkYWI1MmY5N2Y0MjY5MjRjMjUxYTlkODIyYTY2YzlkYzkwYmJiMDRkNGY4MTJkM2ZlNzgwNmU2In0%3D&amp;signature=93f7d9e201816d89b5683094752034f0b574c76c117a1acfd1a995a8e7d5cf07</image>
+    <start>01:00PM</start>
+    <finish>01:30PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Entrevista Revista Drag?es</title>
+    <desc>Entrevista Revista Drag?es traz para televis?o as grandes entrevistas da revista oficial do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InlyYkdPY0NRdXJJWVgrVDBsWXZOVGc9PSIsInZhbHVlIjoiXC9uU3UwcmxScWJVdWJJaXdTS3REaFRaMUUrS0RhQ3l4RzduaDZ1YlVzY01UOEtoS3gyM05QTkF6QVQzZlRGT3JkNDFoWXlkWGlPaFFsSVppb1FTVTR5OXRcL2kxYUR3N3BGcVdQVVoxRkpOSlp2OUJoRzU4MU1yTnRPSG5pVjFCU1NybjVUYmdKY1Qyd2FcL1wvdVBcL3RmUXRWZXZZQVM2SU1DK1l0b1JJYVZ0dDlpYVBiREM0RzZFWXBJNms0aWhTWE9SbE1YUEg1aUdOZzE4OEUrQll0RUFIeFNTZ1ZFeHhvN3NwN1hISGFxdmU2dmgrZGRTdkFrTUNwQzhqTVJYRDg1IiwibWFjIjoiMzJmMzBhN2Q2M2I1M2FjYzRlNTkzYzJmYmVhMTk3Njg1NDBhYjI1MzNkY2FkZGQwZWFlZDQ5MzZkNjRlNWM2YyJ9&amp;signature=e38ea84b41c46b3fbc02a9da67a2507bff774a3afc012cda6835413e7f082e98</image>
+    <start>01:30PM</start>
+    <finish>02:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Tarde Desportiva</title>
+    <desc>A sua dose di?ria de desporto sem limites. As repeti??es dos eventos mais marcantes de v?rias modalidades, condensadas para que possa reviver as vit?rias e as emo??es que definiram o dia.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik96VlIxS2xSeU50ZkpZUFhoRmJqMFE9PSIsInZhbHVlIjoiREl5VXdMRFFmU2RvWHRqRHNDSzBTMk5jc2JUYzA0NDFtRHFTK25lWmRmR0N0ejlCWU16TnNuMUpVbXlnb1oyOFc0TGV4bUcyRmxIaHd2Z2k4RDlOTHZCSFdTREJIQStNR2ZKZHhUR0pSZWUzR28rcXFKc0VXXC9cL3dBcndOYmFlTllESkJFQ3dcL2tJb0F1c3p5YXppNE5HWEVXaFVvU2RJOHlYWVJ4SlwvWlZDSGtBcGVzYkVmamJSZUNneEpWK2hvMHdCN09iTXFFZGlJREs4S0JtNXIwMkV4NDFCeE9tNkdKMENxT1ByTGs1TktrUTV5Sk9Sc0Y0RDlobDFDN1ZneGYiLCJtYWMiOiJkMDY2ZTkwNDFiZmY1NmRlM2VjZjM0MjVkZGFhY2Y0MjUxZjY5MGRlMDE0OTJhODhjNGE0ZTExMTBlYjc4NzhlIn0%3D&amp;signature=8b7084ef0dde06eabc1ada1dc000ddf8af3607d4d3c44ef2a890e807635e0629</image>
+    <start>02:00PM</start>
+    <finish>04:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Vencedores Como Sempre</title>
+    <desc>Programa de entrevista aos Campe?es do FC Porto nas diversas modalidades.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkxIXC9WOTZvRXo0clFBcENCYkc5cjBnPT0iLCJ2YWx1ZSI6IjNpd2JEMzhiRGNpZ3J3OFpaMzFmc0lJNWZhQzdoNjNncDNXc3FnWnRhSXpGOTBpeXQzNjZ2aHMxdEJPcjFvNnhRWlBGNERPZGszQm5KcFJ1STBOT1ZtaTJqWnJKXC9rSldyckJJZ2Nmb3FnTzNWaWhWdTRRd2lUMUJVeHU2WmRhWk1NTEdJTTRKelpkUXNWXC8rSGlhcFwvcjlPdWsxRlVOM2c3R29YVXlPNzJvTmk1c3BqcTJka1VCVzc4OGVKSEszelwvblZuanUzQlpORGx2WWk4MmRaR1kwaXc5cUhFM1UwaG85S2dpK25aSHpXZ0U1ZkFTSzlEQ1dJb1Vhd09EQVFUIiwibWFjIjoiMTBkNDhiNWNjMGJjZjVmOTljMzcxYTEwOGJhMmY1YmZhYzAzYzc0OWYwOTExMWUzZDkwOGI4ZGZlNmYyYWY5ZCJ9&amp;signature=270c7179c980890d75ecc394c00e47f9dd7377fe76dd6bb3cbb2556272fee98a</image>
+    <start>04:00PM</start>
+    <finish>05:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Pr? Match - Uefa Champions League - Liverpool Fc X Fcporto</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkhTTEF1Y1d1YXd5SWx5NlNFcXFBNXc9PSIsInZhbHVlIjoiWWFBNmdUK2ZLYzg3NWhTZ1MwU0RhQkVPenV3SDNSalRNMVlBVXhDbWV3YTNSaWo4bTBiblwvQnRtTFduektMdXBHQlJiY0NKTlhhTVdtdXp3WnZ1bThyUHUxaU5YMFhQSFB5XC9VNXhrREdLa05rU2cwcnRzYVwvVk5FVXAza1RLZXU0dEZTbkljUys1ZlFXS1d5UVZzb3VlSnY0UmVhc1hrMURcL1JRblNyOStCOEI3TGJlYjRjYVwvamRoTEY4S2hyeDRKT1RUbE5hWGppb0VsaWpFSFkyelZmQjlGOWRZV2xTcWxHTWdRdzFnalhDNk5PdFNLZ0xBWTFXVWFoc1M3bmErIiwibWFjIjoiNDBkZjIwZDQyYTY3Y2NiNzIzNzdiNWM3OTI5ZDY3ZjYzZWJjYzQ1NDQ3ZmIzZDRiZGI5NjRjNDI1Mzg1ZTJkNSJ9&amp;signature=18fe4a62c8b96270cb5006bdd9d60d823960abc9a855031f36fcbba1f683a61f</image>
+    <start>05:00PM</start>
+    <finish>08:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Jogo Ao Minuto - Uefa Champions League - Liverpool Fc X Fcporto</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImlCT2daS1BFOUFpdDV3OXNMbW4xWVE9PSIsInZhbHVlIjoiMm9UZFFKUVhvaDhTcGduZ3pNXC9WRDhRaTJxTHNOMWVlaytSVFpxa0tyelJtOHdlbjF4VUxwc25tZE1meGt1WkZvcVRnU3JLZERtZlRPOUc0WWNaUkxUamp1UzZBeFowTnR4S1BrMG5ETU5oRWNPQmJ3T2dQMW1vWTI4N3JYM3BGNDhWN25hamwrdXo0YXNxemp3enpcLzBFS2xqbTJrc04wZ2FlR1JUNldLWUpkRXhud1FZQ1ZOa0NZYkdZRzNNVVFxclwvb2hrV3dOT1l4Qmg3MnFDYnF5T2IzVkFYSXA5M09zZnNsRUpWMit0VGNLd2ljOXZ4cVJ6QnZjNDh0NlhRMCIsIm1hYyI6IjE4YTA2MWU1MTA4OWZmOTYyOGZjNDJkOGZhNjBhMzVlM2ZiYWZlNzUzYTZkNDIzYzQwNGYzMzEzMWM5NmJmOGYifQ%3D%3D&amp;signature=90e8ad190b93a0c274b18575ba3340df3ff03d2834c9e30abb04f055fc53a852</image>
+    <start>08:00PM</start>
+    <finish>10:00PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>P?s Match - Uefa Champions League - Liverpool Fc X Fcporto</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ijk4ZkN6VnlhR3lwQ1hEemp2QmRZYnc9PSIsInZhbHVlIjoiRXozM2RjZFlIaGJvXC9QbkV0dFwvd01zWktPN1g3MTdBekdhdUszTXZ6V0lFa3FzMXkxT3YxVnc4R1JCc29hOXRaQ2RDUEh1NDdqdUtVQjcrQ1JKZDd6c3RZclJLUGxLQ3l1TzEyVkpPVVwvMjl1YkUrYnM5WVRWcG9KRXJUazJjWlVnbVllS2ZGN2h2aGtpXC9jODdubDNWb0RCUFRqdGFXUElGQWtpbkl1NWtsS3dHemU0YUlOYTRVb2VqdkpHR3ZJTFFcLysxYlk0NU95YUFra3hCUk1MVjZXQkZhVllFaUpDOVJTN2NOTXd2dlJsWnFvZ0tLZE9YNUR2eEZKaHNrZ1VwIiwibWFjIjoiODViZGMzMjZiNDgwZDg5YjliOTI3MWUwZjFkMDE3ODM5NWJkZDg1Y2I4ZDllNDBlNzBhODUyYTRmY2FkOTQyYiJ9&amp;signature=bfb88d7065aca9ec8567b2d241757fcf4263aca6ed3f4877c965d6965467823e</image>
+    <start>10:00PM</start>
+    <finish>11:45PM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Noite Desportiva</title>
+    <desc>Exibi??o e repeti??o de eventos, resumos e jogos comentados das modalidades do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Img0aWFxTTZkMDVucHNuWE55VFhXNVE9PSIsInZhbHVlIjoidjlXZDdwQ05IZHIzYWxtcEp6eGhjaVFCWkJ5MHdsRjJFVjlCZXJtU2xjenFUU1wvSUtNMmtPeUVcL2M5bWtlMFwvcld5UjRuTzlMQUlONElnVlo3Z3ZlMnhyWVA3bmlCckZKYVh4TzZPR2Q1U2pGb3MzeFwvWnV3aytvWEwzdWdLWXpEIiwibWFjIjoiODIxNTgwZmJmOTY1Yzg4YmFhNWFkYTMxYzkwOTUzZGE0MjU2OWIwZGZmZjk4ZTE0NDNhOWY3NDVlZTc4MjkxMSJ9&amp;signature=58a780cb8709ab9f9667760a39f679695136980f01336517d1397092d48930d3</image>
+    <start>11:45PM</start>
+    <finish>05:30AM</finish>
+    <date>09 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Entrevista Revista Drag?es</title>
+    <desc>Entrevista Revista Drag?es traz para televis?o as grandes entrevistas da revista oficial do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlJ2dHJUXC9MY0NoZmFieTdicXJvRExRPT0iLCJ2YWx1ZSI6IldxbGd3SkJIZHVQN0NLMGdNRlpHU0tIcVhPVVpFeXhjSDFlNU5zWTA3ZDVadUx2N25ycUcrQkRkYzZUZ2ppRXFRejYxOU5hbDkwTW83TlBiQjRBd2hXR1g5MHI3MTZcLzFBT2ZhdkxVblBPaWpkUG15K1B0eGpnZGc4eDA0NllRK3pDa0tQY0ZQUWl6WEJZTnhGbndRdDVmcmYwQzJRZnNjeHRmWXNQY2V2c1crVnJaMkZtajM2clU5UWo5QlwvWXBrb2xXa3UxWmhDRTV6TzhSdCtSSE9lRlVoSXRHcjd4c1ZYbm1yVEVWbEFEaHp2ZWxDaVRtV1FjY2c3aStvbVVwaiIsIm1hYyI6ImQzNGJhMTQxZjlkNTE0ZjgwYzJmYTIyMjVmMGY0NDc2YjMxOGEzY2I4ZmFkYzJiY2RiNmFmY2MwM2U1NmJhNmYifQ%3D%3D&amp;signature=269805d0581e8dd0a4e9eb3ad566cbb8cd40633a1172e9c5ed5409611d7ebf76</image>
+    <start>05:30AM</start>
+    <finish>06:00AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Consult?rio Compacto</title>
+    <desc>Rubrica de sa?de e bem-estar do ?Porto Canal. Emiss?o regular durante a tarde; o formato conta com especialistas para debater temas m?dicos, promover a literacia para a sa?de e responder ?s quest?es dos telespectadores.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InRTMjJSV3p6bDliZ3pYSG9GRFg4c3c9PSIsInZhbHVlIjoiK29Sc3pKNXVtYkNcL1VUSmNGMStcLzE2UnFKSzVScHJGRVhMQ2FjZTdIUkcxZW5XSFRXNkkyYVorblNzekZoYkdDdXBuMExUdnQyeGR0RDN0cllaYXRRRzhHcEVvT3RBeEVFb2s4QnlObHJUWndVNndcL3BlZUs2TUticjZGbGxyOVNzc0s0V2k2aXhNdWdlcVcwYnU1VlZTdHVwdHhnUGF1cWRqS0VJNzY0bFhyblZSckdLcEJOQkNcL0NEVmdzdjFRVFVzT256UGR0NWdXM3RjWUxtOTVyMGFrc0x3b3JuNW91OE1ZQmY2R0YyQjdBOFBNMmlkWWNKUUhLWDlNYklvdzIiLCJtYWMiOiI2OTQ5NWY3ZTVmMzljNzliMTQ2YWFkOGZkNTQ4MmI2NDIwZDc4NjEzYWVmNDc5MzVhOTQzOTJjOTJmOTBiNTUxIn0%3D&amp;signature=18e29b92e9f5bd59c10e38d94deff8bedfc22fbaf87234b2c0fd0b87bc5af5e8</image>
+    <start>06:00AM</start>
+    <finish>08:00AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Universo Porto Entrevista</title>
+    <desc>Entrevistas aos principais intervenientes no Universo do Futebol Clube do Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjNRTnpSc1lrXC9FSDZDSUNvbmNkc3VRPT0iLCJ2YWx1ZSI6IjlyYmFIbWxGVlB4WXhsMjJGQ0toRDFsMzNwRjdCVTExXC9JdGd5bEtUSnh2UEkwK3FLVk5CeTJTd0Q5WEFNZXg2dTFcL3V3WWtDU09WYmNzMUE2NHRPUERpOUU1NHVXQklubVNBNHg3YkdpUXJ1NEliRUxhTEdhMkR5NkhxT1wvTGl3OVluTHBOdEJ5RHQ3QU9ETnRsTTZMVG5XK2VzT2dESkRDZlZBVlZqQjgrOXZsdExaYUN1VnlWVkVCWXVOM1U0Sm9MbzhkRVRJQ1lBMG1ZcTFiNHpMNkxlbW9wUTRMNHRpT1RaZ3ZaVHE3UWNINmNydTlZc2tyVjl4RjNMU1pZQTMiLCJtYWMiOiI0NGNhOGJjM2JmNjkyNjRiNmJkOWFiY2VmNjNjNjg3YzZhMzU0MWJkOWE0M2Y1MjM2NmE2Yjc2OTIxZTk4YjM1In0%3D&amp;signature=9826701506402259b006656dfe86013c4c0b02dccee8ffaf43a7a2b1f16cb5f9</image>
+    <start>08:00AM</start>
+    <finish>09:00AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Pole Position</title>
+    <desc>'Pole Position' traz as novidades do desporto autom?vel, a adrenalina das corridas, as hist?rias dos pilotos, os treinos, a luta pela vit?ria em todos os Campeonatos de Portugal da modalidade.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik5meHE5bEFFSkhpbUlnZStYdnNBYnc9PSIsInZhbHVlIjoiK0lEMkt0emkxRmhRXC9lUFZBYWs0VjczaVB4aEFWcmFzVE1idlNUWW9pcUZ0UW9QQ21HTElKOG9xeko4K1wvZjZ2ZFI2a2wwNjZXVjhRbU1FUnhpc0g5WFRVNWpSXC9UbEhhVll0ZURuKys0dUtVeGtaU0hcL21oZUx0R0hraTFBcFFTIiwibWFjIjoiZWM4MDczNzZmZTk2MTRkYWY4YTZjYWY4YWJiZTg5ODZjNTNlYzQxYmRkNWQwMWFmMzc0MzczYTgyOWI4ZTU1MCJ9&amp;signature=a06afcbaa971b8051daf22c7f1d8791fe47a1220bb79f7c8229473cb91c6da80</image>
+    <start>09:00AM</start>
+    <finish>09:30AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Manh? Desportiva</title>
+    <desc>Espac?o dedicado a repeti??es desportivas dos jogos do FC Porto B, FC Porto sub 15, FC Porto Sub 17, FC Porto Sub 19, Andebol, Basquetebol, Ho?quei em Patins, BCR , Voleibol Feminino e Futebol Feminino.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImNjNWhKTEpHWG9Lc1F1b1ZyVkpQMlE9PSIsInZhbHVlIjoiQ1o4RlhPOStyVVo1b21RYlMxUDhtNnJDNDlkSnpaSFh4bkMzQmZlREdvVHMydXEycnRNN2syK3BoZXY1aVk3bzA0Z2R2WGo4cTZMN3JYMm12RFdQQStDR3pCK3doWXhRQjd2cnRkVUhYSjU5bkVWdjdtVEw0b2RlaXFMT3I3QmprRXhITG5HT25Nd3NZZkpvSlZkYmFMbHd5ZHRoZURCUU9qYThFeHBNOXc4QTA5UVExczhhbUJxNndNYnAycU92ektsSmFDNE0yYWQ2OWQ5azVcL2RxbWNkR1M5bStxbjhxeWhEN2hFS2FOVyt4cDJuUkExQ0ZMZ1N5MlVUd1NaVDIiLCJtYWMiOiIxMDI1NjViZmU3NjlhNWU4NDlhOTVkNzg1OTI2OTcyYzk5ZmM3YTQ4OGU0NTc4OWM0MWFjMGVjOTJiZjc2ODNiIn0%3D&amp;signature=44534926dca26a698162c8342e1eda9cc618adadfa179ed01c8bcabaa07cbf4d</image>
+    <start>09:30AM</start>
+    <finish>01:30PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Entrevista Revista Drag?es</title>
+    <desc>Entrevista Revista Drag?es traz para televis?o as grandes entrevistas da revista oficial do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InpcL3g4blQ3R1pqYU1yVG1UbzV5QWd3PT0iLCJ2YWx1ZSI6IlJacWVQRDdLUzJNWEpUVTdQTlc5Y1FwSjBwQW9UWGJ5UDlrODVOVkRkMm5BeDV5dUhoNzd6YVdlOVZtZjArUCtUUkNWSWJ0bkdvbSs1dHZxdW5Wc1wvQ01KbWMza2FVeXVzNTFJWEtTNlwvY0hEcW1IUlR0UTRLcnRaeDlTMHl0Zm1yb0o1V1NkMWRTenVlMW5BOFBcL1wvdHZQTGsyT3owbGZXYVREeFZDYVpqQ3JtRVl6aHNEUmpveWxHc1VBVXFqUUVhK1wvbVVxOCt6djdaNjVjWm9cL1RreXhyeHlMVmFGOUhVTlZZdkczYzMzSEQyZ0FFUGsxanBIeXZmNFFmWkYyTFIiLCJtYWMiOiJiOTIwMDdlZjQ5NzgwNjAxMTM2MTQyNDQ2N2Y0NjhmOGQ3MjdlMjFhOWZhOWY4ZGU1NDExOTRhOWYzZWU0ZmFkIn0%3D&amp;signature=fcec7305695a9e3114e41441a050417f012f08d085265a53d1cf3d94e487a083</image>
+    <start>01:30PM</start>
+    <finish>02:00PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Tarde Desportiva</title>
+    <desc>A sua dose di?ria de desporto sem limites. As repeti??es dos eventos mais marcantes de v?rias modalidades, condensadas para que possa reviver as vit?rias e as emo??es que definiram o dia.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImR1SnI5WXFtTHh4U0d6OFNrakZYbEE9PSIsInZhbHVlIjoibjJVMUloSytyS3NZSjdBc1V2aWJkcHhTMElhYmNYbXRsRFNqWnpcL21VWU9iNmdPQzdoUW50dDI1MkRiTUNqYmdLMDNvNVlaQm5OQnRrdHlsa29RZ2FmK0d5aW9XZ01VRkRlXC9MRzJxR25JbHc1YXBnOWVGUWlGVTN1RnkwUkNjSW50cDhXdWhzbVdTbjJCNTgwMDluaCtPek9tQmpEazZiRWVOWEdxakliNDBSbG5kZXdNVnUzRVBKRzZLM1hWZTJ0Mng2RnBIMEo0WnZza2VkdFN0b29RdHFkNHlGalBTRERBXC9vY3ZiTmFMQ3c0dG12eFJRbkxvb3dMY1lKZlVsSSIsIm1hYyI6Ijg3NWZmMjUzZmIzOGQ4YjIyZjAyZTY0ZGQwMWE2YTU3Y2U1OGZiZTY0ZDQ4MmRmOTlkNDM5NjIxYTExOGI5ODkifQ%3D%3D&amp;signature=f6a4b6d3c196eb6389a86147ee1afcc4da397e1e8b34c061fc81fe1b49bb1abe</image>
+    <start>02:00PM</start>
+    <finish>04:00PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Universo Porto Entrevista</title>
+    <desc>Entrevistas aos principais intervenientes no Universo do Futebol Clube do Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjZES1NcL25XaFVVWWlOWlZDQUYrVEJnPT0iLCJ2YWx1ZSI6ImFtSCszaGpzZkFmUFFPcXp5MUNHUEhqaGhIK0c0bDF2ZFA5VnVORys0RUorcTJDXC8zb2pHMVQyVXFDUlwvUXdIQjRcL2hDU0tFOThXcDdsOWlWNFp3ckFZXC85a1JGY0RsMmlFcG1WRDFOSjNpc09FVTU1b2puRnlubUJaNVwvdTQ4QlJRaWpGTG5aWjRcL0RcL241cHZKb3ZiR1hTQzlPWkdSbDF5MU9zQlJYQVlYTlBtMkJIXC9xakFqc3RtcmZQS01jbGlYelltRldKSnluVVZ1XC9YUzhKOE9EcVgrWEFFRTRNMTlvTWpPcWVLRHo4TU12NTlTcFhEaTg2Z2doa043dTJ0ZmoiLCJtYWMiOiI4ZjMwNmIzMDE5NTk1MzM4YmFjZGFjNDAxNTE0MWYyMzkxZDVjMTY2YjcxNGNhMTRlYTBjM2Y2YTRiZDEyNGIwIn0%3D&amp;signature=2374d60a97588c292567ef2a3941c672f144853f682606f728185688093c5f43</image>
+    <start>04:00PM</start>
+    <finish>05:00PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Tarde Desportiva</title>
+    <desc>A sua dose di?ria de desporto sem limites. As repeti??es dos eventos mais marcantes de v?rias modalidades, condensadas para que possa reviver as vit?rias e as emo??es que definiram o dia.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlpLdUlOeGN4aXByZk5mTXlDRUFuYXc9PSIsInZhbHVlIjoiOE9IOWZ5b2RCcW1YTTFscFJyc0pTb0c3Nmxxam4zQzhRNXpwdXVHZ2hjT3FoaGtrQnlzZldsV3dEXC8wTEZkWDQ5ZStkM3B3dzJvU2F6ZmNxTUFQeDhzdkE3Wll4RU4xWVRsQTJIK253b0g1c2NYNXhkS20rTmZjUFkzXC9IQmR4cG1yZG8yS3VUeXBqNWUrZ2I0Z3hJZTl1dkJDWXN6Tlk1WDZyK1BFeUZjYWRydUZGQWozd3NcL3JRNGpwRzZCR2J1Yk53SDBUSVAwV2NYa25nVkFPZ2lqQ1VmQ1VzaExVYytuQ0xCRkRvY2pRa01FTlczbXBYaXZnRWJpOVVIUjFVTiIsIm1hYyI6ImNhYWExYTA0ZWFiMmU2YmIxODc4MDVlN2Q1MjhlYTQ1NjE1MTE5YjY4YTBjYWUwYmFkOWQ2MmFlOTcwYmI5NmIifQ%3D%3D&amp;signature=e6938bbfb9c30edced2e6ef8bd60122206859bb51c8c6cf4569966b4a111c7f4</image>
+    <start>05:00PM</start>
+    <finish>07:00PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Caminhos Da Hist?ria</title>
+    <desc>Programa dedicado ? divulga??o da Hist?ria e do Patrim?nio do nosso pa?s, esta s?rie visa a valoriza??o da nossa Mem?ria atrav?s de percursos no territ?rio e de visitas a monumentos, na companhia do arque?logo e historiador Joel Cleto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImVUYk5WRCsrZ0NXRjlUS1h2ejlsZFE9PSIsInZhbHVlIjoiemRtRldvcHBUbDdPR0JiWlhiNXR5citzM0VSQnZ2ZG44Q0ZZRjdUMHNhaW9zZXloZ1JpaEJqYml1VFdGdjl0NFpYb0pRdGExUER1Q0Jzd203NXJlV0xxZFlrRnpKRjROelFXeSt6b3RySW9QYWFXRnNOeHM1eVcwVXJhZ25BVEUiLCJtYWMiOiJhMzZkMzdmNDlkODZmNjViYWNkY2U2ODE4MTlkZGMxZTM0ZGIwNGY4YTExOGJkZTU5YWY0OWYwZmRkNTk3NjkwIn0%3D&amp;signature=419b0d6db2e5ff6603ad191f7893d0c8af704e041eac00d2034a6664ee5424cd</image>
+    <start>07:00PM</start>
+    <finish>07:40PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Desporto Em Direto</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImJuZEpcL1dIUXh1b0xqVkp1bU5qMDR3PT0iLCJ2YWx1ZSI6InJmeFQra0lBS3QxQzVYZ054ektnY0dcL21zWTVDclFVNEVwVkFiZFwvdTF3MkhqSkFPbE5ucktPbnlwUG1IQ3BWVW5MV2VUd1JXSEF5ZFV6TlN3K3ZrNG9OdWFXTVVOeDJqZnBnTFpaXC8xaXluR3JiRHgwYnhMQjFaMlRhUmVmUm5NbjRMclN0UVFHbFdEMGpLWDltZk1hU1JHQVlNVWhFekVLakVEVFRMZHpwVEFvdUlQSnR2dmc3Z1pnXC9wTUZWa1RwNFZFRWpKZDZrYjdSS3MwWWxicDdwZzlzdDNIQlI4THNGWEZUMkU4MFdXU1U4dTV3NEI1VzJZZ1g4MFNwYTVNIiwibWFjIjoiYWFhYmU4YzRhYjMxZTE5ZTA0MGEzMmRkYjUzODNhNTZhY2QwM2M2ZDUyZWUyOWY5YjU1ZDFhZTA4YWU2OTQzYiJ9&amp;signature=c5b983f99b28f530345aae8642af2c96eaf9b5f53caf48637606052c37770648</image>
+    <start>07:40PM</start>
+    <finish>09:30PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Especial FC Porto</title>
+    <desc>Toda atualidade sobre o FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Im9lUG96c05aRGQ5OGxrVjB1QnlPUEE9PSIsInZhbHVlIjoiUEM1VEJMMHI3OG43cUUrMVhnRElPSmhyZ0xEc0tIZmhaZ1VKdjEwSGRzN3dYY3dLWVl3aFg4Y1lrRUQ1UklXSGtYeFJLck0yUVBudVZUNWpnN1JnQkZqdFpcL2JvWmM3SFdHU1hwYW5Md1BscHZzZlFyeDdWTXExWDl6ODAzVHlDIiwibWFjIjoiNWIzOWUwZTk2ZGU4N2I3NmNmMTZiOWM2MjY0MGZlNWZkMmQxOTg3ZDBkMGY1ZWFlZGM5ZWUwNGU3MTkyYWUxNSJ9&amp;signature=e130bb26bbe4bdc4273cb022f65c16d81ab0552d4881f7b9cf427b5a6ee4b253</image>
+    <start>09:30PM</start>
+    <finish>11:00PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Finan?as Em Dia</title>
+    <desc>Finan?as em Dia, do Porto Canal, ? um programa apresentado por Ricardo Couto, dedicado a tornar a educa??o financeira acess?vel a todos.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjVMdWUrWnVodDZ3YkVlNzQ1bTRpdWc9PSIsInZhbHVlIjoiMEhiWlBKc29YZkJPUktJUzZnRzZNWE9PYnk5RmFlZVZuandyVERISGYyY01sa24zajQ1YkdtVHZPQVJjU043SkdTR2tsWUQ5ZUNyRVV2UEdtNE55d3M0Y0dBcUVrZ01vS0xUTkw0eE1CUk1FUU80bWFRSVVqZ1RaVDJnUXVENHRQYVRKbFFXdDdMZmRyK0g2MzRhbVp2VDJDUCtxekw5RndZSUsyVWdlZEZBemF4RWpya1l1WnhIK29wRjk3c0lqNXBXeG9mOTg4R05JV3N1WW9TYXFUWkNUNm1aRG5MZm9wcnhpQ0lCa202a20xT2phVFNKTzFaNnZuazdtSzZ1TSIsIm1hYyI6ImRhODdhOTU1MWFiZjY3ZDE4ZDg4OTQ1ZDVlMmFkNjJkZjQ2ZDExNDcyNTQ2NmFhZTdlNTUyN2Q2ZThkYmVmOTMifQ%3D%3D&amp;signature=d368ee62bd1b11157955d13129710fbe98e364e6a8c76f6416c71abce1c60fd1</image>
+    <start>11:00PM</start>
+    <finish>11:30PM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Noite Desportiva</title>
+    <desc>Exibi??o e repeti??o de eventos, resumos e jogos comentados das modalidades do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImZueWt3UEE1Um1Fa2pCaVIxQXpOUlE9PSIsInZhbHVlIjoiSjNnWGhxM0ZrR1FaSTJ5Q0Y4RnViVXM4V1ZHdXdnUVQrOXZCblA4OW5vc05pZHJWTmhxVHJUNzJxSVMzb3p3S0RrRDNXVDE4Y1E3ak5pbVk2ckVnc3FkUVVKSWM4d0hrVE0wNVdNaEs2NWlYMWM3V3duTk16N1RcL2Z6UWdUMFM2IiwibWFjIjoiY2I2ODQyYjk3OTE0ZWUzMDk3ZGY0MGM3ZjAxNmEwZDgzYTU0MWJkOWJiMGRlYTZlYWQwNGFmMjNlMGY4YzljMCJ9&amp;signature=ba0faa147043368c3f19747cd2d3a1cbc23d93dc2f74b76d62e135aab8df51df</image>
+    <start>11:30PM</start>
+    <finish>05:30AM</finish>
+    <date>10 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Entrevista Revista Drag?es</title>
+    <desc>Entrevista Revista Drag?es traz para televis?o as grandes entrevistas da revista oficial do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImxrbzJNZGw3VDNRSEhPR2JRN0dZK0E9PSIsInZhbHVlIjoidVlyZzROT3E0RHdPdUl3ZHBoS3k4blVlRHhGY1ZxVWlRTEl6TVF5SUJlMTlYZ0EwWStKMDVjcXJQWjNpeENvT2QrU1ZjVlc5Mm50VVRCN0FYeTVsVVl0c2tBalljWlg0NXV2QjBGOXpyMUxLbXI0NllYT1p0MUxURFhzbzIzMmFwMGNSSWJOTFFxZnRhckFlZXFOekJrdjhWVUhiSUliQ3FxSkJYaFh2ZWFvMVdvaGRXQlU4YmZ4V1BrSk5Ia3NWM3l6ZE1BUDIreHJMcUh0K0VLVDVWbU5va2pDQUNlUCtLZzk4ZDF6MTV1eWJ4ckdtWEVIZVpNRDlac1dITVVnRyIsIm1hYyI6IjE0M2VmMmQxNTg4NjU2NmI3YWRjZGY2ZGQ3YTZmZDk1MTZjZmZiZjI3ZWE2YzdhYmQwOTViNmRhNTczMTYyZWEifQ%3D%3D&amp;signature=ef9651bcf22ea9f0309860b6c57f837b169f2b1495e757a519b35db985d2028c</image>
+    <start>05:30AM</start>
+    <finish>06:00AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Universo Porto Entrevista</title>
+    <desc>Entrevistas aos principais intervenientes no Universo do Futebol Clube do Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImNSN1haaHZDZytlbGJMcWRVYjlGbXc9PSIsInZhbHVlIjoiOWFoRjVGaFV3REw1bTdHbzhkQjhoTUFjQjZFUDhEUThnTkNsZTN2eDkxWk9RdzN1bjB1Q0V2NzZkM0xJYW9HQmZPRHM2N3ZTd1wvcUpyc2JqVEFPRVFnWkhON0NKRlpIRnErOVhMZFkwQVdhWUtuSEFiVHg0MzhDNmlyd0psTmdnRHJJRUlSZ1VwdUZRXC9nU1wvaGNZVnNWSXBJalBnd0tLOG9sdkJRKzJjWGdiclFEdkd1NjUwWDJpc2hhcFJWZmlhNldBRjhpQjFqYnM4c3BiUjJpTE1SbHJoRDNoc05KNjBYM1Byb1FPVXg0NGYzM3NcL3VkaWlxblFXeTM3QWFuVmwiLCJtYWMiOiIyOGE4ZGUyOWQ3NjFlYTZlMzZiNzI1OGIwNTgyNjMyZTYzMWNiZmRlYmFhNGY3ODY5MGU0ZDNkM2EwYjZiMjYwIn0%3D&amp;signature=ba54eedf932e24b83da7f5682bc5a2bd554ce97f1e5992d3c96060487c38ef11</image>
+    <start>06:00AM</start>
+    <finish>08:00AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Especial FC Porto</title>
+    <desc>Toda atualidade sobre o FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjNMdldaXC9ialk3Q29pZWhRNlZRa1BnPT0iLCJ2YWx1ZSI6InE3RnBqVUpJbjB3dmVKUVNwZkYybGJDdE8wQ3I4WWM0eXRqamVKbTE2SE9SMUpzR3R4V3RhVVpzUHhhaWpaa1lMQ09tbzB5elNJK1l5MVpueGF1QWQ0bTFXeTB6VlFjOERQeWROTHFEZEZLUlJLRVdxNEdJM2hRMEl0bTJPZGlKIiwibWFjIjoiZjM4YmVmOGM0ODA4Y2MyYjgyYzNjNzRhM2RjOTNjYzRmOWM3NDIzMzEzNjRjYmJjMjdiNGRhZWQ3YWQ4N2UwNSJ9&amp;signature=37ec87b9bc76a8068656f0871387902497b1ec21bf0b1205cb05cdff56d34e93</image>
+    <start>08:00AM</start>
+    <finish>09:00AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Manh? Desportiva</title>
+    <desc>Espac?o dedicado a repeti??es desportivas dos jogos do FC Porto B, FC Porto sub 15, FC Porto Sub 17, FC Porto Sub 19, Andebol, Basquetebol, Ho?quei em Patins, BCR , Voleibol Feminino e Futebol Feminino.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjBRTHExK0VjVUZnTVdwbXpXOW00NEE9PSIsInZhbHVlIjoidFJTdVlqa0gwUjJvQkZKYW83S1pCNFFFdTBYUXJNbWR1cm9oWGRCZFFqdkRmajZJNXpiQ2grVVJWYTFSVGwxREZNTVFrMDFzcUxHeElaT25KT09wMlJFSkJpSVh0ekROQWVDRnVoZUlcL1wvNDg3TDc3VmRNQ1JcL0xmUW04cWNqclFpTWFjUUIxU2kzaTVBdjhvckxKQ0FXS3lpeUJ1TUdFWnBxTWp2Umh3UkEyWnlLeHR5aDRLVHowOWhLdXE4XC9HbXV6UUgrWUZYRllNcDhiNUtITkxsUktHMjB6NGY3c1BDWXBCSjcrVHNmZk5IS1RTUHFUWm43XC9wXC9XQytzV1BociIsIm1hYyI6IjBmZjE5NmJkYjMzYjEyYzYxY2NkYjA3ZjUxOTBlYmU3ZGNjYjE5MDJlYzkyZjhiZmI3NTMzODk1ZjBiNWI3NmQifQ%3D%3D&amp;signature=a31441defcc6ed3b6980dd17762edfe5bdbc5f84de85ce129dc5210e9b04d1fd</image>
+    <start>09:00AM</start>
+    <finish>01:00PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Caminhos Da Hist?ria</title>
+    <desc>Programa dedicado ? divulga??o da Hist?ria e do Patrim?nio do nosso pa?s, esta s?rie visa a valoriza??o da nossa Mem?ria atrav?s de percursos no territ?rio e de visitas a monumentos, na companhia do arque?logo e historiador Joel Cleto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InNPV3V0Q3BCQldaN1VnNmdzREZTRHc9PSIsInZhbHVlIjoiYjUyRXZ6QjVsMldSaDY3U1lrSkxwc05wSlwvRjdrNUN5QTdDTnBvNFh6WCt5bGR6YW1zSGF4citQMGdMM2dLa0NucXhaek5rUTNFRzkyWHQ1amNOakN5STZOSU0zeEltajBGYU95MGxEaFFCTFFNeVFwQUFKWG9tVG5lTUYwaTVyIiwibWFjIjoiZTg4YTcxYzEwODJlOWEyNTYyODMzODFiNmZkOGI5ZWY1MWE2ZjcwYjdhN2EzNmMxNzMyZTY5ZDUxYWJhY2U4MyJ9&amp;signature=080f99b3e00500d254470ebbe2faad0652eb67e939f7542be27d04c758767055</image>
+    <start>01:00PM</start>
+    <finish>01:30PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Pole Position</title>
+    <desc>'Pole Position' traz as novidades do desporto autom?vel, a adrenalina das corridas, as hist?rias dos pilotos, os treinos, a luta pela vit?ria em todos os Campeonatos de Portugal da modalidade.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImxpeUYrbndWR29sQ2ZYNVpKTWFCR2c9PSIsInZhbHVlIjoicUJZOHFBQk1TWEJFZ0o0eXRwcFwvMzk1bGZHbHo3WlJoVjZPN3JJem81emFOeXRYZXdsS2RVNUtmQmZ2UG9ldHAzOCtrdDgwOWhvK01ZMzFkT3pDNkV3emF4OFplTGs0a0hKM2JvYlNweVBnSnBHM0lXRGJUQnZ5blJVZnY5ZTFMIiwibWFjIjoiNzgyOTEyZTRiMGUzYTE2NDBkNTdmNGIzYjY0MTE0OTI0ZjVkNzJhOTMwNmVlYjgzZjFjZWRlZGVmZGVkYWI3NyJ9&amp;signature=bdcc95ac2f17aabce7c310b12a11eba5e20901e92dc3bebb2cf882563e13437a</image>
+    <start>01:30PM</start>
+    <finish>02:00PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Tarde Desportiva</title>
+    <desc>A sua dose di?ria de desporto sem limites. As repeti??es dos eventos mais marcantes de v?rias modalidades, condensadas para que possa reviver as vit?rias e as emo??es que definiram o dia.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlVzbjQxdWtIMnJMWmVOVFRyTUFMeHc9PSIsInZhbHVlIjoiODN6YTBEZUdnZXJ0bzU2YVJOdDdGdER5TWNjQ3kxR3dsZ240RTkreSs0M0cxVXlrTHgzZ3VcLzNuTzZHRzFKRmtJWE5Kcm81MXptXC93TUZFRUV0QzY5dmRzZTNOOHVyMU9TcjJHK3F1emsyN2hQNzVSYWM5VDdUbU5qeUFIR3RUT3daSVU0YlF1SU1wb0NXMmtIUU5XUmdyQTFpZlwvOGsxTmd6SEFmZ1Y4Z3NoSGRzZnZodWt1UDZnQjFvS1d0MVVQV1pvOWMzaEtRcjl5cEJveSt3YkZYckZUejIybzkweVQzTjRkS2Rvdjl4NGhLNjZ6ZUNqWVF3SUIzamRFZkxlNCIsIm1hYyI6IjYyMjBiZjY1Yjg0NmViNDg2NTdlNzRhNWY1YTZmYjc4NTI1Nzk4YjNjN2QyMjk5MGJiODExZDJjMzY4ZjgzN2IifQ%3D%3D&amp;signature=93d07d999dcf0d274d66987c758c4eb956c4960044a38ebf8f9b9d5039df1ff7</image>
+    <start>02:00PM</start>
+    <finish>04:00PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Universo Porto Entrevista</title>
+    <desc>Entrevistas aos principais intervenientes no Universo do Futebol Clube do Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjJRbE5DeU1GdHAzc1VZZkZscmc3Wmc9PSIsInZhbHVlIjoiSGp3TjZXdVpvYmxBZWU4XC9BNUxkNHpBcFRWcGtDbHpZU3Rzak5ZMVlEZVNKeXlDS0JrUGNEeUxhUnM5QTJsVG1ST091RnhkOGhrSTU2eUpoNDNRYmk2dGJOSForSEdVTUZtQXJ6emlkaTJsMFIrUnlwYUx6U0lzbVBJbW5ZZlZXXC92eWlqWkowcHZldjcwXC9UeFVMdDM1RUdMOFN5N3YxZUZtTUxrODdLWTR1dlFoTGdZZG9WUXR3SEJMUFl4Y0xRQlNwTllaZjBlUTlQTVNDb3B5VDhoREV1dDZKVjA2bHdwWlhER0dsRzFGa1hmbjVaMDZPeW9tXC9RNmhcL2Fwa1lBIiwibWFjIjoiMDc2OWQ2NGY0NmNhMTA2ZGJmM2I0OTJjNmE4YmRhOGRmMTczZWQ2ZWU4MzBiNDhmOGM1ZGRjMDU2OWQ5NTIwOSJ9&amp;signature=befc4e065722f13ae7d375a67bd21039b1f36740d7886a704193089afeab20a4</image>
+    <start>04:00PM</start>
+    <finish>05:00PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Tarde Desportiva</title>
+    <desc>A sua dose di?ria de desporto sem limites. As repeti??es dos eventos mais marcantes de v?rias modalidades, condensadas para que possa reviver as vit?rias e as emo??es que definiram o dia.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ikl6QkdQbVwvSFhONHJKMys2WmRZNUJnPT0iLCJ2YWx1ZSI6IkwwZEhxaVZKN1dRSHRhK09OTlwvY3BaWmJBdHNZaWxPc2lpYjFcL3BIeWZFSzY4SXh3MlJwbkpZQVRISDhiRXloY0pzMk1VN0Q4NTgweXRzMnZTV2NSejhwaklDODZQNkREV3JPS2N6NUlKQ1dlVkZiK0dqR0JmeEc3ZmNEbGh6dmxcL2wzbGI1a2d2SVVNRVFWSEdtaFpnYU9WYjZSUnIzRVllSklSTWFZVHhvZWt0aEQ1NmJvaldHaklMN0J2allrZHhUMDBjUndNem1saEFtcGEwVjJ1RXhUY1pLSHhBMGRza3dEZlwvRUFRelwvOVwvakpqOURqR1RNTkd3NkU0UXMxUWQiLCJtYWMiOiJlYTVlNDllNDhmM2Q3MjMzMGQ0ZTYxY2I5ODA0OWRjNjAwOWM1YTk1ZGFmZDU3YmY5YmYxMjEwNGUxNzkyMDFkIn0%3D&amp;signature=d61a3dd6742d8aa896a40e9269775b9d085db36968ecd23f2e100e9b6ff9d30e</image>
+    <start>05:00PM</start>
+    <finish>07:00PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Entrevista Revista Drag?es</title>
+    <desc>Entrevista Revista Drag?es traz para televis?o as grandes entrevistas da revista oficial do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik8wV2dQN05LOEVYU0JwQlgyd1g2alE9PSIsInZhbHVlIjoiYkRyUFhtZkJVRmJRY04xWE9lUjhoOXhUWW1WWlRIYVhxWm1DeXFBU0JTdHBSUTdOYVBsbU13d0JjTTFRaFNWZVRwNVQ5eWNibGl4SWRYT2NYYU5FK3F6WHJOeEZoZlZiVVhtZ3phRzFwRWJlTDA0MGpwdnVJczE0ajA4MFR5WTh4MGFlZWpCekJ5QUlpbU5qMHVqMWFQUGdFM0U4VGlKaXBRUkhIbzByaWZpMmxiNXlLbjZtcVwvWFRmNlBxdzRvbDdOXC9oMDZGWkgrWTBZbmpFOWlyUFprRkVhamd0dEQ1c3diMWJFYzkrRHA2OEJDdG1JdmV0MDROdXpPN05UOEZ1IiwibWFjIjoiMTUwMzU5ZTNiNDI2ZThlNjE4ZDQwMDg5NzRjMGYxNTc4MDFiMjZiYmIxYmMzZTZkMmY4MTI2ZDMzN2YwMzExZiJ9&amp;signature=25de6c05e474a55d1bb362df1c588ab7cd1fb05bae7b382c08847bfa36b2e2d2</image>
+    <start>07:00PM</start>
+    <finish>07:30PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Flash Porto</title>
+    <desc>Programa de not?cias e coment?rio do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlEwVm1wU2dGbXp1K3c2eE5DN2xlcFE9PSIsInZhbHVlIjoiOFV0SGJFUmdIU1A4blwvNEkyYVB1eHJIOXR1YlwvTFY1QjArMHY4OUVVRkx5czJcL1JuamdISk9XNHJzQWNkbmVZV1JwVnM2WTFFdXJvYlwvOVpjSTVLWmFZVWFKN1R6R2ZOSFdmeE91OVdhdlBhYU9NN2JHTjNaQnJEZ3dhQ1FEUkhCeGhcL0M2QkFzdUlMa1wvMzVqU3VQVlpoaStWaGJkXC9ub3k2QVlhdHlwMVppZkVPN0ZsQ0ZGcGRZTjVVdkh4ZU9ibFlleFQ3R293bTN2eDluUHl3NzBORVFaYVlwMGVYbTIrRnhLOHhHUVhwUXgzQTRORmFkak56WFpKem5JMGdJRkEiLCJtYWMiOiI0Y2U1NGM4YWUyYmE0YWQxNTc0MTljNmRiZTcwOTE1NTIxNTUzZjA5OTQ2NjI5MjAyNTIzMjY0MDJiOWQ5Nzc0In0%3D&amp;signature=9a98f6805b40097b027ef5d9fa545fc825ac7092fab05b7a611413884d8c2fb4</image>
+    <start>07:30PM</start>
+    <finish>08:30PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Vencedores Como Sempre</title>
+    <desc>Programa de entrevista aos Campe?es do FC Porto nas diversas modalidades.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkRkbjhOalQ4NUVOMkY0ekRKd2MwMVE9PSIsInZhbHVlIjoiVHNtXC9DYmg0RzlyYjRcL3B1Rm1RSjNkeUlra2xTeG1kakF1TzZlMndnNGZ6Ym5KRnhKWENraVptd3FOTWJUS2tnN3FNUjQ1VDY1dGtsbVNrU2pPbWVmcHZTN1NVYzFkdVJ5WWNnQk1lSCtCaFpKdGdoVkplTHVHMnZxNVFod2E3K0VcL3VYUm1TMFJndkQ5eCtGMXFDQVh4Y3NvYnc2MEh2dVVlcHp0eWtpdk5mVU95R3czZ3ZCd1dldEp2VDRMSGxCZ0FCanE5WmFJVUpGdzdcLzI0dzNmU1Z2cW5zM2xZcUllVEo5RTZBWjlQZ0VlVmx4bnM3UXNtKzdmNkEzVGtRS1IiLCJtYWMiOiIxYzE2M2I2NjY1NTAzNzY1YmNkZWRhM2RlZTU3M2FhYmYzMzI1NGRhYWJmOGE5NWQ2YWY2ZGQyZTRhOWUxMDY1In0%3D&amp;signature=b4790548466efd17cffcf069b6b4fff8a537772471701e1af816ffe85e67b52a</image>
+    <start>08:30PM</start>
+    <finish>09:30PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Especial FC Porto</title>
+    <desc>Toda atualidade sobre o FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IldGU1Bxek5zMkdvXC82NmhZU2pxYlVnPT0iLCJ2YWx1ZSI6IlhEZFZ3a0gwT2hCMHQyN0NvTzZMWUxZV1lZWkVIQStUNlNndnlubXljQjhCXC9BNXRCcXBIV1hNVnFIM2dFWEJVR2tGNzVpejVoWTdWUlZVc05HWWdiVWExQ25wbGx0WlNidEIrSllVU2tEaTZWa1FsSUErUDRYNnFmV05KdFA5dSIsIm1hYyI6IjdlNWQyNzIyNGE4ZTQ4M2EzMzlmYjQ1MGJkZTgyMmJiOGYxN2E4ZDU5ZWZiYzA5OWMzYTYxZTM4Nzk0ZjBhYWYifQ%3D%3D&amp;signature=39b2e7f4fe5cc8f50a654733a6b4440a49ab03045f37835ea0719f8c625a1898</image>
+    <start>09:30PM</start>
+    <finish>10:30PM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Noite Desportiva</title>
+    <desc>Exibi??o e repeti??o de eventos, resumos e jogos comentados das modalidades do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjUxQ0lsUHhWNnRPMUtDZkVKMWFQRmc9PSIsInZhbHVlIjoiQ3JIZjBWMzZWSjA4RnBjOWw2akp3NTFyRXd1ejNTejVSMGhPdHh6UjZpK25HcGNZOFhEK0pOSG1NdUdPTUZoaHRicjZpUUd5SXFKM2Rwa2xBWERsQzExc0lZTmFwV2NBa0FISGNwSGUyYk5mbldOM3F6dms3cEM1MTJ4dzNxdWYiLCJtYWMiOiI0NWNiY2FmMjY0ZmZhYzhiMjY3MDA4NTYwYTM0OGMyODdmNzVhNWU1M2E4NzcyNGQzNzFhNzEzZjIyZGE0MWZmIn0%3D&amp;signature=d67970e3d11ef3a151287bfc91f3ec656103505ab8a3146e10d272a73454decf</image>
+    <start>10:30PM</start>
+    <finish>05:30AM</finish>
+    <date>11 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Flash Porto</title>
+    <desc>Programa de not?cias e coment?rio do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkRmN2RvVmpqNlJ6b3lxalwvTmpsR0l3PT0iLCJ2YWx1ZSI6Ik9mOWh0aU5HcVBTR1d1dWFldkVYQ3gxbFJBZVlmcEQ5eUtuNjg5QVFkeUdPT09VV2xlTUs3clJIRU03RE5Bd3FpaGRhNWFBNHVyRzdZcUswR242ekcyRU82NnA2QnRYWkRxUGhyVUREcGhqeW9cL2p0SDNXNmpjaGdKekdodHpLcE5HXC8yUXRUZHlYM3JJUWJtd0JseHJMbVNnXC9kQ0Mrc3hOYkNRazN6Wm5YRXNsRHFhWThmaUZyQ01kQ0poRXZkVFZhKzhFOXdzOTB3NzJxUGxZNEV5V0hoV1IzcXNPMGxVZk9XNW1DaWRxbXJRWmVoY1A0ZlJ0RjJKQU9yZWNJcmQiLCJtYWMiOiJhMTYwMzMwODVhMzY2NjE5MDk2MzQ0NWVjODZiOGRkN2E1Y2JkMDAzZmRjMzQxNTBiMjAxM2U3Yzg1YmM3NmM2In0%3D&amp;signature=2b2f63d45e3efa157e70242af9add30a437083c2119ef2505acaed935c606978</image>
+    <start>05:30AM</start>
+    <finish>06:00AM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Consult?rio Compacto</title>
+    <desc>Rubrica de sa?de e bem-estar do ?Porto Canal. Emiss?o regular durante a tarde; o formato conta com especialistas para debater temas m?dicos, promover a literacia para a sa?de e responder ?s quest?es dos telespectadores.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkdicytvdWdubnFhT0QzV0VZQ3NqTXc9PSIsInZhbHVlIjoiWDRvbmNkWjB6M1ZjeW9tMlB3cXFaQkJrbUhVbmMxS1hLUkplVnNiTmdlTEhreXd5SURqMVBPaUxIT1I2U2VKTHI0RTBsRk1STDhmajFhQzRcL2VWNmU0MUltSGR6eXVGeGxQenFaN2xvWWFzNXc5K2phRVlVXC9HQVROUFh5ZWJENnRFKzJ3UDFaXC9GdGtab0VpRjBOUFZadjRmRURFNEhvVkhrT0o3YUVIelVuNlwvOTNMZnhrTkkrTnorZ0dTNlN2ejNGQzBOUXRUaVVSRGJBd3RrcWZMZjBKSXhYQkk5WjA3YWZHM2F1cFc5Tld4ckRMVGJNejhoSzRGdHdYT2xjdk0iLCJtYWMiOiI3OTQzNDE3Y2RiMTgyNjhmNzEwYjVhM2I2NWQ5ZTUxOTAxYTllMmM5ODhlNjY0ODg0NWFiNjg2Mzg0MWVhNjk2In0%3D&amp;signature=067dbfb6fca9e4feed25e4e51d1a90e0b83ef67b06b650f19669eeb3933620fb</image>
+    <start>06:00AM</start>
+    <finish>08:00AM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Especial FC Porto</title>
+    <desc>Toda atualidade sobre o FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImNNeXFpbEc3SWNJQTJiT2NGd1pud3c9PSIsInZhbHVlIjoielRYb3BuYWlyXC9iclVSYlZPd2tuSllxeUkzd3lQMXQ3ZW10NjVMc2NCaTRRUFZ0NmVvaTFSbnNPa0tENFl3bmpMNVVxdHVaalRNZWJKSnhMQ0hjRmFUeE5pWmN0Nzg0QWIyc3ZBOG9YMG8yYVFTVk9pQmxybytvcHdIdm40eWxlIiwibWFjIjoiYmMxZTI2MDBkMDg5OTQzNTVlYWRmZDQzNTJjODVmNWYyY2U4MWMyNjExY2IzYWIzODQzMTk4N2Y5ZjUyOTJhOCJ9&amp;signature=84f2edd7894a08fda1c2e56d13b26896b364c7f1596712f995fc46684eda3ab3</image>
+    <start>08:00AM</start>
+    <finish>09:00AM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Vencedores Como Sempre</title>
+    <desc>Programa de entrevista aos Campe?es do FC Porto nas diversas modalidades.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ink5ZjhiTnZXbk94RjdTMkJBUjIyeXc9PSIsInZhbHVlIjoiRTNzamhkU25uZnlwRk1TY1djRWU0bExNUFNVNTVuNXd4T1RMbWdoUTBiN0VHMjZkSHY2T1hWQUN5TXBoNDJ4c1JyNEN0dTNLNHYrVzdENlVnU1E2eWwxNGczbkhtaDBoSW1rRVN6djhzbXI4ak9LRjdKclZORnZNbXZscXNxcFhYWkp3bWhFWmk4WUZWaHRDRzh5eWtjcWR5QWQzb3N3V05IcmNLZnBqbUlkTGlNMzVNejM2Y2s5V3BibElwdXZEeHcrUEpiQnppV1JkcHJDXC96SGc3VElWTVdwM3JMSzYwaFJBMzNETlVRSm5XcHNWaldSellHdmxZWklSM0JneWMiLCJtYWMiOiJiNmI2MmZkMTI4MjUyYjZlZDJjODA5MDZmNDM4YTcxZjM0YjczOTk2Y2ZhNTY0ZmY3OWQ2NTdiN2I3NjE3YjQyIn0%3D&amp;signature=757f3164da5d632888ab3ffc8419aafeea73868aee109ab04098ac30c422f563</image>
+    <start>09:00AM</start>
+    <finish>10:00AM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Caminhos Da Hist?ria</title>
+    <desc>Programa dedicado ? divulga??o da Hist?ria e do Patrim?nio do nosso pa?s, esta s?rie visa a valoriza??o da nossa Mem?ria atrav?s de percursos no territ?rio e de visitas a monumentos, na companhia do arque?logo e historiador Joel Cleto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImE4MHZveTcrVmJ4K0RDdGFrSE9cLzZBPT0iLCJ2YWx1ZSI6IjBwUWpIZjZ1ckRkM0w5SFVNMXgycHo0QnNQaUttVVNZd3pxSnVBdjBGSzFmVEtReVdGdnVFSnNTc1dFOVBCWFpBMmJRWjF6TlRpcms3NE9PRzg0eEdaeThiTlp3cWFtT2RYOUN0Y1ErbUFDWWtHSnhGXC9Cdis5MkdDSFo3SnRBTCIsIm1hYyI6ImJhYjdlN2E4ZmY0MDhlMDAyNjI4MTVlMmQzNjVkYmFhYWQwZmIwN2ViYzQxNTNlZGI3MGIyMzA4YTJjZTdlOGYifQ%3D%3D&amp;signature=813ac327a38a455287af3f7cab500c7516e122ea486004cfca550fd79f3779c9</image>
+    <start>10:00AM</start>
+    <finish>10:30AM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Entrevista Revista Drag?es</title>
+    <desc>Entrevista Revista Drag?es traz para televis?o as grandes entrevistas da revista oficial do FC Porto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik9EbDk0WVZzcmt5OUlseXdvejdcL1dBPT0iLCJ2YWx1ZSI6IlE4WGZcL3NQMSs1VXcxaGJpRWxydGJTSStadTBLUUlNZU1VbUVZQUR6U25aMlZaU2lzWmt5XC9XdmtxVlpCcldGTjFPVTZVUm9cL3oxa3hsSHdMS0d1bWJPM3lHOXNKNDAzdnFQNU9hK3NweWtldmhjU1c5aER3S0ZDWE11TFlaRnB0aU1jWndQYjdiKzhHNkVaT2dBUXlaRHNEb051eVZhMkN6REJDVVVQRmR5QThHWG5zQ0ZtbWNBSE9Ja3lSXC9sTDNtMGZhTjlTRnRKTVRNS0pqaVczRUFrNUJTZytzdm1VeXhOcFdURDl5RzA4bXhOM2JQclwvMllSdkkrUTdaOU1wayIsIm1hYyI6IjFjMzczNjA0NWI1Y2UxY2U2OTU4OTc4YmJhZjBmNjE4ZTAwYjg4NTI4NWM4NDBmN2QyMDY5OWQyNGU5MmYyOTUifQ%3D%3D&amp;signature=8c1e57987c6c8d6566fde1e4e890835d08532fe246fb6f8f75a3fabf02202558</image>
+    <start>10:30AM</start>
+    <finish>11:00AM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Manh? Desportiva</title>
+    <desc>Espac?o dedicado a repeti??es desportivas dos jogos do FC Porto B, FC Porto sub 15, FC Porto Sub 17, FC Porto Sub 19, Andebol, Basquetebol, Ho?quei em Patins, BCR , Voleibol Feminino e Futebol Feminino.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ikc4cFVnRHhySldtK0M5WnpiY2xpQlE9PSIsInZhbHVlIjoiZWVQdE8rY3dvRVRIeVZYMTZWNWRkMllhZ3Njc05QVko3dzhOdHZaRTg4WHBIb09yaVkxMTVHaG5OcVJHUnQ0Z3JFbUorYUdmWW52cFc4U3QzOUIyN1hxRXlPMnNKeWxcL0d4WGdFVVV6elBud3J4SzU3aitSTW9aZExRaU9aWW1rY0tcL0lQQ0dkS2J1Y3dtdW90OFE4TjluTEZLa2dxeEpnVEtGZmtTY3JHWWhHRTVpMVFCN3FqNXNNWnUwaVNBZ3NLNERGZGRlSjk0U3FnZEQ0MnN4OHVvcElJZEQ1cm9EcXRrTWRtcEd3M2Zud1dpR3J1d01TVjljMmVzMmdCYVFSIiwibWFjIjoiMDhhY2FjMzYyNmJhNDZkY2ZkNTE0NTdjOGUzMDQ5ZmE1YzFkYTRlNDg3OGM4NGIwNzBhODlkOTU4M2MwNDFjZSJ9&amp;signature=226440bceea91f0df28c36db011dc4f6570167eafa0a874b863bd1cc42ce7188</image>
+    <start>11:00AM</start>
+    <finish>01:30PM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Pole Position</title>
+    <desc>'Pole Position' traz as novidades do desporto autom?vel, a adrenalina das corridas, as hist?rias dos pilotos, os treinos, a luta pela vit?ria em todos os Campeonatos de Portugal da modalidade.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJzdmFzaWc4a1FsQ2RRelFKbURJekE9PSIsInZhbHVlIjoiWldhQXBsS1wvU0JNVm1Lc3Nja2lCZGVuZTNFNjBralJOODhubUZrc3NtVGFsdVVOTlB4U2ZtVUVnczRZaElJaEpcL2FrSFJcL01WYU9SbEU1SFRBN2VHazJGbGpqbTJlNFpEVkpyUXVEY25wWFBRSDU1Q3FPOEY3MDhKRDVmUmFWcWMiLCJtYWMiOiI2NjczODY2M2M3NjcyMzdhZmNiY2RmMDIyNDY0M2UzODg0NWE4NTY0NmY2ZWI0YTFmN2ZjYTg1ZWFlZjQ5Mjg1In0%3D&amp;signature=b16288f3ef368a7785e0d137db8122209f0cfa8e9e72e57d618080ae466920a8</image>
+    <start>01:30PM</start>
+    <finish>02:55PM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Desporto Em Direto</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjdKUzFFMkxYS0tNYm8xSFk2Y0hiXC9RPT0iLCJ2YWx1ZSI6IldZSmZqODNlR1A5azN3bENkSEltb0phMVwvNEFqR2ZGZGVJaEtjK0RNRGkxamU1SHVialhTOFpFVHFrK21nTEZldGRcL0xOZmluRVVCdmw3TzJUZmVBRWtHM2Y4Y1g5QnF4UXpJZ0I0S1pSdFBDSWNQMmRTbWlCeXM0UVR2TlVIV1hOeWJ6QXNJbUF2anJ4NGVsMG5EYnNZNVVcL214eWVXRjhXc0w3NGxWTUN5NWxpVE1uXC9ISTZqSU5KWVc3WkRFNlhWcXVCNncrUitoU3lrR1V1OWZLeVQ1MUhHRkg2MkszK3J0dEpJS2NEZ01PUERWZGlWQU5qb1ZZN2pwcVN5dk9OIiwibWFjIjoiNDdiZGQ4Nzc4MDIxNmI3ZWE4YTNjMTYxMDYxNTc4MGE3NTYwMGEwZDllMDU0NGRkZWE5NzhhNzE1MTljN2VmZCJ9&amp;signature=27b3767bc30c73ac3b9eb1a46b1bf8eefc3029b1113ee6e63628d15f990e93fd</image>
+    <start>02:55PM</start>
+    <finish>04:30PM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Desporto Em Direto</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlgrTU03Zjk0NEhSSGVFblZsbTRPbmc9PSIsInZhbHVlIjoiaEZMM1wvT2psZVZ4SzFjRXd5XC9udllDZk1vVmNsWXZhMGhIaFc0cjB4b2pWeEJkRjZtXC9HUkRFZjU5N0tVY0dTXC83VFBaNWlOdnNYWUdrXC92N1VzdU5hZHF1K1ZGXC9yb1psUWJ1bEJaMitIZDBpRG1oTnBLWHZYR1NsNFlRZDkwYUQ1R0tKK0JXc1ZCaE9HVllQOW5WUGlzMFRZKzRva2pIRXpzeEFjTlhFV1F5SHk5Vys1dGVKTnpvUUYybElmcnVLOHBYeU5tcmdJbWY3TlJlT1kwc1phUmhRdXZ5b08xU3JSSCtHTVE5a0cwXC9DNXdtUHNSVlQ2VVdDZmRGMlA4aVwvIiwibWFjIjoiOTE3MzEwM2E3MmI5ZWE5ZjJkZGViMmVjYmQ0NDk0Y2U0YmEwOTc5NmQwZTljN2E5ODk1NWVhNjc5MmM2YmU4MiJ9&amp;signature=4e691ce256476cd3de9da51bbcdfeb2a082ce03e44503d28f8ac95749b3715ea</image>
+    <start>04:30PM</start>
+    <finish>05:55PM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Desporto Em Direto</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InkyZFpLNnhSUncyeHZJVEVkcEx5MVE9PSIsInZhbHVlIjoiRmd0SVVieFZFcnduOW5lMW5Qb1h3QUNwQXRtNnNLdStiT3pDTDc5YlkrcWRyN2RVbUptR2NhMHBlZFRDdXVXbGRnK3dHZUM0dGIxdkNCZk5QbE5jOGMreUp1V1h3NGRlcXVOTnhpdVppS3Q2UmJ2MHlnRkdJT2h6UStNVEZCWFlVK2ZabnJjaUcrZThPUG1BdGZjWW84ckVVSWlHZVNmekszS3Y3SlE3UU85NFo1c1dFZjVJZlQwdEdZUDJGcTErWnFaTlZLcW10b1F1aHdVeDJ4aXA2UXcxNnFaMmh2SlRoVXU5V1gxSnBLQ2xkYWNsb002RVc5QTVMQUFYN2VXOCIsIm1hYyI6ImMzM2U2YjJiN2NmOWVlZmFkMTBmNzI5YjRjNWMxZjYyMmFjZDhmMjdmZjA2YTRhY2YwNjk2NTc4Mjk0ZjA5Y2UifQ%3D%3D&amp;signature=60f5c13935d562896dc2e022806f47679993ec7a0da16619a514006b1e04ef9b</image>
+    <start>05:55PM</start>
+    <finish>08:00PM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Vencedores Como Sempre</title>
+    <desc>Programa de entrevista aos Campe?es do FC Porto nas diversas modalidades.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImI2bDduUDlMOEpHMmJzZDF6cGpTTHc9PSIsInZhbHVlIjoiaG91Nmk0Qk9ySlFwaTVKYkVTS0I4K2JiTUxNWkE3cUZBNllPU3lQSHFuWTFPb3k1cGVHU0ptQzlyc0VaQVwvSktyeStyNEwyeGdBRUZDdzcxMk5zaENQNnpNZkhcL3VNVHF2V1ZmMlFhTmdFUEk0S2JIMEJVTjE5YmxITytXaGIzUGFSbmxjWW9lY3Q3S0tqRDVcLzl6SGJUKzZHdnErM1d3ZERkaHJKNzRFcVV6Y1Z6SlY4WlMwV3p2TDZlWTZFWGNKOUNYeGlvNnBtVVJOSERjWitPenhGajlkS3pSZ210QUJwbnFcL3p0ME5xUjVwQWdzVlF3dCtOelc2a3RmTmVIT2oiLCJtYWMiOiJkYjg0M2ZlMGM5ZDkyOGMxYWJlNTY4ZjliMjE1OWNkNzI5Y2M3NjQ3MmJmNWQxMWQxODRiZWY0NDc1M2YyYzE4In0%3D&amp;signature=09040f8d90fb35c2644d415546d14ad46ccfbbf122c13b32733a7e129f030bb5</image>
+    <start>08:00PM</start>
+    <finish>09:30PM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Caminhos Da Hist?ria</title>
+    <desc>Programa dedicado ? divulga??o da Hist?ria e do Patrim?nio do nosso pa?s, esta s?rie visa a valoriza??o da nossa Mem?ria atrav?s de percursos no territ?rio e de visitas a monumentos, na companhia do arque?logo e historiador Joel Cleto.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkhGS1ZsMGIwb2pwM01HNHNSXC9xTjJ3PT0iLCJ2YWx1ZSI6Ik40WFdlSlVUUTFLZDNYS29Ydk0yeHhhcmk1TlJiTGtNMDJEcVQ5MWRHZ21IeTNvOEttMnB2WTFHZ3RNdDErZHJlRm95cnp5cENGNzNQbWFcL2lTOEV2SkphSDZRQzFFd0tNbVkyQ3E2amhlb3ZBcXY4Z0dzUk9cL2FLNXFrQlBzU3QiLCJtYWMiOiJjOGJmZWM3OTM3OTg3NTJlM2UwNzZkMzhlNDJlZmJmMThhYzFjNDAyYWM5ZDVlMzVmMGNlNmUzODVlOWU1NTU0In0%3D&amp;signature=e957acdb0b872da8e425db26b05dc36daafc7d73aa32854af2553d117c1c27ae</image>
+    <start>09:30PM</start>
+    <finish>10:00PM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Noite Desportiva</title>
+    <desc>Exibi??o e repeti??o de eventos, resumos e jogos comentados das modalidades do FC Porto.[(96057)] </desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjhNa1RmTWJrT3p3Z2tYQmtOWHloXC9BPT0iLCJ2YWx1ZSI6InNSTVZJcHhoVFNDUnRwSTBWT2huaGhUODNHVGpuRDBxbDRMRFR3STI2Y1k2RnpnamwzSFFBMnhWdyt1d1kwWVlvbFVzVmU2SG1adWhHb2UwY2pGSlMxczBzOGJ4VTlMT05ySFBSYjM3YWx1dFwvclp4VXpKUUtZWnRGVzk4bFdFYyIsIm1hYyI6IjJiMjM1ZmJmNjQ1YzAwZDc2YTcxMWYxNGExZTY1YWRmNzljYzE5YWVmNjE3NDA1YWI5MDc3NzE4OThiOGUxYmQifQ%3D%3D&amp;signature=1420305240fea251621b9862a9b4db5acd88816e03e899017900d7a2d21b5e2e</image>
+    <start>10:00PM</start>
+    <finish>06:30AM</finish>
+    <date>12 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Pausa na programa??o</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlhnRlVSRUwzMUxcL1wveVo5VXdsV3NHZz09IiwidmFsdWUiOiI3dXJURDNuSTNEQ3h3VGM1K3pxcXpreTZVVHRSaE5lQUFHZnpVXC9KNlZGRWtmS1Y4MkpvMkxjazUydzVrZldzQlFjUWpMbVdHSFlIbDRoSWxINUg1YVowNkNPSXF0blB1bktcL2o4XC9mZDVHaU5FaFRyOGJ0OWgxMlFuMjBCb2U3ZiIsIm1hYyI6ImI3NDE2MjhlYzlhZDg2OTc3MzUzMjM2ZGY2MTczNjY3N2UzYjU1MzE4ZjgxNWRkNjAzYTMxNDYyNmVmMTY5MmUifQ%3D%3D&amp;signature=75e002a605afb9957bfb1de30f735d6d2df01d014f84047e4fe6cec354c02474</image>
+    <start>06:30AM</start>
+    <finish>10:30AM</finish>
+    <date>13 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Pausa na programa??o</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InNTUFwvamJ0RFQ0Q1RSVE5pb3lkbkRBPT0iLCJ2YWx1ZSI6IjZTSzhhaTFCeFVKMk9KazNHU01aSkxuNTRBTXVxY1Z2bFZyQVd2czNhUnBOMVFZSzRUcTdaMytZdFc5WDJ6SjRYWG96UG16K3pFenl3ZlVSblpEbTBDYW5jM1dyNUhQWFRGWFwvUkpvZ3V2UDg5Qmtaa0E0Vm9pWEZRUjhSOVhWRSIsIm1hYyI6IjRiNGNmZWUyMTM3MjRjZDg3M2I0ZGIyNjE4MGE3NjZkZWU3MmExNjAyMTJiY2NmNjhmNjE5ZTFiOGQyNTZmODgifQ%3D%3D&amp;signature=a6a2ba47d6d0892d4966f0435ed10c7fabd74dde46feccc2e8f3383a297eaca7</image>
+    <start>10:30AM</start>
+    <finish>02:30PM</finish>
+    <date>13 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Pausa na programa??o</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImJ1dm5iRlRJOCtuZEd2TXNtV2RHSXc9PSIsInZhbHVlIjoiZ085SFBPRENVT2dDVVdkMUpCbHZjbkhOYzJXclJFOXdySHhKdjV6czJmY1wvNE9XNWtLUVZPbWozSzNUVmFNZUJsT25IZlhlRXU2ZUk4Q1ZDczB0b3p2dXdKZ3VxSjBBZEwxanFRajlTQ0g5UWtGVU9tY21jcFljeFFvTVNGeEdGIiwibWFjIjoiZDllODdlMDg0OGMyNzhkNDg2ZGFmZGU4N2IzNGI2ZDE4OThiOGVjOTkzMDgwMGE4ZTc5MDgxNDU4N2NiMzgyYiJ9&amp;signature=52f9aea10d92e993a221b3e93a8226e3c4a645a5bcba70779450a25208e47829</image>
+    <start>02:30PM</start>
+    <finish>06:30PM</finish>
+    <date>13 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Pausa na programa??o</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImhzV1FzT3E1cHE0b0JCRGNrTG9BV3c9PSIsInZhbHVlIjoibkxWZHRoKzVCWTN5SXJkdXVnc2JFVnZGc0NCSERodjlEMW1cL3plRXE3alNjNmNRbUUzWEVKUVRyQlBVbXQyZVA5TDc3UUpXdWpNa01meHc0eW5JcWhoYUNYc05XUEFhNzFmcWhcLzRRVHlwbnVFdGNKbHhHemNrMjF5Q2llc3J0NSIsIm1hYyI6ImUxZjBhMzA0ZTI1ZWU2NTIzZmJjZTU2NzRjM2QxOTRiMWYyZDM5ZTMyNGYxMjEyYzEwMDc2NGIxYmU0N2UyZWIifQ%3D%3D&amp;signature=da27e4cc2380f44b656e44a9dcbe3eb341b90a5794299c84a8fd7e44b2ba5282</image>
+    <start>06:30PM</start>
+    <finish>10:30PM</finish>
+    <date>13 December 2026</date>
+  </channel>
+  <channel>
+    <name>Porto Canal PT</name>
+    <id>Porto.pt</id>
+    <title>Pausa na programa??o</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImVKQ1dOenhYUU5SZUI4YmMxS0NhbWc9PSIsInZhbHVlIjoiKzg4M28yeGNwQjZlOFBQcURTTU9VQ1pVTUZ3NDZjSFRWMEp4NGZnSUEyQ3ZqQkt6WHJzMWFaTjZydlJwTXdNcUp1RUhhWmcyMmtJTkxUbWJ3VFFibWppS0E2Nk9RSFdhVWVFeTA2QUtBd0hjWUp6T09kNTMyOGNBaU16Z2VPemIiLCJtYWMiOiI2NmNhMjNlOWE2NGE4NDFhZmVlOTBiNjg3ZmJmZjUxY2ZjYzM2Y2Q4NGI3NGVlMDljNzg3OTRlMGU1MWUyMDgxIn0%3D&amp;signature=7d77a95ebe4e9211de87c5063f70511912b7934f1eeabf35c902734ea0dc36d7</image>
+    <start>10:30PM</start>
+    <finish>02:00AM</finish>
+    <date>13 December 2026</date>
+  </channel>
+</tv>
