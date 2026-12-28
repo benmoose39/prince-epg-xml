@@ -1,2 +1,1183 @@
 <?xml version="1.0" ?>
-<tv/>
+<tv>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Outnumbered</title>
+    <desc>Four female panelists and one male colleague share their perspectives on the day's top news stories.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImhyaFV1NlwvbU1OZldUdGFjbnFKZE9RPT0iLCJ2YWx1ZSI6IjFEVUg2RXpidm5CRmNkeWlZbTVXT1dlQklQUUVKWlwvSEdjV05DNnl1SHhxcTZZRmJrempVYTh5eWxJU3NNamsxM0dsa3lTUjB6XC9QTnRSWDR3cnRjZmRTVjk3REZnVE15am9zcDArUU1zcCt4STZzWnNZT2UwNWZFRytBQXFzaWEiLCJtYWMiOiI3MWIyM2VkYjM0NGNjNTdlZWEyYmEzMTYwNjIzNzU2YTc5MDYwMDdmNDhkNmUyOWNiNjY1ZjRhYWI5NjA3YjI1In0%3D&amp;signature=ed50190fd2ab201948c232f50224d14b88e085673bbb5e59c2995890573c177c</image>
+    <start>05:00PM</start>
+    <finish>06:00PM</finish>
+    <date>28 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: America Reports</title>
+    <desc>A look at the news and headlines with Sandra Smith and John Roberts.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkNzXC9zWE04Tm9kaG5cLytqNEx1NnFwQT09IiwidmFsdWUiOiJ6dHJBZWMxdkZId3RyUVFFQk1KUnJtSnR6WEhwT1BFMDhVbHY3amhINUJCUWh5WndCNFJcL0NHTzRVOFVZeTViWFFodXlZUFNoSXVLYnFsbW1sNlQzd2lVRFJZcGVuNUg5VWhxeHBEblE4SzZcL0pXbWdRdlwvRjUrVWlRSkZabnQyayIsIm1hYyI6IjUyMjBmN2I0YWIwNThiYzAxOTIzZTljNTZmZmVmNTEzNGRiN2VkMTVmZWQ4NTg3YWMxMzc2ZGI4YWU0NTFlM2EifQ%3D%3D&amp;signature=0585a316db17fc17a697fb8e0adbbd0187bd098fd7bb6b68358a60a1a21f3736</image>
+    <start>06:00PM</start>
+    <finish>08:00PM</finish>
+    <date>28 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Story With Martha MacCallum</title>
+    <desc>Martha MacCallum brings the story of the times with her tough but fair interviews and straightforward analysis; "The Story" captures the voices that need to be heard and the people at the center of every history-shaping moment.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InV0MDJwM0lxMElJb3BERmFjcUx1VVE9PSIsInZhbHVlIjoiQ0RxRHZjZWI1K2JzU3F2TENnd3QwZUdzdE9XbEZ0QjdqSUpDcGtqcldFY0lzOXZaYjBUVHIrTVEzTjVENFwvK2N6Q1BaYjlsdG9kVmpjblZ2WG9xUnBrU28rd0doeUlzM25OV1JMd3hNVWhxa2xnY21YOWliN1VBYmRFbUFOZ3ROIiwibWFjIjoiMjlhN2IxZjBhODhlMjliM2RmNGRhZDgxYzEzODRhZDcwYjYyOTRkODQzNmU2Y2M3YjEzNzM5MDNjNTdkYzc1MCJ9&amp;signature=84d18a51b4f450d087af3876fa4a048e8039926be4faf042751c5efa2cb75b79</image>
+    <start>08:00PM</start>
+    <finish>09:00PM</finish>
+    <date>28 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Will Cain Show</title>
+    <desc>Featuring Cain's perspective through conversations with newsmakers across politics, culture and sports.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InlFUm1XN2xQRGtFa0d2UmVXc1RJK3c9PSIsInZhbHVlIjoieDBxTnpmVXJvaStZWkpDazZldnBcL2x0bFFrejdNcVJQQ2RSQ0N4M0RJdFh0azlmMkJcL1JDd2dlOUdQOXNxOWg0OWl1OU16MHJqTksxU2RWa2lwb2hDNFRIWHM2ckdtMjV0NGt4SHJDVzR5cW1YamZaMjd4MkU1WGR2WGFYNjFXRyIsIm1hYyI6IjhmMGI3YThhZjk4NDQ3OGMwYTg5NDkyNWMxMTRlYjAxMjAxOTY3OWQxYzllNmI1NzYzOTg1MGQ0MzM2MmVmZmIifQ%3D%3D&amp;signature=aeb472a135a4706119bbe785f5fc70dbe4064f46cb8e04728f6aa0d44fb1f84e</image>
+    <start>09:00PM</start>
+    <finish>10:00PM</finish>
+    <date>28 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Five</title>
+    <desc>Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. discuss and debate issues across the spectrum from politics to pop culture.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkZ1TnBHNkE1dlZ1R21NOTV3VGlOSGc9PSIsInZhbHVlIjoiQ251N1ozTXlcL2JVa1pxcmZ3K2tKN2p0dXJCV1ZZbmJVVGJoZVpMUmhJaXBobm1hXC82S0QwU1l4eGVWSE1PejdRREU1R0lLZ3VzTVRveE1lXC9aVHNiSE5CaDFKckYyUHBxRmU3TDI3T204aEJjWWZ6NFdTaGJ0UFpQdDVSXC9HSjV3IiwibWFjIjoiMzhhZjZhMjg3MDg3OTZiYjZiNjMxMDc5ZmE4ZDdkYzdmN2M0YTMyY2UzZThiODYzMTNjNjA5MTFhYTE3MDY1OCJ9&amp;signature=49f666c9e2ebff15c7d214b13e32ef84b34fbe9dd9ef234e2f5ed96a2b2595ad</image>
+    <start>10:00PM</start>
+    <finish>11:00PM</finish>
+    <date>28 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Special Report With Bret Baier</title>
+    <desc>Former Fox News chief White House correspondent Bret Baier takes a closer look at political stories from Washington, D.C.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjA1OGdOd0N0N1wvWmVEVDZqTEdhV3ZRPT0iLCJ2YWx1ZSI6IjM0RkI1ZlZtMlVCbmVsRlwvZFFER25jSVkzc3dzRkZ1WUV6NjY4RlAwZ2U0dkd2T1BpZVhPOElVYlFXWmxkK1UwU3dnbTFYdGEwdExoWGdwbGxtNDhLbUo3bXgrc1pNNWxKUDRTTWFcL1ZLZHVVaDZCM0g0M3VhUGZ6Z0tvSVpiajIiLCJtYWMiOiJmMGNjOGY2ZTU4YjRjNTY4MmUyMzdjZjA2ZmU1OGE5NDkwMzc3NGM2NmIwYWYxZGI2YjQ3M2IyZmU0NGRiY2U2In0%3D&amp;signature=4c545e2d1552a0dbc780635dbf1d66b40452bf021b800a7ac75db9bbf6d1fe4c</image>
+    <start>11:00PM</start>
+    <finish>12:00AM</finish>
+    <date>28 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Ingraham Angle</title>
+    <desc>Laura Ingraham aims to cut through the Washington chatter to speak directly with unexpected voices and the actual people who are impacted by the news of the day.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjhoQWRQUmtBNzFaZW5RS0ltZHh1eXc9PSIsInZhbHVlIjoiQW43MmV1ZTdMWHVYWVJ4NGlCTTFkdTZ0NFQ2TVhPXC9PS2lYZDBaNytkS3lwc1NNNU5RaU1TU29GMjZhU1NFQmFadnlGeGRkcDFuY3FcL2pkcUphbmM3NFdXXC9EN0RyMHdoQm03T0hLRUh0VzdCRUd6eVNjMnpkZHNWQmlwalZ1WVEiLCJtYWMiOiJlZmVkMmU0MGFmMzY2ZWJjMWYyZWZkODVjOGFkOTc3YjcxNDFlNjQwOWNmMmU5ODQ5ZDRlZTI3YjJhNTI2NzBlIn0%3D&amp;signature=72e7cdd609cf53a092a3898886a1a1a84eb30b230f09a477269a43a0a9620e87</image>
+    <start>12:00AM</start>
+    <finish>01:00AM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Jesse Watters Primetime</title>
+    <desc>Jesse Watters speaks with newsmakers from across the U.S. to present news with a clear and direct approach.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjRBaHVTUUFNN3hvbXdsSWtMQU1mMWc9PSIsInZhbHVlIjoibTFCR0pKY2NHSGFhbmlPZ2RtMWRlMHhEUFpNZk5vdEZTVmt4SWpNaVhRTFZjUFR0dVwvbFAreDlZdHhacW9aWGJkQmpXOG5OWVB0Tk1LR0R1Uzl5RndcL3BiVTQ5OUVyZ083eUJOU3BERWUzR0FaWDJwQjBqVnMwdHp6WWN1UGJuQSIsIm1hYyI6IjQwMGMzZDY0ZTIxZTUwYjdkZDBmNWYwYWEwYjcxZTIxZDI0ODBmMDg2OTAyNTUyNWM2YzZlMzg5YzgwZDIxMzcifQ%3D%3D&amp;signature=6ede7d27aeefec5636f7c4ffe66c8313b1a6904ec5e37e272b4f62e97da9b192</image>
+    <start>01:00AM</start>
+    <finish>02:00AM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Hannity</title>
+    <desc>Sean Hannity showcases his candid, provocative style and conservative commentary on politics and the American agenda.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkFoU2NpNHJScmRNSnFEd3VRYklNakE9PSIsInZhbHVlIjoiYlpneEZXR2pOQUczVGJjWDJ3UjN6TURVdWExNURqXC85a1NxcXRHSnp3eXVyM3dhaE9Tc0g4U1hVOGdWVXN1QXh1WGNoeDM1dmhobFFzVytVWHU5TEVPVDJHXC9UeVRRUmZQUWxDa3hZNldsT1ZDSThqOWlPazBrakl5M05sNU5ocCIsIm1hYyI6ImNmMmY3N2QwZjdhZjRkOGY4NzQxMTcyNWM1YjkxNDA1Yzk0NjFiZTg1NWU4MWE4OWRlOTA0ZTg2YWM4YTg1NzcifQ%3D%3D&amp;signature=3fa1e8809845952b332302756a7ff88818e94a2a5392d0eb92c9c5accdf59497</image>
+    <start>02:00AM</start>
+    <finish>03:00AM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Gutfeld!</title>
+    <desc>Greg Gutfeld looks at the news of the day through a satiric lens fused with pop culture and features his takes on the day's headlines.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImprcXZ3WlwvbDAzK0R1Z2JHZUdnempBPT0iLCJ2YWx1ZSI6IlZnOVI3WG9jbk0wbk9cL3BsTDU3dUxCRk5VTnZWQUdCbVFzTEpzc0w3c0ZJd3VHOVhBaEVHbGdxcE9xZDlMNDh0MVFtcUZ6SjYrcTl5VEdJekxrODhGUUNCVlUrS2lxeTg4TGFlUnBhanRSUjhYRUZGeWxEc21QcTBiZkhLcmczRCIsIm1hYyI6IjIxNDAxM2RlZDIzNjRiMjY2MjlhZmJkOWM5Y2M4NWEwYzhlZGMwYzBjYmM4YWY1NzA5ODM4MDc3ZmY2MDU1OTMifQ%3D%3D&amp;signature=5e16d380107698b7ba3dafd90aae87ab2117ff7c7629d00da11e125eabce8c65</image>
+    <start>03:00AM</start>
+    <finish>04:00AM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Fox News at Night</title>
+    <desc>Hard news and analysis of stories from Washington, D.C. and across the country; journalists provide viewers with must-see information and consequential news.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImIzYkxSeGhXZndpMjFyNjNXUmNEeXc9PSIsInZhbHVlIjoick4yUTdyMlBVMktwdnlDc0pkZ0krVnpUZEx3MEJBSGplVXI3M29rQmtOK3l6dGUzT1JpMWlSbDlFZ0x1Tml2c1FcL1lnQXRHNDVSbFdkZnZiTWZWUFdEVThGKzd4dXFzdkVZWk9kU1U1SHU1RkZxc0pcL25obE5reXlpREl0Y1NoZyIsIm1hYyI6IjFkZTc4YWVmNWE2MWY0ZWRjYTQxNTc2OWU3ZmY2OWY0OWMxYmViYWVlMzI0MDhlZTkyMDJhMTUwNTU1YTcwZjAifQ%3D%3D&amp;signature=6f77da515b9e3b0ac1ced01b93549ff7b7bf0e40508661a5948a5434a12a0e30</image>
+    <start>04:00AM</start>
+    <finish>05:00AM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>The Five</title>
+    <desc>Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. discuss and debate issues across the spectrum from politics to pop culture.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlIzaGp3UEJwajRZaWhjaXpXWFRJN2c9PSIsInZhbHVlIjoiQ25rNVdxR2VSSG54SHlWcG84NzkxYTZUWHpXdXp2dXN6Snd1WEdWNVRtR2JIUXJoT2ZtdTlGamdReisyQnQzNWZYRFR2aDBHYTRuM2RPMVcreFF1WVAwZmd5c0JLZk8xc01iTG5sbTM3cUUwa0dLdmhzc3lvSUllSlVaeE5LZm8iLCJtYWMiOiIwMzVmZWU2YmNlZTkwZjBhNGI3NTJlOTAyMDRhZTc4NDY4OGJkYzcyZDlmYzY0Y2Q0NGNlNThjMjRhMGViNTIxIn0%3D&amp;signature=74319d040e266cc6927db0dcb3d583bdd4264f7080e88062a17950c05ba0e551</image>
+    <start>05:00AM</start>
+    <finish>06:00AM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Jesse Watters Primetime</title>
+    <desc>Jesse Watters speaks with newsmakers from across the U.S. to present news with a clear and direct approach.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlJabzJXOXI4bWRpeEpSMFoyTklCOEE9PSIsInZhbHVlIjoiZEpxUWtYbmczb0VNVGdQbXJUZU1PemlKUHhoSG1SdjJxMUI4NTJqYUVmQU9NanFuTFQ0a1hWTzJNR2EyRDRNNkdqRHcxd2R4S0I1RFBKbHR1TDBNa01XSFQ2UEUzZzVWcmN2WURxYmNhK1E3bjFMRDBoKzREMzA3aVlnUjhtYisiLCJtYWMiOiI3ZjM3Y2UwOGQ1YjE4Y2Y5MTI4ODQ0MTEyM2VkYzgyYjk1NWQyZjNiYTA2MjIyNjMzZGIyM2UwMDdiOTViODg4In0%3D&amp;signature=a56f22e73d25c25cbeb0fa5b541a50448f1d0f0f16494a3e62536440d6499a0f</image>
+    <start>06:00AM</start>
+    <finish>07:00AM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Hannity</title>
+    <desc>Sean Hannity showcases his candid, provocative style and conservative commentary on politics and the American agenda.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjEyNU9UTkcxZkk2Tm5PRkE5M3ZKT1E9PSIsInZhbHVlIjoib1FBd3pjZDhLbGdlQlh4MXlzc3luTktUUGY0bDUwdlhnSHlEdVMxczhublUzRVZuaU5kWFN0dnViWWp5Vnc3M1BVdUxidVhPazU1UnhmU0QxUVBVTFNvZHZLcDNNdzJTNnpzOTZId0NhK0NZbThicEdwaDdXcFVNaVJCSmFhQlYiLCJtYWMiOiIwYzFiZDA0NjI3ZjhkMGJmMjhiNWE1MTA5YzFiNzMzZTM4Nzc2ZGMxYzQ1NGZkMThhZmExZGE4NmZjNzg2ODgxIn0%3D&amp;signature=4de9002126bdd39a54a08762e94628ef547891c97a8547a89b12500d8ef19f42</image>
+    <start>07:00AM</start>
+    <finish>08:00AM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Gutfeld!</title>
+    <desc>Greg Gutfeld looks at the news of the day through a satiric lens fused with pop culture and features his takes on the day's headlines.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImhWMFdYZENcL1RCZ1poVzc5a3RuNldnPT0iLCJ2YWx1ZSI6InkzR2dlUTVyK0VBWnYrOExWXC9uWGx0R05sSXlnVUtpTVFKaHZmcklMdDRmNzd4NUVFQjFTWFVUT0lobW9FWm5NYmFvZ2lrS1pEblwvekNJU0JhR2ZoY01xc09ER0JFYkVVWGtrU0U2aTRraVNVYW1GOFhldUUwVlVMcUozazZMUHIiLCJtYWMiOiI4NzNlNTM3NWFjM2E4NWM0YTU5ODMxOGZjZDE2OWU4OTdlM2Q3MWY4ZjA1NTE5ZTFmNTA5YWIzODEyMGE5YjFlIn0%3D&amp;signature=17fd3357d67be80583f2dce85308ff39eba450394eb5340da8f37878bfd3eeaf</image>
+    <start>08:00AM</start>
+    <finish>09:00AM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Fox News at Night</title>
+    <desc>Hard news and analysis of stories from Washington, D.C. and across the country; journalists provide viewers with must-see information and consequential news.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkVMd1FTNTJCSkh0bTFJWjlrWFpqQXc9PSIsInZhbHVlIjoiUVwvNW0rZjN3OUl3NVh4UklEd2NSaTBxa2lpRitkNFJxajhIOWI3ODljc2luQ01iMXh2NjVhUTBPMkZ5dXZlaVVJd29GYkhXVXZxRWxLMHJcLzNGeEtWRHVIV3hDeHp3UWNsTitmNTFqeVdqVmxkWkhxSGd1ZUtzcjNvZjFTS0YrTSIsIm1hYyI6IjUyMzA0NjhiMzg1YjA5ODlkNmIxZDc2OTAxNThhYTk2N2NjZDliNzBkNzhlNTdhOTZkMjQ2ZjBmNzYzODM3ODgifQ%3D%3D&amp;signature=fbc25dd4f8cd9148cf99a6ff04764df992be1257b8780d116aea810862d2516a</image>
+    <start>09:00AM</start>
+    <finish>10:00AM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: FOX &amp; Friends First</title>
+    <desc>Hosts Todd Piro and Carley Shimkus present all the headlines viewers may have missed overnight, along with a preview of upcoming news events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlJRb3NoQXlOOTNHaVNkUTVWM0djbnc9PSIsInZhbHVlIjoiOE14VnU2cmVcL2tRREswbm11N2NrQjU4clNRd2diMHg1ZlMwZFVJR3JKeTQyNXFFc05Ka2t4NlVGZEJYcFlGWnZpSVFJcWZMMnJlZ3h1RDZjNG5FdkZwcEFodzkycW5cL3lOVlJMbU5RQmphdXdHdkxBdXlyUVlpQ1lnQ3pPbEVBaCIsIm1hYyI6Ijk4MzgxMDFlNzY2MTQzODgzY2FiYTU2OGZjNzhmYzNjOGY2OTExMmZmZTE3OWI1NGIxMzJhYjI2NjU0NmFjNzUifQ%3D%3D&amp;signature=ba6fac05dc32e8dd6c3c075fb9e631d651320102eeb0ce8bc696e28f97b1d9e7</image>
+    <start>10:00AM</start>
+    <finish>11:00AM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: FOX and Friends</title>
+    <desc>Co-hosts Steve Doocy, Ainsley Earhardt, Brian Kilmeade and Lawrence Jones highlight the news, weather, sports and entertainment.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlwvOGc1aThKMjQ0UkxhUHo3M1JvNGxBPT0iLCJ2YWx1ZSI6Imsxb3NBbGtrenR5K1NFUWQwN21wXC9tQ0lNSW1RMHlZUFJpY2ZKVlMwMUViT2pzRmhBSmpRMHR5eHFaYnlCXC9DaTlDWkc0d1FVK1F6R3ZhcnAzZGpkbHM5T1BsWHR1TXUrSTZCUjZjcllhcGcrcUYwM0prWm9SRGZVVGNiXC9QbFNrIiwibWFjIjoiZWZkYWU0ZTIwMzgyNDZiYTU1ODJjZGQ3ODZkN2IyYjFlYTY5ODBiMjY3YzQ2ZjcyZGMwOTUwYjE3MmU4ZWViYiJ9&amp;signature=365870a298aa4e52ebcc497305cc1709210bb0cca04fb54480b6074184d6297c</image>
+    <start>11:00AM</start>
+    <finish>02:00PM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: America's Newsroom</title>
+    <desc>A closer examination of world news, events and politics from an American perspective and responses to viewer emails.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InV1dEx3azlTTWNhUkcydjVRYXFFbXc9PSIsInZhbHVlIjoidjRCd0ZNVjF5endITjhBY3hSeG1KajRxazdjWWlsMXZIa0xwTWRadTFNVUpnaWw4Y1FTYTN4OUpaVHcweGRiXC9WNTFYYTdlTXNcL1RDaTZJWG5nRXRCVWRtR0xlSUNUblpHXC8wWjNKNnlaU04xQkpMeDdPTnA4WVBseEo2ejhxeTMiLCJtYWMiOiIzMDY3MTNjOWVmMWZjZmQ4M2E0YWJmYjAwZTBkNWY1N2NhOWVjN2U4ODQ0MjIwNjJkMDg3MjJjZmQ5NzMwZDU0In0%3D&amp;signature=78810500f7d7c39b3000d7d1fed77fe64a2c931e25d952e292b13a6a332c0916</image>
+    <start>02:00PM</start>
+    <finish>04:00PM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Faulkner Focus</title>
+    <desc>Emmy-winning journalist Harris Faulkner provides the news with insightful analysis and interviews with some of the top newsmakers.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjQxRXl5bklSQnJcLzFXM1VWamx3RDF3PT0iLCJ2YWx1ZSI6IktQSUV2ZjhGUHhMYnRrYVc4eFdvR1RIV1wvM2lGOUNRTFdqeWltdGFMNVZYRVV0YnJcL0wwY3V3VzhUcWpcL0ZMM2p2Z2JUamxNS0RKK0RtNnZDek9OaXgxVUtKMmVuY2d1Nm16V2RoT0pnK09XXC9nQ1ZIMGdGcGp0cEJvMldTSDZBdSIsIm1hYyI6IjUwMTE3MWM0ZTVlNjQwOTJjZTYwZGMyOGRhMmRiYzczMDNlMzE0YTdhNDc4M2E3ZDM3NTJkZWQxMmUzZDVjYWQifQ%3D%3D&amp;signature=99ed2df6240e42766cd14baf08e571f215f7bdfa7b72d5c3d75c8dd1d8a9722d</image>
+    <start>04:00PM</start>
+    <finish>05:00PM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Outnumbered</title>
+    <desc>Four female panelists and one male colleague share their perspectives on the day's top news stories.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImlyYk1TWG5zWkkzR1lhcGFGV1dmQ0E9PSIsInZhbHVlIjoicDJxa2xHWHgzOFNjR1YyM2tJb05PWXdOMlFLMnMxcVBhdlZjSlRKRUw3VkxQbDJcL3VXdEhrM0dnNDAreGszNE9UOEN6djdkd2gzM2dxTjFsYzFFZ2l2bUxRNzNqVU80VlRxTXI5XC9veTU0YXVcL00yWnZzV3J3bWtcL0kxM2ZpMHVoIiwibWFjIjoiZmUyMGZkZWFlY2Y5OWY4YjRlM2UwMjRlYTRlYTA4YmRlMzlmYWE4MzgzMjAxMTllZWMxYTlkZjJiNjJhOWJiNyJ9&amp;signature=2af51ae492de4a45e2bdc84d961326f1152259ad3365a8c19e9d9eddb3a4fe37</image>
+    <start>05:00PM</start>
+    <finish>06:00PM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: America Reports</title>
+    <desc>A look at the news and headlines with Sandra Smith and John Roberts.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkVHa1wvMEdiNSszXC84dUlCQkt4RlVlUT09IiwidmFsdWUiOiJMdmgzVFdGcUc0SnBERm5md1JlWW96OUJcL21CMTZOaTl1bndsQVE2WURrOU8yaHBZXC90K0c5RmQrT3plSVlxTUZVdWlETjdSNG54cUpaWnJmcHhyNzRyak5XK0hpUFVXNmRVNTI3T0ZaR2YrQ2ZZTEhrYlRCSjFJOThXWEJFejlIIiwibWFjIjoiM2FmZDQ5OGFmMjg5MjU2ZjM2NThiOWE1N2E1MDEyZjVlYzk1OTg0NWU2N2I0NWYzMWEwNDIyNjk2N2M0NDIzYyJ9&amp;signature=bb1ef0d81ac326515a83566b29ef8089924f8f3a4589391fc212638ed410e4e5</image>
+    <start>06:00PM</start>
+    <finish>08:00PM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Story With Martha MacCallum</title>
+    <desc>Martha MacCallum brings the story of the times with her tough but fair interviews and straightforward analysis; "The Story" captures the voices that need to be heard and the people at the center of every history-shaping moment.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik1sZmNLYnFjS0FOc2hpZ1wvK1I0VTlRPT0iLCJ2YWx1ZSI6IndBbzlZbGlJbk90UklTOEhNSFNVclpYVlZkWkpYVVdNUXF3UVNNWTlUdEZGdWNnck1RNDBwN21ydUgzQnNGR3dtdkNadE5UbUJBc1oxSTBzQVVZRjBka0JNSmtqN29BUVJOT1dsYmlKenBZTDFLZTFud1NaNnhWTFAzWXZMSmc1IiwibWFjIjoiOTEwOTUwZmQxMDUxNjk3MDFkZjZjMDVhOGJlOGI0ODIwYzQ3MGIyNzAwYmE4ZWQ5NjUzODZmZDBmZmZlMzk1ZSJ9&amp;signature=0d480f03b3ca21cbd1d1d24087da8319b8cf87e4ee67f53c868b9dc8390d56da</image>
+    <start>08:00PM</start>
+    <finish>09:00PM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Will Cain Show</title>
+    <desc>Featuring Cain's perspective through conversations with newsmakers across politics, culture and sports.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjI4R1pMT0UrZGo5R0UrYlVHZXdodHc9PSIsInZhbHVlIjoiY0RzUHBkXC94dzIrRDFzTWlacVY3bDRxc0xcL0R3QmhaNjRCeiswYzhlSEo2T1BtNUJRVjRuN1llR3B6RDFKaWJKMG1TMDdiWXFjejdwWG9lbmJ0Y2h2ajJhUlkyNjJ5OCtsaXFDQ1VSbERMdUU3c1RmYnZtWVVsaFBRSW40bThzUSIsIm1hYyI6ImQwMGQyNWI4ODU3Yzc5NzRmYTMxYWQ4ZDg1NjI3MDg0NTU2NzhmMDc4Zjc2YWJmYjJlNmQyNmM2ZmYzNGJmNWEifQ%3D%3D&amp;signature=010658e77ebda658a32065aaf91633d92b23163be98e4d70c147515ab78e7b89</image>
+    <start>09:00PM</start>
+    <finish>10:00PM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Five</title>
+    <desc>Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. discuss and debate issues across the spectrum from politics to pop culture.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkxSYytReU9pSncrd3pHQ3FwVWRvYlE9PSIsInZhbHVlIjoiNWVVT2tTYXJRanNOeFVVK1YyVWpFWEZPQkg5TnhcL1Y0VEJENmIwWVRGeCtRaFwvOTBhK1lwZjhWZzJyU0crZllHNE9KUVV2S3JYU09BeE1LcjBDb2V0ZlZxakZkYzl1alVsVTFGMG1kbVlvcUF3d3N6R3E1VXZMWnVwQWFIdnFoaiIsIm1hYyI6ImFhMDgwMzVjNjU1ZTg4NjU5MDIyNzQwMzk1ODUwMjQ3MGZmNmRhMTM1NmUyZmZjNjVjMmVkZGIzOTJjMjljNWEifQ%3D%3D&amp;signature=275263732274a7891af4290d005a2f3a25f04c6027ce81d20e518ee137ec1556</image>
+    <start>10:00PM</start>
+    <finish>11:00PM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Special Report With Bret Baier</title>
+    <desc>Former Fox News chief White House correspondent Bret Baier takes a closer look at political stories from Washington, D.C.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImpVS2NcL0JiY0c1YVc0a2JMclJ5cWV3PT0iLCJ2YWx1ZSI6IlpHeVUrNW92VWcrYXJRd2FQWFU3MWJ2dEJXVnVURlZVNVcyVHViVlY4c0ExTXZ3cHM2bjhXbThXY1piMEFpYTNsbDNLS29nMmlxaFwvZ2JQVmh3WWJzZWZaa1R3c0hCb0ttXC81WVQ4OXVDQ2VFaHB5THVKR1JTWEpnNkQwQ1UwcDciLCJtYWMiOiI3MGY5MzM1ZDZiNGRlMTM0NzM1NGVmYzdkMWQwZGU1OTc5ZjhhOTM5ZTkwYWExODE1YTVlMTFiMTFmM2YwNjU2In0%3D&amp;signature=416aedd7cd0a5537ece511d2c5b65b89295ee5b0ebadc3276478db608f639e35</image>
+    <start>11:00PM</start>
+    <finish>12:00AM</finish>
+    <date>29 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Ingraham Angle</title>
+    <desc>Laura Ingraham aims to cut through the Washington chatter to speak directly with unexpected voices and the actual people who are impacted by the news of the day.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Im1RMnZ0aFZWWGtVUStnTU1LK3E2MXc9PSIsInZhbHVlIjoiekFwaDRoSTdWNUtXRXFySWFYbWxGaGFJcXV0VVI1OWxZWHNYbzFJZGdjQ1FmdkJqXC9cL0JWcllPKzMwYlVNcVVGY0s2VVZjWVUxNCtDR3BkUUpMU2ppM05nNGFPbzBcL1M1Q3lTT0VBYlpERUJMckZwUFJCVlVvaEZBQnZTT2lscG4iLCJtYWMiOiIzM2U2OWFmMzY3ZTczY2Q2NGFkY2QwMTQ0NDhhMzNjZTlhODY5YWIzMGIwMTA3MjE5ZGMzOGNkOWIzMjhiODUxIn0%3D&amp;signature=8675a4ad6f37b8d21cdf8df329388a4d75f70c909b645945f48ae289d96a0c1f</image>
+    <start>12:00AM</start>
+    <finish>01:00AM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Jesse Watters Primetime</title>
+    <desc>Jesse Watters speaks with newsmakers from across the U.S. to present news with a clear and direct approach.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjRCTnh0VnI3T1BJcU9WTmI1NWJXVGc9PSIsInZhbHVlIjoiZ1hET3FQU05TUHhlRkZEdUVaa084OFBpd3RcL25KWjI0eXNFMDR0YXVQVGtwVE42OXZJY29pN0FWanRkeEd1Rk9ScmJEVmFqV0pjMXJJZW1lYUFhNkZRSncxaGdqcHErNGpRcE1sREVNNmlXc2grVTJYYmNxVnZ1TEorMkdsc2tkIiwibWFjIjoiZTk3ODI4MjljNjA3MDA3NmRjNDFjZjJmYzUxOGUzNDhmNjhkZTYxMDk4YmM4NDBjNTEyNGJlNGQwYjc0MjYwOSJ9&amp;signature=538715bd3810f7d69d2ab5ad2264a5f29653c9b87ab682eeb59c5598fca18c34</image>
+    <start>01:00AM</start>
+    <finish>02:00AM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Hannity</title>
+    <desc>Sean Hannity showcases his candid, provocative style and conservative commentary on politics and the American agenda.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Im5CaE1yc3FucUVpTnRObkJlN29ya3c9PSIsInZhbHVlIjoiZW83cE1Gd21peFB1Rk9zOEQ1T1Z6a1NLOGMzR2NaSENzTngyaEJicjQxbENLVzB1T05KYjVaUmFmeXA1WmluWEtCXC9FUjVoUWczK3cxRlVOOERXblBsUHEweFdKbUkwNjRaQ3dqN0w4OVhIelN4TVdCYTZMa1Q1Z2lEaXFiUTNJIiwibWFjIjoiNTU5NWJmYWJjYTQyNzIyNDJkOTFkZWMwN2MyMWU2NzVlNGJkNjUwYjA0NTdkNGE5YThiZThmMDBhZGFhMTRiYiJ9&amp;signature=3bdf155f852e106fe63e9b148aaadfd6d42bfee2f0ae34371ef27fb4b80703f2</image>
+    <start>02:00AM</start>
+    <finish>03:00AM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Gutfeld!</title>
+    <desc>Greg Gutfeld looks at the news of the day through a satiric lens fused with pop culture and features his takes on the day's headlines.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkxCOVM4R1RjT2lXNTFhQzBpc2xGaVE9PSIsInZhbHVlIjoiUkxjS3JUb1wvWWExSGV3eGh6aEFua0xBcDllS2YwR1NORjZCOXNsQjJvenp3cnlxeWtCK2hGVjh0aDlVVU9SVHhOaUx1bkxOMnFIdFl1RWxxUFwvS3F0ZCtFT2NmVXA3aVdUNzdIbDdoaWh6YWxqaHlTMFRhWHZcL1lpd1hWbGRxTnQiLCJtYWMiOiJiODc4NWZlZGIzMzNkNWM1NjdlZWM0ZTkzNjEyZmU0OTRlMjVjMTMxMzk1NzFlYzJkYWRhM2RlODMyOGZmYTk1In0%3D&amp;signature=7a4ff2b4e94b15523b703426d5f813bfe20d7d74276a99b5ac60302187adbf1a</image>
+    <start>03:00AM</start>
+    <finish>04:00AM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Fox News at Night</title>
+    <desc>Hard news and analysis of stories from Washington, D.C. and across the country; journalists provide viewers with must-see information and consequential news.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InlDNFwvZzhncjJRcmpDMTVCZG5SQ0JBPT0iLCJ2YWx1ZSI6IlRPNWpvQmMrRFg2bkswS0NLR1psVVNHaXI0eklZQTNyZjNvZTV5WlBpU2hOVkIwUm5lSVNSZHc2alh3UjdGMkhnTzREWU11SHVpWXdKMm1xYzJIY01PTnBOK3ZSalFBUzBRXC8yTU1oRlwvQ2x0Vytrc2VKZnVoNE9rMEJuZ2R5dU8iLCJtYWMiOiIyNTUxZGZjNzBlZDRmNjMyOTg0MTQwNmU1ODA5ZDZiMzgzMTkzODM1YWE5Y2JkNDU5MzNiYjczYzBiNzFhYzg1In0%3D&amp;signature=057785f7b1362ac0cbf1546be4416d4ae6896444dc0fe003f7f60acc40ba5617</image>
+    <start>04:00AM</start>
+    <finish>05:00AM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>The Five</title>
+    <desc>Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. discuss and debate issues across the spectrum from politics to pop culture.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IndrOVZwR0dHSUQ4ZGc5RTA1VmI4K2c9PSIsInZhbHVlIjoiK1RxbVQ0SFwvXC9Na1lcL2NueFVPS25ISHA4SldWdExjUjVLa2xkTnNRNzBTVVRtME5Id3YzWVNoelNsaTBIWDU5azR6Q2RpTE9VcVZoQmpkRHUwZzZYN3Nnc0hZOW1pVldNODdWWmZLdXRZdW5qWmMwRzlPb2hrUGhSZ3pJbllxcWIiLCJtYWMiOiIyYTU2YWUzZGE4NGQxZDI2NzIwZGZhZjNhNzFjM2ZlZGRhNWJlM2MwNGVjMzk4NjczNDc4NWFjZmE4MzI3YjlkIn0%3D&amp;signature=7463e68df71f3ca5199c80976ab6aa8f821b3297b4af0be04e98ab060e382ef9</image>
+    <start>05:00AM</start>
+    <finish>06:00AM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Jesse Watters Primetime</title>
+    <desc>Jesse Watters speaks with newsmakers from across the U.S. to present news with a clear and direct approach.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlczR0xTazRVK25leUpDT1NicFFXaXc9PSIsInZhbHVlIjoia1V3anlUb3NOM2crSmoxT3FZS0w0eThIVlVTeEN6dnFMWXA3RTFyeGFVUWw3U2tZQjN5dThEK204WkN5eHRFNzlNXC9idEl5eHRDMTh0Vmo1YjF3Vk5XVjR1Y3lybmVcLzN1Z25uZ3d1N09CQXRseWFGaVVtRUJ6cXRwdVRKZjZcL00iLCJtYWMiOiI3NTA4MDk5M2E3ZTY2NzEzNjZjNmM1MzQ3ZmQ5MmMwYWQ0OGE4OTlhMGQ0NTFkYzEwMGQxZWFiMWVjZmM2N2EwIn0%3D&amp;signature=dfe3f499ac63731c8ee09ec7d3863772282f5cd1c8d08c5e5674eabccdd013ec</image>
+    <start>06:00AM</start>
+    <finish>07:00AM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Hannity</title>
+    <desc>Sean Hannity showcases his candid, provocative style and conservative commentary on politics and the American agenda.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkRycUxRdmJNY3FMQ2xuMlNETm5BelE9PSIsInZhbHVlIjoiSWI3XC9PNG5paHNiWkthYmwrUzh0a1wvYnR4YnE4enk4N3JXVFRyWklIaFZVZk94bU5OckhYMnF0UmFYbGEwS1lBZkxZTjF3MFAyK1VmYkw5b3dYbjNOREJGdG1cL2J1XC9BOE5obTdyXC9zcTZmNzVsbnVnYnFDcGtnamhpem8zQ0d2ViIsIm1hYyI6Ijc5ZDYzN2RiZjQ0OTAwNGM0ZTdhNDMxNTU3MzQ3YWJkMzIzMzYxYWJlNjQ1NDAwMGRmZDE5MmJmMTEwNWZiYjAifQ%3D%3D&amp;signature=926316535d8816fc41a7d24a72a60285e5df9e52c2245e2112cb036478fafad8</image>
+    <start>07:00AM</start>
+    <finish>08:00AM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Gutfeld!</title>
+    <desc>Greg Gutfeld looks at the news of the day through a satiric lens fused with pop culture and features his takes on the day's headlines.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ilhyc0psNUswZXV3dW5nc2FXVHlvXC9RPT0iLCJ2YWx1ZSI6IjNSMHNnQlZXS1hnOHNza1BMQTNYdmlUWGVnWE1jWmM4WEV6aWhDKzM5ZDdSaUtWY3RhUjVVM0VHblh4ZzltbjJqOVNxVzBzRm80UEIrd1ZvYytxemt6WGVHY2liK1VxdWFxdkVXR1oyd3N2S2dGQWw1WlRCcjhhSGJcLzJcLzR5eDIiLCJtYWMiOiIwM2I2ZGRhNzljZWRjZDk0YWE1YmIwMGVhYTNhMzA1MjQ2NzVlZGQ4ODcyNjQzOWEwZTBjZmYyNDUzMDM2N2M2In0%3D&amp;signature=72aabe838f4d50e68a3908dd3048686048996b1938461d409570756f6387f14a</image>
+    <start>08:00AM</start>
+    <finish>09:00AM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Fox News at Night</title>
+    <desc>Hard news and analysis of stories from Washington, D.C. and across the country; journalists provide viewers with must-see information and consequential news.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImlDM1ljRllNc01aMmpHTDF4dVVPQ0E9PSIsInZhbHVlIjoiMTh1dkNRTGx0Nk4wV2lpRmJodVwvTnR2SHQyMEVLTUJSVW80SUk5SmNub0hvSEpWTk1EdUdKUFlqZUhcL1hYQTEweFAxRnZQcVNSNlVtNnNxM2xZU1JUMGw0YjRxWDRMaWJocjZVbTM4VTdldGRRU005U3lkaU5Tc0FpQVVVWDVOVyIsIm1hYyI6ImQwYmZjNjFmZTY2OTE4Y2IxMGZlNDMyNTM5ZTkyMDU0ZTNlY2UzMDY1M2IzZjFiMzhkZmM5ODU2ZjUzN2UwZWIifQ%3D%3D&amp;signature=40307f630fbd9eb1412d326752f89067dd4aceffd20ec656821ac6435fc136e8</image>
+    <start>09:00AM</start>
+    <finish>10:00AM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: FOX &amp; Friends First</title>
+    <desc>Hosts Todd Piro and Carley Shimkus present all the headlines viewers may have missed overnight, along with a preview of upcoming news events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJFeTg3R2d0ampMVFV0YVNibU9xd2c9PSIsInZhbHVlIjoiV0VrNGZHdkdyR1BkdFc5a3M1ZTR6UG9yWngzRDZFMmttSUJXXC9EOXdlUUgwRmpmREk2TmUwNWtpckpHMVBPeXlzSzRRd0RzTWVOOTJ6REdjdVwvelFyOUxyTzlCUElhV1ZXWG1XSDBOXC9oTk1Cc2E1SjNvSlMwVDA1eENLY0s3Rk8iLCJtYWMiOiIzNDI3ODg0NzU4ZTI1MjZkNWMzMGVlMTNjM2ZjNzhhMjZhYzhiN2U2NzMyNjZlZjdhNGRkZjA3ZjgwMWQ5ZjhkIn0%3D&amp;signature=088c7480c14e41615693944d068d0d28986b35bdfd9a056930125e1cb4777477</image>
+    <start>10:00AM</start>
+    <finish>11:00AM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: FOX and Friends</title>
+    <desc>Co-hosts Steve Doocy, Ainsley Earhardt, Brian Kilmeade and Lawrence Jones highlight the news, weather, sports and entertainment.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ikg1OHk0cGhqdlwvU1FzbkFXN3M3NHhBPT0iLCJ2YWx1ZSI6Ik9NbzlLeUtQRWlwbnEwcGFpbU5kblFxem1YZ2hYTmFta0E3cDB0WHpYcU5INnpZb2tFN202amwwcUxcL3ozS1wvaHdWYTVyXC9aa1VWWGE0bVdwclJvdjVCRHY1ZFZvTk9tUVhvYjZHVk44VG4xYnMxb1dDUWFvcFwvSnlXaXJTZTJPVCIsIm1hYyI6IjcxZDMxNTI4YTJlMjFhNzA2N2U1NjIzYWRkMGIwZjA1YjY1YzBiOWFiNGZkNDVhZmE1ZThiNjNlYjY0YWJjYzAifQ%3D%3D&amp;signature=2130fe09658683a91805eb9790178796f3f3ccab547e8cbc94ddc9fff65f2e8a</image>
+    <start>11:00AM</start>
+    <finish>02:00PM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: America's Newsroom</title>
+    <desc>A closer examination of world news, events and politics from an American perspective and responses to viewer emails.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InlnVHBcL0p2ZHVOZGdUQXBmTUt4bkt3PT0iLCJ2YWx1ZSI6IklRSVdodzkyRWc0TVJsWDJmUnBCZVlIbHdzbnZ4TVRmZklrWGdkb2h1SVd5M3B6U21zdm80NjBHNVwvTWpRT0YwR1NpZFlpYkVqRkE0REhzdUpFakliV25QWW1jQ3lsSStBbUczS2ttZE1LdFUreGNrVlZJOEV6QmxMcnU5ak9HZSIsIm1hYyI6IjZjZTlkMWFjZjE2NjRjMmRkMDA5Y2Q0ZGExMDZlN2FkZGM5MzQ2OGEzY2Q5YWYyZjlhNjI4ZGRhNmE3NmIxNzQifQ%3D%3D&amp;signature=87f3c8ffb496f9adcf2c01ca82909b756e0bbb5f3f7618c8c34373482692f167</image>
+    <start>02:00PM</start>
+    <finish>04:00PM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Faulkner Focus</title>
+    <desc>Emmy-winning journalist Harris Faulkner provides the news with insightful analysis and interviews with some of the top newsmakers.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkVRTFwvb25QemhxRnVVbHIxRkoyWTR3PT0iLCJ2YWx1ZSI6ImdhN0JJODB6NThBU0pXZUpQcGIxT1pIMnBPcGtkV0VOc1ZhbDlsR2hvWk8xd3YrNkIra2k3WEVINzV2RzNmcVJxWERtMmJEb0M5OGFzdlhMR0JQd1J0VG16aktDRTBKWGJJczdaTUdRZkhzaW0wQUdXUWNzR3doSml2cFVIeVRoIiwibWFjIjoiNWFhNzdhN2Q5YmQ3NzRlMTg3OWYxMTc0YmJhYjg5NWNhYmQ2OWVmMGVjOTYwOTY3ZWJjNWI0NmMzN2Y5NDJlOSJ9&amp;signature=84e1aa476c0c9563905046929079ae901e0240d0cd216bd8082578ddee1a176f</image>
+    <start>04:00PM</start>
+    <finish>05:00PM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Outnumbered</title>
+    <desc>Four female panelists and one male colleague share their perspectives on the day's top news stories.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IklDNWI1eXhjanBrQ1grcDFVeTJyUmc9PSIsInZhbHVlIjoicWVuTmRDeUtVMXViQzU0Zk53cmU3UXZzR01MQnJ0dXJlczVLRkVPeXJmVnpEYWJveHgrY2swRmdhOWZpU0pJelViZHNrXC8wbXFwQXNINFhBemllc29TTGt6MEVDWjlNM0hOMkJVMXlqZHpvWnZrZlc2NXo3U0JtT2JFQTE5Q0RnIiwibWFjIjoiMGY2NmJiZTFkNzBiNzI0M2E0Mjc5MmE5NjVhOTU0ODUzZGVmODFlNGZhYjYwZjExMTc0OWVmNDk5ZDQxNTE4MyJ9&amp;signature=62c675b113a93808aeae07f8e89423e1fd49464d007b396cf606a7f716f27ab7</image>
+    <start>05:00PM</start>
+    <finish>06:00PM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: America Reports</title>
+    <desc>A look at the news and headlines with Sandra Smith and John Roberts.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlRsZ1FpcDZIWEl6Q1VFRU1LXC9HNE9BPT0iLCJ2YWx1ZSI6IlFxbTlZUHVQaldValdjOVhKMDd4Qk9qMWZFUHlEMzRwdUJjeUhJb2FPTWN0dHR2anJ6NjByVG9EeFZCbTJSSStjUkcrcEVzdWp3Zm52eDBOaU5BcnRlSWJ4VUdOUG9vM3k0eWVIZXAybTR2ZktxMFd2MWV2K1FyQzFweGFrUEtsIiwibWFjIjoiNjY4NDIwMjc1ZGM2MTkzMjUyMmFjNmVhNTM5YzE3MzhiODgwOWJmNTAzODkzODhiMWIxMjM0ZGI5ZDkwMzkzNCJ9&amp;signature=fa73fba204f2dfd1a19b3298656e6119a94ce36362648f54a8d91095dc8df2a1</image>
+    <start>06:00PM</start>
+    <finish>08:00PM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Story With Martha MacCallum</title>
+    <desc>Martha MacCallum brings the story of the times with her tough but fair interviews and straightforward analysis; "The Story" captures the voices that need to be heard and the people at the center of every history-shaping moment.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Iit0SGhJTDROYlowejlzXC81eExLVHpRPT0iLCJ2YWx1ZSI6IlwvVnlIakdtK29XXC9hdjRxQjZ6NUxpTHRRMDJNdHZqSDNSRFh2RHd1SEFkUFltRjhqWVg3SlZLTFVRUEVaVDZxa1dTK1JcL1Z0Wjh2UHBLYVNTY2x0ZFVBQzVtRnZ4ZTlNa1ZhYk5URDJieWZnSmxJUTM3QzhFYVZtNzBKN1B6UGlHIiwibWFjIjoiOWJmYjhiYWQwM2FlYjdhM2IwMmFhYjFlZGQzMDk0YTE3NjM5ZTViNTA1NjY4NjEzNTYyZTZiYmJmY2U3ZThiYiJ9&amp;signature=aba073ff75af2d493f33633d2be365c97301ede61827fde36aabe9cdae641ec4</image>
+    <start>08:00PM</start>
+    <finish>09:00PM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Will Cain Show</title>
+    <desc>Featuring Cain's perspective through conversations with newsmakers across politics, culture and sports.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkVtZzlrZjM3Z0lBcUhIaXZibzZxdnc9PSIsInZhbHVlIjoiYXVxUFRpb28yNVR0YWp0NFwvN0ZxM0hEeHY3XC95TUtcL1lUU3NKXC8rS1lDdVR2RDRSNEJ4eDNYRkRYTmFqcnBWdTQ3NTZqY2g1clkyME9NbE41RjBQYkhWelFlUTRmZnpmQ0F0eHpGYkUyelRJSDRzYjdERU5TVHZqcG15VDRqeElDIiwibWFjIjoiNzIyMTIzNmQ2MTNlNmZkZjFlYzMwN2E3ZTQ4ZjhlYjE0ZmRlY2JkYjM3NmQ5ZjM2ZTgzZWU5ZDU1MDdiYjAxYyJ9&amp;signature=637e52c00f2d8a5304b72453a0240508a7e414901577a59cb028a7d7cf8d7376</image>
+    <start>09:00PM</start>
+    <finish>10:00PM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Five</title>
+    <desc>Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. discuss and debate issues across the spectrum from politics to pop culture.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkZMdDZQSldQUlwvbkNaY1VoeXFPQXdBPT0iLCJ2YWx1ZSI6IndqRDJMRERGVTBMOXFjTFRDYVBxZkJKdVJtVitxQnV2SkgxbmNSMFZSWU1kRVRjRmRTcklSa2RvWGtnTE5rdzJNZm9WTzNQK3czeExBTFFOOEMzWUJGMllcL0R1TjlGRDBEOUloemJWaGhvdVRqUHpkK1Z4VmZcL3ROWjcrbVwvVEtnIiwibWFjIjoiNjI5MGVhNWM5ZWU1MTVmYjZkYTI4MWM1NjM5NDc0Yjk0NmMwZDFmZDU4MDk1MjllMWY1YmRhZTU0ZjEwZDM5MyJ9&amp;signature=c1fe637e6fd9aa2bb7c387dec06a7206f25feefff0ad16c9e3adcdb1b743ba3c</image>
+    <start>10:00PM</start>
+    <finish>11:00PM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Special Report With Bret Baier</title>
+    <desc>Former Fox News chief White House correspondent Bret Baier takes a closer look at political stories from Washington, D.C.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Im1nd09tNG1HdlJ2b1RsdlZ6TjM1RGc9PSIsInZhbHVlIjoiZ2U3aWlCXC9KbnB0MlF3bkxSZ3E5dWNpUXJxU0xKYkExN2JMT0M4c282Y2swckZLZXRZeUNGVEc5QWRmdFVTZUZ6SmluUXNuSDhYUFlNRmduR1pCVW5EdHpiODlmSVhYcWpvS21td1dORUhPcUZZSzNNeEpGN2lBXC9kb3g3Wnd4eCIsIm1hYyI6IjgzNzAzMGI2NDUwZWM2MjVhY2I4MTBjMjgzYWEzMjFmZDYwM2VhMzkyZWMwMTZmNjEwZWI3YzUwMDBiMTRhNDEifQ%3D%3D&amp;signature=1a3824a92da92d1ffddbba51ee2a87614bc1f94d47b7d5d4ccee79874147ea4a</image>
+    <start>11:00PM</start>
+    <finish>12:00AM</finish>
+    <date>30 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Ingraham Angle</title>
+    <desc>Laura Ingraham aims to cut through the Washington chatter to speak directly with unexpected voices and the actual people who are impacted by the news of the day.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Im1xenZxWVlGXC9pbDBkVXdyYXVNUXR3PT0iLCJ2YWx1ZSI6IkRiajlSVWpka1F0Unh5N2VhZ2pVaUJDR3VmYVVoZk5USzlzZkJDVFFCUVVmSjFHY3AyRDdZTlhTQW1UNkRPSVwvdnJuQ1RhZ1NNWlRrVEg3U2FKNmdaNk5uTHMxQVM1dzBQdms3M0gxcFlaWlBrSmI1VXNJOCtEeVl2WGJTMkpXbCIsIm1hYyI6ImNjZTM2MTVhYjVmNWY0YzUzMTgwMzA1YjM3YjYxNjYwOTUzNmJiNTg4ZGMyOWE4YjEyM2YwMTU1NzZhZmRlODEifQ%3D%3D&amp;signature=22c32056f7579299e0e9fcc10e6d80efb8126e38d01d3f254bb7b0bd726a0306</image>
+    <start>12:00AM</start>
+    <finish>01:00AM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Jesse Watters Primetime</title>
+    <desc>Jesse Watters speaks with newsmakers from across the U.S. to present news with a clear and direct approach.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkpDcUViS0wwaUpVS1czbUNlMlRVZHc9PSIsInZhbHVlIjoiYVRISUk5aVllaks1WnVZa3E2OFVHVGRBd1lMVFNKcjllb3JBSWlJMytFSUxUS0thaTgyQ0xGckhjXC9qemVJRUpiNlgzZWczTzhlcFc0QWtLbWp3VXB6NTVOQWZVM2xSbUFvZ0tnSzN2YlBHKzIrcUxtUGdmMGl1TCtGM3kwMnFFIiwibWFjIjoiYmIyOWRhNzA2YzUxMDlmZGRmZjI4ODg5MzM5NTQ2ODI2YzViMGRkNDBhZDRhZjJlOTEyYmMxY2E5MGYxY2Y0ZiJ9&amp;signature=141b0df12e91dd6aaa9afbef0438c573e9f6d745c0ec08da48ba845b81ad48c8</image>
+    <start>01:00AM</start>
+    <finish>02:00AM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Hannity</title>
+    <desc>Sean Hannity showcases his candid, provocative style and conservative commentary on politics and the American agenda.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjlLNkg3bXhPZkJ1UHB2VnVFMXJTRHc9PSIsInZhbHVlIjoiSE5IcXJMb04zZHZCYnRFSmgrMndwMnN1Z0JRMlhkYnp1Ykp0WUtZdDZRSThDdjhiQXdwcm83VVk3UjBOVEpNUzhOYlpKN1A1Z0xJTE03MTJGUXFvYTVaN1BOWlVSUmpxNlRRbThlZUZxSk91MUVLZzJ4YTNuSmtpMkd5OSs4b0wiLCJtYWMiOiJkMjEyMDg2NzQ4MzQ2MzVlYWVlYThhODA4MzA5MDE1YzJkNDg0ZWM4YmFkYzZmZTMzMTU4NjQ1MjhjODZjYmVlIn0%3D&amp;signature=08a58e9e6477ea2f157907b43e0acee4cd388fc31ba404fa66939aad0f9958bd</image>
+    <start>02:00AM</start>
+    <finish>03:00AM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Gutfeld!</title>
+    <desc>Greg Gutfeld looks at the news of the day through a satiric lens fused with pop culture and features his takes on the day's headlines.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ijk1SzVBNDBmV21vNjloS0RtWEJjSlE9PSIsInZhbHVlIjoiUURwbGhDaTYxTzdGMTRjUUsrRlIrMW1pcFl2S2ZCU3NjTFdFTWUxQStoTUNCalwvR2xcL0dpaEhvcFN4ZmUybWVGTlZyamF1YzdSODlMb0F3UmNZU0tCa09yN1hhWlg4VG1vMVpiZFZvQXJtVndGTUo4Z2FQdnhPblBzR0tJWmVzKyIsIm1hYyI6IjdlOWFmYzEyYjNhZDY1NzVhZGQzYjcxZWYyMDNlZTAzZDMyYTI1ZmVlMWFiMjdmMmEyNWY2ZDg2NDY2YTBkMDAifQ%3D%3D&amp;signature=e7272505c072e1ed610a832d251248b402bd71c973d3bcb83cfa9849415b3d82</image>
+    <start>03:00AM</start>
+    <finish>04:00AM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Fox News at Night</title>
+    <desc>Hard news and analysis of stories from Washington, D.C. and across the country; journalists provide viewers with must-see information and consequential news.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InoyUTFcL2R2aGp2NTlOOFRzZUY4ZFhBPT0iLCJ2YWx1ZSI6IkVZQjNWUmZiY1dvS1ZGYVN6SjJaWUFDWHhFS1lwN3prWVwvU1NNYUdHU0RURFRMc2Q5VnRicGFFQ2UwcGlsQ25VMmRHM1JZS2UwMllkNFgwMmlGdkdDT2tpaFp6Q0RpR0FZdFVWQ2QyaDNpWFNSYXBuTzFUUUZya1wvSjFkSjJwY04iLCJtYWMiOiJkMGU5Yzk1ZTJjZjlmNjllYjdmN2I4ZTA0N2ZkM2MwN2E0ZjI2OTVhNzM4OTVmZDRlZDRmMzIxOGU1MmM1NGE2In0%3D&amp;signature=959dbc2f6ec5dbb8498fe8285f8129505b2f07ba2d60ddcac2dab9b39b27b31a</image>
+    <start>04:00AM</start>
+    <finish>05:00AM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>The Five</title>
+    <desc>Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. discuss and debate issues across the spectrum from politics to pop culture.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InE5aWVtNFlpQzU3YldMYWxjbjM2NHc9PSIsInZhbHVlIjoidzlYbmVPOW9JKzVRb055UE45Znp6bmN6QUNVc3BTNWVXbXd4ZWhjZFVXTk9JWTI0MG5SOHNvNVwvOVk3R2ZtUjBDZVlhc0ZubCtqR04rbTBYczMyV0RGZFVJdVVhWm43WjVvVEhHWmh3RU1BRlZBRHdvMlpJOTVkTHRnNTNKZGZtIiwibWFjIjoiMGYxYWZkYjdkNTkwYWU5MThiYWMxMTQwZmI2NjgzMDIzZTBiODViNjQzMzM1N2E4MWI4MmFkMDI1NWUyMTg1NCJ9&amp;signature=bc6be91ad88efd6be33cdab3c92a2589f95bcff6a8f63f5270817b9bcb222eb7</image>
+    <start>05:00AM</start>
+    <finish>06:00AM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Jesse Watters Primetime</title>
+    <desc>Jesse Watters speaks with newsmakers from across the U.S. to present news with a clear and direct approach.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImFnNWJURjk5aklOREhpWDhHRWZIaHc9PSIsInZhbHVlIjoiMGY3TmFMRVA2MjRMRHhya3lmNXU0S0t1V0R3UGpTR1oxZG44amVIMnZCN0FxK29cL0tKaUNaMmVvbThUUVlKeUh6cDRvVUFQQmhPOTJYNmlObFwvU2NZUjhVK2dWZnNVbVwvNTg0NDlwc1wvYW9JSGtmUW5ITGFlVzNZSlFKVWV4eGIwIiwibWFjIjoiYzFmOThkNzIzNjFjMTQwNzAwYjdjNDRmZDI2ODYzOTA0ZDMzYTRiYmY0NjVjYjkwMTgzZjRmMzJiZGVlZjQyOSJ9&amp;signature=3952a0ebb95676ebd8290d2eb64a2f94c8f2419b93ef8e114f3b49d9c4d7bc40</image>
+    <start>06:00AM</start>
+    <finish>07:00AM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Hannity</title>
+    <desc>Sean Hannity showcases his candid, provocative style and conservative commentary on politics and the American agenda.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjBuN21pRVljbHVOOTVuZDYxaTJRWWc9PSIsInZhbHVlIjoiNGRqRU0wT1ZrMXJ2SlNobGhkTE5zOGpCYlBiQ1grTm40cldJN3FxTzRXV3p3NEFRZ2Z5RW9tWHEzR21RZ2U4dDlnY2t5MW5BQlFZRXd2XC9mZFNhN2djcVpSUGtMaERXbnZMblZqajh6QVFTU2NmVnJxR0VCYVRrYlk3OGhHcmNvIiwibWFjIjoiNzE3MDUyOTc4M2U3NzUwZDcwZmQ3Y2VkYTZlNTBlNGNmNmU2OTQyMDU1NmY1OGMxODFiMDgwMTJlZjFjMjc4ZiJ9&amp;signature=af0efb77dc6c32497022537da0c1cf7e63b430aef94a8c44b74bbdf44483879b</image>
+    <start>07:00AM</start>
+    <finish>08:00AM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Gutfeld!</title>
+    <desc>Greg Gutfeld looks at the news of the day through a satiric lens fused with pop culture and features his takes on the day's headlines.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ijk2eWdqQkJaWTNFSDg4U2trK3hnYkE9PSIsInZhbHVlIjoiUWNLaUJWQjRhTVRTYzNRNnJMZ1BnOVlMNWo5TG00Z29FZk1xeFA3b2ZlaUMrUXdoWVp0eDR0REU2Z2xqWVowVjdPM3BWdDJyMlp3Y0M0OXExbVdneUN2TVwvVW52cDJYblwvRjdEMmd6RzJucmg4UXFrN3RTOEtzU2ZWb1UzZnU1eiIsIm1hYyI6ImNjMjkwNjFmNTQxOGQzOGZjZWIxOThhYWViZDMzZDlmMWY4OWUwN2I3ZDE1ZTBlODZmZjVlNjY5N2ExYmRjMjAifQ%3D%3D&amp;signature=3bafd56b372b8005ddff44cbc0770b944e9b6f48af77ec5f851a21a7942c9126</image>
+    <start>08:00AM</start>
+    <finish>09:00AM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Fox News at Night</title>
+    <desc>Hard news and analysis of stories from Washington, D.C. and across the country; journalists provide viewers with must-see information and consequential news.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlB4Y0FXNXRXaTlNWXY0eUhvUklNalE9PSIsInZhbHVlIjoiWW10dTdRYnZmVGEwZUtSazcyS3ArZHpaUmNlS1daOWpXVnhEeVBzUEl0SEJYVDlTRDBDNEk5VEFFeFBBa2hQWk5UMlRBMFRSZmZ2azV1Y3BnNW1BTVgwK2lldFgzVkw5cDRlY25VMmlBNDZyWFVOODQrVkhYNmNRNVwvbThBd2RcLyIsIm1hYyI6IjE1MTViOWIzZTllNWViYjc1YjY1OWYwNDA0NjM2ZTQzMGZkNWY2ZWE4MjU2OWVkOTgwMzcyZTlkM2JiZmM1ZWIifQ%3D%3D&amp;signature=1d938d7807d144bc4669d7c3c5c1e22ecd38a725647b5e1640e816ee75c38062</image>
+    <start>09:00AM</start>
+    <finish>10:00AM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: FOX &amp; Friends First</title>
+    <desc>Hosts Todd Piro and Carley Shimkus present all the headlines viewers may have missed overnight, along with a preview of upcoming news events.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InFnZzZKSFZBQVhMVVhybjI0bW9zRFE9PSIsInZhbHVlIjoickl4dlE4YUU3XC9tTk5sVHBXZ0J3b20xdjg0cFlBYUxvenlLWGtVdkF6V1h4ZnVtQkJuOVJNSTFcL3BkWXZyTG1VQ2p0cWUySEJtcTBIMnYwdmMyZjF1ZVdrazFNc2llemwzajNubmhseHgzenRhdjBxaDhSbk9EMWVSNFlCc1hFVyIsIm1hYyI6ImU1NDgwNDgyZWZlMzJiYmQ4MzdkZjBmYTUzNWYzNjczNmM5YTI3YWQ4Y2NhZTlhMWQwMzg4OWZkMzA3NWMyYTUifQ%3D%3D&amp;signature=1b9674d5d6d2b4ff7ee19e5347801838f2085d824fc999b04002746b4f48d70c</image>
+    <start>10:00AM</start>
+    <finish>11:00AM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: FOX and Friends</title>
+    <desc>Co-hosts Steve Doocy, Ainsley Earhardt, Brian Kilmeade and Lawrence Jones highlight the news, weather, sports and entertainment.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InVqWFFFTVkwOW1EMnpjM2tSc1hDbWc9PSIsInZhbHVlIjoiZWMxVlNBWXFvbjB2bGtmcFpjUVhOTTEzd3JTNlJlTDBYQmZ0U0JKRkVwd2RJR3VlS090NVo0ZXc1cWttbGFKanlJUE5iQmRTXC9saE9aZHY2aHc1NWwreUt2WTFqRnk1SzVITlRpNG9sRlYyNGk1cjRkS3ZvYzhDQlF4Y3ZRazRWIiwibWFjIjoiZTQyM2YxODYyODhmMzc3MTIwNjNmNjU3NDRiMTk4NjdhYzg2Y2Q5OGQxMDViZDM4N2E0MzRhMDU4ZWIzMjRmYyJ9&amp;signature=43ac16db2eca74035d36a728589b240a133c9e7d82297fa093d1da711ee0af70</image>
+    <start>11:00AM</start>
+    <finish>02:00PM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: America's Newsroom</title>
+    <desc>A closer examination of world news, events and politics from an American perspective and responses to viewer emails.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjB4TFJFdWRYSVdvRWMrdXNFM3V6VHc9PSIsInZhbHVlIjoiRXJhVE9IeFdcL1pkbE9Kd0lWak5VcW1PZkw4eDJIalpYbnE2cjRqTG1IZEtqXC90ZWc3S0xCaStuYkIzYXNDbDhJM3BKV0YyR1lSMnpxNXhUSENnbHZ0eHMwQnRzY0ZrWHVISHZFa3ZnWkwwNnl5bjNiXC9KaE8yMjNIdFFKRlY0cW4iLCJtYWMiOiJkOWY5ZDM1ZWQ0ZmM5Y2JlMjA4Y2FkMjM4YzRmMmUzMGZiZDI1ODJmNjk4YWY2ZDhiMDg1MGRkNmU0OGRhYTJhIn0%3D&amp;signature=9ff695fd1624c2d7a7ca5b05d28aa297ff9931b50176602e639a6db9b96e1c26</image>
+    <start>02:00PM</start>
+    <finish>04:00PM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Faulkner Focus</title>
+    <desc>Emmy-winning journalist Harris Faulkner provides the news with insightful analysis and interviews with some of the top newsmakers.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlMxcTl1SWlcL0VoYmlyVnFOK0dHS0VnPT0iLCJ2YWx1ZSI6Im9HNzF5NkpPSWhvNVR0YmlUZ2xjRVdvUEpoOE1EVWdOV21HZFlTdDdSNEZIVjdSK3Z3YnVUdVFtWkZsdGFJUFdkeFE3cWlBTmFPZ21Fc0NJMjVST09ZZlpcLzJJTHY5NU1pK215OEZqUmlzXC9zSVhcL3ZGUWg3K3RUUHZib2NkUFZsIiwibWFjIjoiMzhkOWQyYzFmODI0ZTYxM2NkYTQ4MjcxNmM5ZWZmMDE5YjA2ODZhZTE2NWYwNzZlYmRlODdlMjk4MTQ5MDU0YyJ9&amp;signature=fc9baef29a723bd02c6580aa30459d502a3b1e1ac767fa4e77523011d160e921</image>
+    <start>04:00PM</start>
+    <finish>05:00PM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Outnumbered</title>
+    <desc>Four female panelists and one male colleague share their perspectives on the day's top news stories.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Iklyd2YySFhia2kwWVh1YzhBVUNRWnc9PSIsInZhbHVlIjoiMk5FUXJ5UG1ESjVuRm5UNVl3UDNyakVBemQ4cWl2Nm1lcUdqelNhZnJKTWRLdEJTN0dSN2FURUJSWGhqRkpmM2FwK21RU2d0a0l5WVNaOHlRa0lvb3F3eGVIak9UeE9GRXIwNEJyaTVMUk1aQ1J1VmhpaExwNHAwVU5IZWZDMFciLCJtYWMiOiJjNDQ0NWMxNmU3NzkyMzczM2Y3NmZjNmFiYjkxODJkYWI1NDlkYWNhMTM2ZmZjYWQ4M2I0ZTgwZGRiYjc5YmE1In0%3D&amp;signature=509365ef59903e1a05598cd84eec0fb35935fe2cb556acff4883fb77932f9d44</image>
+    <start>05:00PM</start>
+    <finish>06:00PM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: America Reports</title>
+    <desc>A look at the news and headlines with Sandra Smith and John Roberts.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjVOeHNEaGJXcTByUHZJYUNvRGJ3c3c9PSIsInZhbHVlIjoiXC9cL2M1XC9ZdjE1Rlcra2E5ZHBxVVwvY3pTOWhQS1crWk9wOXN4VGQyczNwSmxjR041ZCs1U2JRWWJMYVd1SklNR0sxclc3eFl0eDhFWFhodnNaN0lKNGt1T3JmRWlFK25OMXFcLzgySHlmMnBTN0lpQlp6ZmJHOFlvQ0pjcG5SRWJZTCIsIm1hYyI6IjhhOWI1OTBhZTc2MDI2MzJjMjUxN2E2NDcxMjlhODVlZGE1OGI0OTc1MWE3NTRlYmE3YmNkYjU2MTU4ZjAyYTgifQ%3D%3D&amp;signature=50ae7047bd62693fc6c942dc56e7b74323cca01abf62980813d5d5fd10a1aa85</image>
+    <start>06:00PM</start>
+    <finish>08:00PM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Story With Martha MacCallum</title>
+    <desc>Martha MacCallum brings the story of the times with her tough but fair interviews and straightforward analysis; "The Story" captures the voices that need to be heard and the people at the center of every history-shaping moment.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImFhSllLNXMwekVFUFVnS2x5Qk43ckE9PSIsInZhbHVlIjoiSkhabkhLWGh1dm1sakxsWnV5bXczTG5yMSs2MFpWTXgxZER3d0lRNDFuVUVIaTIxNEt1RlhNNyswWXNNMjFOZ3JsaytHTjlqK1d6bFVFTk91QnFHc05raGRqUzBra256dWtQV0lGZ21PYW4wUGt4UzRcL3FURFB5THdLcUNDcmgyIiwibWFjIjoiZTIwMzg0ZDk1MjVlOTRiNDg0NmEzNjJmODM1ODYyNDJlOTQyNGVlN2I0YTU2N2Q5NmE1MDAzZDE4OTc4M2E2YyJ9&amp;signature=7439c05498f42423086ed2c5964a145754005fadd1ec351d83046585fc3a7b14</image>
+    <start>08:00PM</start>
+    <finish>09:00PM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Will Cain Show</title>
+    <desc>Featuring Cain's perspective through conversations with newsmakers across politics, culture and sports.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJCRTlqR25EQzg3bG92U09lNzgwNnc9PSIsInZhbHVlIjoiZ3MyQzVjRTdlTEVsZ2tkZVl1VTZ3RDhSbTlMSVJEbUhSVlVWSXh6YVZ0YjNPV1VnU2NuUnJ3Y2dmenp3cTByajdkXC9rcEtrU3Q5MU5jUk5WYUZaXC80bmtvQkgrbnVFVjRhQ2Y2ZWJxQnAxQUE4akQ4dndDbzh4dzJCekJCdGt2cCIsIm1hYyI6IjIwN2FlYjMyY2YxMjU3MjEwMWQyNzIxOGQzYzE2MjI2NDY2NDU1ZDI3MGMwYzk3NmNmNGY5ZTM3ZjUzODM4ZjcifQ%3D%3D&amp;signature=e5664b991fb5b857a0c8f3395fedd889b539c35e44c581567daf749cfaf1f98d</image>
+    <start>09:00PM</start>
+    <finish>10:00PM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Five</title>
+    <desc>Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. discuss and debate issues across the spectrum from politics to pop culture.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Inp3NkY1Wmk4RUI2ajJxU0ZKNHd0dHc9PSIsInZhbHVlIjoiR21WbzVWMitTeFFVVHJFYW0rOVBTTTBHb1RHWFNUUUt3SFRQbFZQa1lITnFhNWJzYUR1NzIxNjI5TEExVW5wcUxzc2UzUkRLZEo2ZmFueGRGV24rRms1RUdcL0tNakluNWlXclN2UG9LQ1QzblwvQStWR3M4S1BGNHU1ZnRDcytNdyIsIm1hYyI6IjZkYTYxZWJhYzRkZTBjNjgwMTkyNDlkNTFiYzhjMzYyNGY3Mjk0N2QxNTc1ZWY4NWVjNThkNjkyZmE3YWQ1YzcifQ%3D%3D&amp;signature=dccbc0042f70a15b1fb9e8898afa06ba5560813465d52e9525063a4e7a421453</image>
+    <start>10:00PM</start>
+    <finish>11:00PM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Special Report With Bret Baier</title>
+    <desc>Former Fox News chief White House correspondent Bret Baier takes a closer look at political stories from Washington, D.C.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Im93QWVKZzlYQVNwZkFHamNEc25wWWc9PSIsInZhbHVlIjoibXFCQnpQRlhkaDRSOFFtQjhjWmwzNkNOVmZVSGtqd1VKbVltNWpzcTc2S1BiWFJnWmJyWXFoQWZqXC9YaWk5c0dVdktIUHd2RnZZdHRGZ05KY2NOdWdKNWF1dWwyZTJWVThOc3d5UlRNUU5Xam1vdWxwbmRNWXBJbUJEZGlqVkpmIiwibWFjIjoiOWUyNWE2NTNiYTAxYzE1OGVkOWEzMTY0YjY0MTI5YTc0MDAwODU5OGQxMjhkM2E4NTJjMGI4YTUyZmRjYzY0OSJ9&amp;signature=6fc0feacb13cfa3da4ad74a80c45a1d3adbe386ad6ef528df850b1ea25469bc0</image>
+    <start>11:00PM</start>
+    <finish>12:00AM</finish>
+    <date>31 December 2026</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Ruthless: 2026 in Politics</title>
+    <desc></desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjJrZktnUDUyNTVWTG9jRExndmhuVlE9PSIsInZhbHVlIjoiakh1QjZxZ2EwN2tNa28rWDV6bXZ4aUl3SkhGSzhBRUVqSzVQRGZlcmF3QzlwZEZcL0Y4V3BWK0s0VVlzWTVNcDN2UnFNUzNFd2c0MmRoM2lZU0ZRMDdNY2ZFMkxCMStNYTZ1enVaVDUwUGV0VHZRRGJYZGNyRTBCclNSVVlnT0JDIiwibWFjIjoiMWQ4Nzk5ZTk4MmM2ZTk2NTJlZTc4NDQyYTNkMTVlYWQ1NjM2OTRiNTA5NGM2N2Y3ZGEyNzQ0M2I1ZDZkNzkzMCJ9&amp;signature=3afced45598e248a8567828712a2a73557e5f9c38926bf3b3fe9e98dfb77f005</image>
+    <start>12:00AM</start>
+    <finish>01:00AM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Who Can Forget 2026?</title>
+    <desc>A humorous look back at the last 12 months.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkF0NkNGQlZpSHQ4eTh1THpwMlQ3YVE9PSIsInZhbHVlIjoicUwxMUlRTk1YMEdJMUFXTm5FNkF1blRlbnhBWWJFbHVadGU1NkJFUkkzVklaVFwvUGV3YmNPMUFlck5nZzRTWFpyTWttWUl3NGU1c3FaeTkzZ2tVb2M5bkN3UkxDbDgwQzQ5cGRWeWxlZ1VVN1wvcGZKZm9KOXNCa0NwZzJveW9mdyIsIm1hYyI6ImQ0N2Q0YTUzNWMzZjc1NTU5M2RkODlhNDRhNjAxNzIxNzIzYzZjYzE1NjMxODkxYjg5NDdjZmY1NmQ4ZjU1MTYifQ%3D%3D&amp;signature=cd7f5cd358c1ee887a2c5d0e0d09294994cf0b0266f76b2618b5ac2308a88436</image>
+    <start>01:00AM</start>
+    <finish>02:00AM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>A New Year With Kat &amp; Tyrus 2027</title>
+    <desc>Tyrus and Kat Timpf look back at their favorite stories and videos of 2026.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImtUbjhlTm9FczZ1VUNTNG50eXloSGc9PSIsInZhbHVlIjoiOHFzN3d3YUFlVmdSbmM0SituUWdlYXErY2xuMTFkbDY0WmxiaVJadEdaWHpJZUZ3Q2l2TzRYVXZlVGFUbUVJR3dvcjJGUzFZM3VURjFOY0prcUVFMUE5T2k3c01OOXdNajJGRGpXMDdrWncrMnYycHZQeUt0ZmR5aFo4MmFDUEsiLCJtYWMiOiI0ZjRkNDE4MDAwNjY4MDYzMTM5NTZlNDczMGM5MzM1NTc4MjUzMzBkNmE0OTFhNzFhMWQ5YzllOWE4NmQ4MzA0In0%3D&amp;signature=44042063fa09215d12a813942c6bb7d5460bee0f4fd241ea0babead31f57e588</image>
+    <start>02:00AM</start>
+    <finish>03:00AM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>The Five</title>
+    <desc>Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. discuss and debate issues across the spectrum from politics to pop culture.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IklvZWNOUUhUTU1xR25Oa1hsd01uamc9PSIsInZhbHVlIjoicDRjeGxpTk9cL2JpZ2NFb08wcXBMcjE3Uk81R21HRURyRXZWUVwvR0dFanp2dHNNMDZXXC9TTUZicCtYUUxHMll4QVE2T2hVajRPR250QmE5UkJ3bG01SWkxak80UlhVVG15YlByRU9LcytBMlhaWXVlend0aW9MSk5pMzhEQ1wvZDN4IiwibWFjIjoiODA1MDkyOGM0ZGM4ZWVkMTM4NDg4ZmQ3NzllOGIyMTY5MWRmZjc2MWE4MmEyYWQzNjEzYmY5YmJlMjk1MmUxMSJ9&amp;signature=0ee302cebf159d3a20badac2006a4c04a1db4e37fb0c9d0fdf171bed5ae10b2a</image>
+    <start>03:00AM</start>
+    <finish>04:00AM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Jimmy Failla's All-American New Year's Bash 2027</title>
+    <desc>A comedic recap of the funniest moments of the year.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImFwRFA5cWhDYlN0dTZzeWFhOXFLZUE9PSIsInZhbHVlIjoiNXl2VlZlMkVSSWdcL0JBeGE1VzhcL3N6bmNQVU5NQlhtZFNlOTV1NlRmYlgzZGk3eGFZb1h0a1JHUFZFcWZIcW9IYm1kcnU2dWQ1b1h5Q1Q0dlBGWUYzMkZhQUJjSjVhRTZjeUh1dEFHeGlpSkVOU0JBcGMrM1gyenZ2anUrMEZnRiIsIm1hYyI6Ijc2OGEzMjlmZGE4NGE5ZTEzZjgyNzFlODExMWNhMDBlZjg3NmI1OWUwMTc1YTJjODM3ZjhmY2QwMDdiZGUwZDUifQ%3D%3D&amp;signature=43e47ffbea91c117008714147745efcd720b783baa244ceddb8f98bf9b5fce25</image>
+    <start>04:00AM</start>
+    <finish>05:00AM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>A New Year With Kat &amp; Tyrus 2027</title>
+    <desc>Tyrus and Kat Timpf look back at their favorite stories and videos of 2026.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImtlMUMyK1NJQW84OWk0WTdRNG9mUXc9PSIsInZhbHVlIjoiRVFSU01VV2JJUHhHZE9nWXZ2K3BWcG10U0ZkQSswY3lsTHpWVmllbVFjbDkzSlpFN3VCUWlCeTZNQ2EyeHpHd2lMWUl3MWJISW1wbThyZVZabUVyTU5JNHcxNUlmb2FEZk9hTWNPZlwvcTRqdHlzRnc3dHhRR2JmZ2xjeFV2SkZHIiwibWFjIjoiODUzM2UwMDM2MzY3N2I0ZWFmYmQ3NmVmNWYyZTljYzIwM2I2N2NhN2FhYjBmZGNiODI4OTgwOWI3MjE1OTdjZSJ9&amp;signature=210b9ec888c98526f86505e62087dad85fd5a62def1958b16b3048be4cad7a66</image>
+    <start>05:00AM</start>
+    <finish>06:00AM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Who Can Forget 2026?</title>
+    <desc>A humorous look back at the last 12 months.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ilg0UHVIeTZKXC9rWmU1RXRPcmN6OVZnPT0iLCJ2YWx1ZSI6IldxZkR3djAyaTRxZ1gzc1dkZ21Sa1ZuTXJTUkU1SUlUR1k0VlUyMWx6eWNsS3Zsa1RlTzBcL0dOd0ppTFFqT3UwRGdFS1JKNDcrZ2h0MExGUVNxVmFSZXhyMWhpTzh6RUVvQ2FmQnZvWDRkajBGTUdYblFUc3duOVRcL0NXZHBJZm8iLCJtYWMiOiI3OTZkM2Y3MDVlMGNkMzNhZDk5ODBhZmMwZjcyYjU3ODlkODc1ZTQ5YWU5YzQxYzVhZTA4ZDY5ZDBjOTUwZmUzIn0%3D&amp;signature=b08598ed250c657b2fa55b4ac1f0da7392233661ddf7accb2689431e4e43d82a</image>
+    <start>06:00AM</start>
+    <finish>07:00AM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>The Five</title>
+    <desc>Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. discuss and debate issues across the spectrum from politics to pop culture.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjNzU3dFVCtpVDlLcnBwV1BuVkR0WlE9PSIsInZhbHVlIjoiSGdFb0hwYThIQWc0MTkwV3lvZmlmRTExN1V1cEptSGg3aG1cLzdYUlFGTEIyd0hKUnBaWHVLV2tXNFNReHkwdzZkUUlEbE1JQ0NhOTAwT0plNmhEQkZVU3dvVjlVejA2VEdsUXRIXC9UVnlzRlFNd1hZWWV5XC9Fd1pTZEg2Q3hNTDEiLCJtYWMiOiI1M2U4YTVmY2VhN2ExMTg5ZDQwMDY3MWE2OTU2OTk4MjcyZDYzYTE3ZWUxZGExZDkyMmYwODFjMzk5M2M2OWM2In0%3D&amp;signature=40abe08efcdedb10b8001e235eefdee155b0ce8e8b4a97871504b5f265b9a046</image>
+    <start>07:00AM</start>
+    <finish>08:00AM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Jimmy Failla's All-American New Year's Bash 2027</title>
+    <desc>A comedic recap of the funniest moments of the year.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InRtUk9jbUd1RlF6R01qd3pBYUhzenc9PSIsInZhbHVlIjoiZ1wvNDdaNUdQd3pPaVE2Z0VMR0lPYzdiajlXOWJzN2tadm52R1NubGF0OVpXMjRobmVvYVJ1U3dsczRUNkNWaHJBUTFROE9lTSsyNjg0MVE3QmxaNktMZSs4eXd6N2gyZ2lrMmVsVlc4Y3pZTG80YzYzcjBrR2Y3UGMzNHRxRXExIiwibWFjIjoiMzU5ZWM4ZmYwODEzMDZkMzQ2NDdkODljYjNlNTFlYTkyNjU3YTljZGNhNmJmNTY0YjViZTIzZDAzZDc3NmUwMyJ9&amp;signature=2f5e13d44ac836cee3eda929b9e49ef345661c5bf981300034839dccb9b97016</image>
+    <start>08:00AM</start>
+    <finish>09:00AM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>A New Year With Kat &amp; Tyrus 2027</title>
+    <desc>Tyrus and Kat Timpf look back at their favorite stories and videos of 2026.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Iks5Uk95TllPbW51YzE0SkdmdytRMXc9PSIsInZhbHVlIjoibnBzeHpTazV1MkhQN3prQU5HYVdxRGlrVFhJM09cL3VnNHVsNXh6WWlVK3lkUmUyMjlDeFo0MFU5bGhGdFFSMnlPeWxPbkRrTHFBTTZxZTJseDlKZkh3QzdkXC94Y05qVWlPSUxYQ0FmS3ZvVHAwOXVnS0JVMEtIUXhBVEt3aVwvNzIiLCJtYWMiOiI5NTZjNzhmMmE4YWI1YTczYTQ2ZTdkMTY2MTlmYmNlZmUwOWQ2ZTE4ODRhY2ZlNzkyMzY0NGE2MzJhZmM2ZjM3In0%3D&amp;signature=4e53077462caec5ca8a55b648579a5e522f63dad5f78ba50adb5e60aae8392c8</image>
+    <start>09:00AM</start>
+    <finish>10:00AM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>The Five</title>
+    <desc>Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. discuss and debate issues across the spectrum from politics to pop culture.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InhpVUt2TmdTSmxjVlJxZ21QbUxnVnc9PSIsInZhbHVlIjoiRnJxclE1MGViR3FHRnR4R0JOV000aUlFYSt0U003T20wbGl6d05SVCtoOW1nbHJJYmNVaWxCOXRPZkxodzJ1cUlCSnBWWGxyTlhoUnVTXC9aRG55bVRMTlZ6SjRUcFIwUDhBeVhvc044UzFrSktadGZ2bHB0NG5WRitvdmxxVW4zIiwibWFjIjoiNWI3OTI5Zjc4YWUxYTM2OTRiYWE5NTQ0Mjg0ZDcxMmY5MDg0YWY0ZDY3NDU5YjZjZWY0ZGFlZjhjYjA5ZDlmNSJ9&amp;signature=6de27b58157fbd88efd5b57c2f687a38d007234abadb7e94896de481f606a9d6</image>
+    <start>10:00AM</start>
+    <finish>11:00AM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: FOX and Friends</title>
+    <desc>Co-hosts Steve Doocy, Ainsley Earhardt, Brian Kilmeade and Lawrence Jones highlight the news, weather, sports and entertainment.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlIyMlVONm1tQkFCRVdjbGtLQmhncHc9PSIsInZhbHVlIjoiNGNscTV2RWtwQzFoY0swNDZkQUtkcVpFY1FUTGkzNGVDOGJsTktLYklTY1dZRE5TMGpzRVlDU29mM3VaWG9COXZDTXRCSll2SGtYM0NGZGI1Tlgzd2NcL0dWZ21WXC90QUN1cVNLQ25hdDgrY0lDa1BVamZJSFJtSHR4OXhjUjJsNCIsIm1hYyI6IjY3YTIzZDEzZGY4NjViZTQxNWY1ZjFjZDVjZWUwOWIyMWQ1YmYyYTczNDExYTI3MzYyMDViNDcxMzk5OWY3OWUifQ%3D%3D&amp;signature=3403d60ed535e761a1190bd22bd04e88c1a01cb41c950b102e815df53eea4fd1</image>
+    <start>11:00AM</start>
+    <finish>02:00PM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Fox News Live</title>
+    <desc>Covering the latest news on the economy, society, sport and culture, with insightful analysis and expert commentary.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjNSOFZocVwvWEhpbENcL1Z1SWtocWh2dz09IiwidmFsdWUiOiJYSUhjaUNKUzdCVXRZZXp5cjB6RDdLV3o1OHViTDBuRFBPZUtNc2hsaDY4YzNxZFhNZU42VlM5VFVObmFZT2tPNmszTWtCZHZmSjAyUTFWVlhaWHZzWGpZbDgrU0x2bktLaWRSR3lPWEZrZlZwVllDNDVIUWFuSWVjaHJiMzZqMCIsIm1hYyI6IjNmYzgwMTM2MTc2ODMwNWUyNWRiNGNjNWRjZjhhNmE1NmJiZDNmZWY0MTcwOWFkZDZjMWJiYzE3ZmE1MTgyZjAifQ%3D%3D&amp;signature=1b2ca8672bdc2f263426b7f9a12179b4d39598572930fe27959c97c86424d34e</image>
+    <start>02:00PM</start>
+    <finish>05:00PM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Outnumbered</title>
+    <desc>Four female panelists and one male colleague share their perspectives on the day's top news stories.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InQxK3pQWVFSZHVVNUhTakhIUDhtUmc9PSIsInZhbHVlIjoiSlwvUm15ckFLc2hjRlN2TEFmRVFnbUpxMkF2RjU5c0VPOU1lVERSSGpjMG9ZUFNVSDBaV2lyVDdOQVVzQXFIbTZ3XC9SSFZjVGtueDRONTJSREY1WTI4M1N2MFg0VndYN2J2QnJOc3ZpcGdwU0FCZHYwaEpOcXdaa0ZPTXc2TmtZNyIsIm1hYyI6Ijg5ZjViNDdkMWJiZjgyMzdkOWFiZGUxYzI2Y2JhNGQ2YmIwN2QzZjQxNmFlN2MzOWE4ODFmYWYyOGUzNmU0ODkifQ%3D%3D&amp;signature=e4d1f3c593904351e9e9faed589b506a7de95baa004c6558cd59fd9c62fa416f</image>
+    <start>05:00PM</start>
+    <finish>06:00PM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Fox News Live</title>
+    <desc>Covering the latest news on the economy, society, sport and culture, with insightful analysis and expert commentary.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ilp3RCtGaUdhT1N0K1JGUkN2aVVKdUE9PSIsInZhbHVlIjoiSVBjZ2hNandodzZFUHJxYk0yVituZnRjMjZUS2NER1krZHRFdjRDdjdwSHJMdzIzUGJEdlwvZFZrTFhTT3p6MnVyT2c2XC9hVWxpRW5qTGRLWG5mNFFSMW43VnJLUzRDRWhGV25Tc3lYdXQxVFZxWk9hVnNFWWM3cWJXblNmZzNzNiIsIm1hYyI6IjY4ZmJkZjRiNTc2ODFhY2Q1MTdmYzkxZDVmZWMyZjk1YWM0ZmIzMWU5NDc1YTc3OTgxMDFhMTcxNzA2NDk3ZmYifQ%3D%3D&amp;signature=be662ecd4ef86988e0e538f07af8d2628b945a772e5acfc495137d3df1ba0481</image>
+    <start>06:00PM</start>
+    <finish>09:00PM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>The Will Cain Show</title>
+    <desc>Featuring Cain's perspective through conversations with newsmakers across politics, culture and sports.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Ik5xRTFndHhQQmtnazYrN2RoeVBOb2c9PSIsInZhbHVlIjoiSWdxN2dzVWZIUk5IcTJNdll6U0xCY2dFOFUrOHFwZis3RGZhTzJtRkRydks1UFJ0TlFiWGROQXc5eEErTTJJcWhhdGtLTURGQjRDYTBFdVhYZE1WczZObU5FMFJaSFpnckNjck5KWUpSeFJIVG5lNEJIMmwrbnlzaEZUNWQ4aFYiLCJtYWMiOiI3Mzc1OGRkMTQyZDgyMjEwMmU0Mjc1YTJkMjBkZDU3MTE3ZjA3OWJlNDNlZTlmNWY3ZTU1Y2RhZTYyN2Y0NTRkIn0%3D&amp;signature=aefab45ee05fcb024b6c78e2e0dfe8fb2f6b795cc2ae52b357de78e42349ea3c</image>
+    <start>09:00PM</start>
+    <finish>10:00PM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>The Five</title>
+    <desc>Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. discuss and debate issues across the spectrum from politics to pop culture.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkdScUw3bFczRlwvZ3liXC8rbWtTYXlldz09IiwidmFsdWUiOiJPRkE3Q2oyck1cL2kySWU1MXNOK0Iza25SVDFkSzBjUDc4UVMxUzRQT08xdkZrMkFwK3U1bkxxM3ArZm5PdndFQ2hCeXM1b2hZdVR6b3ZhaGw3WHJVd2w5N2JzT2REaXNyQnBrT1wvTnV2dUZYUFFlSzdSSTBNSGhTdm82K01BY1U0IiwibWFjIjoiMTg3MGExYWI0YTAwMDU5OWFhOTZhZjYzMGY1MmRhZmU4ODdiNDg4NjIwOTQyOTU5NDc1NGJkNGI4OTg1MzM0NSJ9&amp;signature=9162126d571f7071aed30a2328bdd7a1232a9d18f9748e8e441c92c0e1a42322</image>
+    <start>10:00PM</start>
+    <finish>11:00PM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Special Report With Bret Baier</title>
+    <desc>Former Fox News chief White House correspondent Bret Baier takes a closer look at political stories from Washington, D.C.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImFLYm9BNllnMEp1M1kzaTUzaExER3c9PSIsInZhbHVlIjoiVk5lc2FZNit3KzQ0ZHJrZ3A1Q1FxVjg4aG5uRHUyeTQzNmUrNzE2dWt5VVc1QldNUlwvMUJ5SEFqVGZxY1Q2RzU2Y2VjMFU2c1JKQlwvZFBQVnZCRVBFcXVrVEJpMGdZT3pXVGoreFNyTlwvUkNGQStHbkJUNnk1anZhOXBWcjNxbG8iLCJtYWMiOiIwZTZkODUyZGZiY2E3NDgyMTg0OGYxY2QxMmM3Nzc5ZTc1ZDg0NGNjZWU2NDY4NDk1MGQxZThjZDI5ODdkNDk0In0%3D&amp;signature=84d175d72f575d6943e8e7e71df225f266da651d66f2d9c4144d802ecc134542</image>
+    <start>11:00PM</start>
+    <finish>12:00AM</finish>
+    <date>01 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>The Ingraham Angle</title>
+    <desc>Laura Ingraham aims to cut through the Washington chatter to speak directly with unexpected voices and the actual people who are impacted by the news of the day.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjlHNldHeUgyNGJnbDRNZXJ0M201NlE9PSIsInZhbHVlIjoiQ1wvNTREZHMrVkdPMEpxdnlBUllGcmtJXC9HQytjR0twZk9TU283OVhvTFNWbHFUMUtTS21YUlhHUDJCZXdqdWd1ZDFFNDN5VVc0bGg1dG84V2Jia1NpWXNWcTFUY1JHNmNhU2o1RzVPOVc2Y0pPeVhsXC9ETzZZcnhHbmZWNU03cDYiLCJtYWMiOiIyZmQ0ZjlhNTMwZmE3OWRjNjczZWRkOGNhZWMyZGY1ODQ0OWEyNGYyMzk3ZWIxOGIyMGViMmE0ZGI0NDhkNmJmIn0%3D&amp;signature=497cb8c0d088fec66f43627cd41e15810e88bbcaabe6bbc2dafc0399e0b49e0c</image>
+    <start>12:00AM</start>
+    <finish>01:00AM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Jesse Watters Primetime</title>
+    <desc>Jesse Watters speaks with newsmakers from across the U.S. to present news with a clear and direct approach.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IktoMlNaZmx0MU9FRlZnYUFtVkRVZXc9PSIsInZhbHVlIjoieGgxVzFnTEtHdmZsRTF5ZkhWV2pMRzlEaFFpQnVYZkxiaHg0bTJmUldnNmI4MmYxUGRycmNRdkR0ZjJ2cWxoQkRzMGoxZk5Vb2Qrb0l4TldRSUVDN0hPdDBxZDVWTk9FbEh5V21KR2hOS3BqNTU5UnM3VFRJTnFKMWtXbDcyeXgiLCJtYWMiOiI4Yzc3M2M3ZDFlNDA5MGUxYmMzMTg2YmE3OGE1ZTY4ZWFkODc0NTlkOWI4YWY4MWQwZTUwNDZlNDc1MTdhMWIyIn0%3D&amp;signature=2f251fa3cf1f9efd8af1983fa4ab48a6f13b60b2932ebc745ca14d9e1b787110</image>
+    <start>01:00AM</start>
+    <finish>02:00AM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Hannity</title>
+    <desc>Sean Hannity showcases his candid, provocative style and conservative commentary on politics and the American agenda.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InRkd3NPa2Voc2JIWWZcL3VoeVwvVW9Kdz09IiwidmFsdWUiOiJMeXY4YWxYRkdoVVlVWU90VHdnV09NSUppd3FnQWxOVER6V2VTVWNWZWljRitjM3ZWSFVGcE9tNUJxXC8yNUpEamtRdVZJbmx3dVEyY3prN0dMZEI1SndMWHozZkZ2V0tqU2F5UWNRTGVzY3BiZzRpbnlhN2tHelhjQ1FaNHlHM08iLCJtYWMiOiI2MjViNTllN2M3YjAxNTM5NzdjMjgyNmJjNjkwNjZkNDAzOTM4ZWYyYjk4YzhjNTVmNGFjY2NiZjM4ZTQ1NDMzIn0%3D&amp;signature=c31fd7b990f6fe59a6e43015856ecbe4ad0c6695d8e557a020cd0fafb145a62c</image>
+    <start>02:00AM</start>
+    <finish>03:00AM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Gutfeld!</title>
+    <desc>Greg Gutfeld looks at the news of the day through a satiric lens fused with pop culture and features his takes on the day's headlines.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlhZUis0QjFOSytPamhGVTFKWmtlTmc9PSIsInZhbHVlIjoiaTFcLytnbkZIM2FvYWhnZHJDdjhMdWdkbEpBb0RXZlJrcWZ1aUZYc0xoMUpBaWZma254bVFHNlg5OTJ2bHFpbmNOZHd3Z3kzSlkxcmdLUmY3Nm52T09qYVY5cDRlS2djcjdRVndJZThwcEFmTE9Kd2h5dXdqamVYTzlsXC85QkJ5VSIsIm1hYyI6IjE0YjE3NjhkZDJkNjkyMWVhYjU5NGNmODAxNWExMjkyNmM0OTdiZGE1MTg4ZTAwYWJhNzQ2N2JhOGUwZDNiZjQifQ%3D%3D&amp;signature=c1367bd3036ca2767135168a209e9df0a882f5048b2aa80382742abadd257b91</image>
+    <start>03:00AM</start>
+    <finish>04:00AM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Special Report With Bret Baier</title>
+    <desc>Former Fox News chief White House correspondent Bret Baier takes a closer look at political stories from Washington, D.C.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjhGYW5IUW1LMWhYTnV6bDM4WE5DUWc9PSIsInZhbHVlIjoicSsrdlRXNkNUSko2SDdhUE1oY3hvTnN1VzFSYmxKeGF6Yko0eGQ1d3NoNnBuMmVSb21WXC9vTks5SXZiXC8yR0RPa3pySGt6N25VSEE1NThCNlRBV1haVVwvREdvUUlHS3ZPQ3BKRnp1NGhPRENZWTRaUjZtdCthZVg0b25QSjVsK0kiLCJtYWMiOiIwZjM3ZjJhNGMwNzk0MDc2NWM1MWRhMTIxYWE5Nzk4N2MyODM4N2U4ZTZkMTIyMmNjYjZiMTg3MDhiYTgxYTUyIn0%3D&amp;signature=0cf2da7f9b4f081264c94e39d1ac2b8b097202c0badf1897b52b994ded90b915</image>
+    <start>04:00AM</start>
+    <finish>05:00AM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>The Five</title>
+    <desc>Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. discuss and debate issues across the spectrum from politics to pop culture.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Iktjc0Z5YkxIYytzajJEc2RrcktwVGc9PSIsInZhbHVlIjoiOUM0bVF1WUZ6aEJoYmUyK044RGRydEtBbCtZZEFQamtcLzJadmVtUk1oS2MrZHlTXC9vZ2tzS2RJWUlWVzFXS29uelhaMHhGVktKWTVhdThXdzBuOVNaYkVaYUhRdFNrUzg4cGpKNzVIejVxXC9NWkxpUVwvY3ErNVo2UnlSTitlUUR1IiwibWFjIjoiM2MxZWUyYTFlYTRjMGM1MTdlOTY3NzljYWEwZWVlNmFjMzg5N2JkY2NiNDM4ZGEyZTNmZTA0Y2RmNmI2ZDQ0MCJ9&amp;signature=83f794c3a61108182e0906c12f535e40bfd7ff2aebeeabcc1c69ff20b30489e4</image>
+    <start>05:00AM</start>
+    <finish>06:00AM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Jesse Watters Primetime</title>
+    <desc>Jesse Watters speaks with newsmakers from across the U.S. to present news with a clear and direct approach.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlwvTlo0d05XeHprQU44MFJqWGk3T2x3PT0iLCJ2YWx1ZSI6Inc1S0Zha3IxMmlkTTBkMUVLamhoRnBQMkE2WHpmeXlOVENIMXVsdktiMVdyOVJ4WWs2M0RBVGl4UE1DU3ZZR2oxNzNSXC9CRmhiNjArenFMQytOeGhvaitPTml4Tm01UndtSjg0XC9VOU1WRDgxNjN6Q2VDTFNmbEprQStpcHhwUGgiLCJtYWMiOiI5OTJiMWQ1NGM0NGE4YTE2NTUzMzE4NGJkMGQwM2FmM2RmOTcwMWYyNzIyZDQ2YmI4YjFhMzA3YTFiMjJjNGE0In0%3D&amp;signature=eb31975f7809229a06618d5905abcba191ec404748676415245ab3f927ccb0fe</image>
+    <start>06:00AM</start>
+    <finish>07:00AM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Hannity</title>
+    <desc>Sean Hannity showcases his candid, provocative style and conservative commentary on politics and the American agenda.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IitueEFmT1pGSk1MdjErcXlsMXh3RkE9PSIsInZhbHVlIjoiMEtEditqbGZ6bW9Lak0xQ21PYnhPcGtwWWRjSWdoN1prR3dscDdYU3VRSmRlTkFRdnhuaGU5d09mYVM3b2p5a0lGQ29YcDlvRVRQZFB4emlleXVJOHlxZERsdFpzV3V5VlwvMVVNclpOeHU5WVdXRklxTnhaUlwvaHZzVTJlTWtiWiIsIm1hYyI6IjUxMTRmZTQ5MmU5ZWNiYjZkZGQxNGZkM2Q2ZDM0YWE1NTUzOTRhMDI1ODg0YTNjYjFlNzU4NmI1ZThiOTVjMWEifQ%3D%3D&amp;signature=02d76fad493f4feeb83a00a377cf32a731e1b05d53c2b97ae3fb17ad11ef15df</image>
+    <start>07:00AM</start>
+    <finish>08:00AM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Gutfeld!</title>
+    <desc>Greg Gutfeld looks at the news of the day through a satiric lens fused with pop culture and features his takes on the day's headlines.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlJwZFFmNWVTVVBTamZSN3pZemhCQ2c9PSIsInZhbHVlIjoiQk1Dc3g0NnRJQm15bzJ5MFh4cDNiRWt5T2JwVE1mejZoSHV0NGlOSGkwWHFET0FSa09wWUE0bTBnNlo0TzJReE1uRnBhXC9FbHMrd1F2dXQ5TmViN2k3ZjZlUGMzbTdJM2U0MlpjMkhBNEM3ZG0wOE1ldWowVnFySDdadnljV0w0IiwibWFjIjoiNjcyMWUzODUxZGY1NWM4ZTk1ZTNkNWZlZGExZjc2YjYyMzczMDczOTg2OTYzOTllN2NhZjIzNDEzYzk0YzdkMiJ9&amp;signature=cff62a3cba4088843357e48c885d7ba5492373e2fa186b556ac0624d32984d4f</image>
+    <start>08:00AM</start>
+    <finish>09:00AM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Special Report With Bret Baier</title>
+    <desc>Former Fox News chief White House correspondent Bret Baier takes a closer look at political stories from Washington, D.C.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJiRWZYdnpaTlp3c3hRaU9EU1U3bHc9PSIsInZhbHVlIjoieUpxSVMrelViTFZYanF0cXE1SWhxQzBWM3RyeGVKQ2RYTktCT1NmNzNndUhSaXJ2NVBvQ2hGaW1GRGRNaVhxZlBweldKdVVNU3Q1enBkNFBTbTc4TUwydlwvZlZlU0tXek1xRGE1RGc3TWp4N0lLSFo5YlhZc2hWXC9QU0NKdTJDaiIsIm1hYyI6IjVjMjM0ZjNiYzA5YTU3MGJhOTkyNWU0ODUzMDE0YTQyZWM2MzVhMmQ0YzVmMzc1YjA4ZjY2ZjYyMTlkNGVkOWMifQ%3D%3D&amp;signature=efb84da0325355fba04c29bdea178075637eeeb81f0458b4e6200ee2501e5d0c</image>
+    <start>09:00AM</start>
+    <finish>10:00AM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>The Five</title>
+    <desc>Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. discuss and debate issues across the spectrum from politics to pop culture.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlI4XC9kVkIweW9vdUVOVXB5Z3hWTzZBPT0iLCJ2YWx1ZSI6InIyZm5McGZyeDErVFhPTmJYZ0dkZU1SYndOSWR3Mk02RGRqS1JMREtyR1BnYU5heUpCQjBEN3E1RWd6cngxNFROVUxyT0xodjVzR3NPbmdDVXZYdDM5RlRJR0I0RlQ5SzBFeHdGWThxaGJCXC8wM0JhUTQ2dnltd0krZmZPTmVvOSIsIm1hYyI6IjFmNWQ3NGUxODhiY2ZjMGFhOTQyYTM1M2Q1NmVkMjBiMDM2ZjNiYzdlN2YzZDg3MjBmZTZkMThmZTdjYzQyZGEifQ%3D%3D&amp;signature=15433b557bbbaf3967ae1268e1525fccf8e6a5f924015f9ce1549836eefc53c2</image>
+    <start>10:00AM</start>
+    <finish>11:00AM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Fox &amp; Friends Weekend</title>
+    <desc>FOX &amp; Friends Weekend, hosted by Rachel Campos-Duffy and Charlie Hurt, highlights the latest in news, entertainment, politics, and sports.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImdCWXlXVTRDYnBwOFQybnJ0dVhiVWc9PSIsInZhbHVlIjoiOGJ4TUhydzVGYVo5ek14M2Y1b01qYzVaYkV6ZnlwZzI4NHgydDd2TXV3OEwxT0VMV3N2TksxdCtOWFk4THl1VHZwVDBIbEJiV1wvUm9GY3Z2eEVhYkJXQk5VTWlvREcwMllQckFWNVczQ1wvS1BqeVJldEFiczB3MWtVMGxWXC9WcCsiLCJtYWMiOiIzNDA1ZTRhMThlMGNjOWEyMTQyM2RlMTAxZmVkZjNlYjFkYmM5OTgyZmY4MjJkMmNjNTMyODJjMWZkN2VmOTcyIn0%3D&amp;signature=730fa521047100c837a7cfc87c83030656c2fe0fb9ef647dc2cf5fa40554b423</image>
+    <start>11:00AM</start>
+    <finish>03:00PM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Saturday in America</title>
+    <desc>The host offers political analysis and expert interviews on current events, focusing on American culture, faith and family values from a conservative viewpoint.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkpZbFdEXC92eWZGQnkyNkhSZ3hrQmdBPT0iLCJ2YWx1ZSI6InhCbXdaYU5ZZE0xNWhFZGpvWmNuajBMTlNjZU5oVVFNWFJLS2kybzdkb2JPTGFnSmlFYVdiOTNoRmlXSzQ1ZjdxMG9RaGRXQ2pURmRrWmh6MVVjcG9oc09VbzRzc3R6Q2VROWZSK3lTOXlrZFM4cmM3bXRrU2NkaStxa2YrRkJMIiwibWFjIjoiMTZiOGYwYTEyNDdiZGMyNmZiZmM0ODI4MDExMzI4MDQxMDI3YTIyNmY2NjFhNWY3MzdiMTNlZWVkYzBhMTIzZiJ9&amp;signature=e60e312e99b841297f52d22d04a73852a2a2fc07d4927949ade99b5938899fff</image>
+    <start>03:00PM</start>
+    <finish>05:00PM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Fox News Live</title>
+    <desc>Covering the latest news on the economy, society, sport and culture, with insightful analysis and expert commentary.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImFFYlphRGk1V21FQzIxc25iZnVGY1E9PSIsInZhbHVlIjoiNDY1N2s3dmJOXC9leVlKWG9zSFFLUGwxek9OcFV5NVZpQUgzdVR4MFhIa3NIRzNKeXl4SHVhMFMwNXN6WW9GRGxxajN4VFgyZHVxZUM4OW9CdEZrMnJ5VU9ER1V4K1NYXC9HWHBhbzJIM29vZHZrWmtJVXdLdEdvWVpDQW5JMzI0eSIsIm1hYyI6ImI5Mjg3MmQxODYzOWMyMmNkZDY0MGJlZWNhYjBkMmVjMDViZGY0N2RiMzBiM2I5MWE0NTY1OTZhOWE0YmM5ZDcifQ%3D%3D&amp;signature=b7a43f9cdb2706c765ba3df9a05116ee4cf248765ac67eb64528251c7bdd7699</image>
+    <start>05:00PM</start>
+    <finish>07:00PM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Journal Editorial Report</title>
+    <desc>Paul Gigot features members of the Journal editorial page staff debating the major economic and political issues of the week.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlwvVUhucWdOR0wxK0dCais5ZGdTQVRnPT0iLCJ2YWx1ZSI6InpBQ3lNbnRcLzF0V0tcL3F6SDNhMXNiUTBRYVhENkxqR2s3RmVQb3lYXC92SFRRYWROTHFJYnZwQWc1ejlHRUFKbEIrTFwvemtkUFcyM0lUUlJCOTdpOEQ2c2p2TnlOU2FpQU1OQjc0RHEzalJVeG9NcE1yUzg3anhyOVhLXC9aYUkyUzEiLCJtYWMiOiI3YjFhNGUxYWVhMDg3YzU0OWMxZGFmZDFkYTllNTNlZjFhOGI2MDZkZDMzZjc2MGRhZjM0NTIyMDQ1M2E1MGYyIn0%3D&amp;signature=127da54a08f9c068273ff2c6e163ed55be0bab8afde841eac293840ec4903286</image>
+    <start>07:00PM</start>
+    <finish>08:00PM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Fox Report With Jon Scott</title>
+    <desc>Jon Scott highlights the developments and breaking news in the U.S. and around the globe.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IldTd2dqQWFFZVB3Z2pZdVBcL1BQV2lnPT0iLCJ2YWx1ZSI6ImI4RWRTZFNuUnlkcW5GRFJya3VINHBqdkZ4K2VXWTRkN1BwUldhaTZ5ZjhsajRHM0hOSjl6SWY1bjZwUEUrR1ZWN1gwZmx5S3RXVVlhUTFkcjdPYlFyb1VZaDkwUG5Kd1FJU0c0ZVBnek80ZXF4ejFVTlBtXC9sWlVZSG1jTklpaiIsIm1hYyI6ImM2MTE0NTdiN2M5OGNkYzFiZTAwYzJmZGY4Y2MyMWMxYzY5NmU2ZDUxNzRmODY2MzQ2YjEyNDFkMzkxM2MxZjMifQ%3D%3D&amp;signature=5da11848cbfdd699049d16a3d6e6ec322696485dfb419053004a86b83100a1e1</image>
+    <start>08:00PM</start>
+    <finish>10:00PM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Big Weekend Show</title>
+    <desc>Rotating panelists discuss the big news of the day and react to the top stories.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IktIcE1TSE1pUEdYMTM0Z3F6U3lyV1E9PSIsInZhbHVlIjoiOXZZMGdyZzhkUzlzdW5tWm11d0lEYjR6VHhleXVxRDhIZGZsMGlqZ3ZxdzA4R3dsVVROUDUzaDR5amxFWVFwNjJVbEx6YjFuVk9cL283aUpmSVBvS0sxYVwva0FnbXVuR01RaEQ1cjJtNkNlM2NmVVwvXC9MUEwySXdLbCsybDE5a1BGIiwibWFjIjoiYmFmNDdlYTA5YjAxYmUyMzE0ZTlmNmVhOGI2Njk4N2E5ODRjMjU0ZmUwNGU5OGM0ZTk3ODY5YTBlNjVjNzAzOSJ9&amp;signature=dac4aa0c08e6c0fec8d764e01053c3be204521257b8a62f6bfbd5d1223cfa3bf</image>
+    <start>10:00PM</start>
+    <finish>01:00AM</finish>
+    <date>02 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Life, Liberty &amp; Levin</title>
+    <desc>Explore the fundamental values and principles undergirding American society, culture and politics; examine their relevance to the nation's future and everyday lives of the citizens.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Imh5VllFN3NQWUJoNFhFcWRYdEFUMnc9PSIsInZhbHVlIjoiXC9kTzRINjB2ZER2ZzFLa1MxbGFzUzR1VitCS281NUZFS29jZkU5M1I0cldRaFNJZVVmdWNvZVhyOGhtSFBXTkZ3NW5wUkYwZnZoSHo4d3RtZjBoc3V1eDc1bU1hMjBrYVwvNHR3Mkl0WlBhUUZmaDdVeGtFTkpJZHdHdGR4ZVFhVyIsIm1hYyI6IjhlZmY0ZjJlMjYxMTg5OTYyMWE0ZjAxOWU2MDViNjJmMWUyMTQxZjljMGNjMDViOGFhNWJhMjY4MzA1NGUzOGYifQ%3D%3D&amp;signature=e9f76f5ef255ac3796a7d767af6073bc85459b3bd041cc27e34b87000dc457d0</image>
+    <start>01:00AM</start>
+    <finish>02:00AM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: My View With Lara Trump</title>
+    <desc>Presenting in-depth analysis of the issues and stories that matter most to Americans while offering context and solutions to help bring the country together.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IjBYbE1qK1Qya0F6RkhTamtTYjNGbkE9PSIsInZhbHVlIjoiQ0ZTZHUyYXJ0a0RoZUpzXC9kMjRNNHlTcGdTNlAwZVBobktsT2lLbFpQRFk1bE9ET3ZPQkswbUJES0FoTG45NFUzNzdRT3doN1NFdjNXSXNYbWxRVHBLM0xqbm5qRVY5aGphcVdpMkRibXBtNnRtK1FDaU9pXC9uZHByNXdKbThsUSIsIm1hYyI6IjY4MWRlYTk2YmJlOTFmNGVhMzdiMDU3M2MwYTk2ZDE1NzZhYTc2YzA4OGM1ZmJiMjAxYjEwZGNmMDI1ZGRiZDkifQ%3D%3D&amp;signature=ff600c40dddb0da60e0deb9fd9e1faaf2036cbe8d020732a31d363e1c744ab86</image>
+    <start>02:00AM</start>
+    <finish>03:00AM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: FOX News Saturday Night With Jimmy Failla</title>
+    <desc>Host Jimmy Failla welcomes guests to give a humorous perspective on the stories America is talking about and everyday issues.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImhpT01tQk5HZE9rRysxTkR1TWpkWmc9PSIsInZhbHVlIjoid3FmM3pcL0NKSFZXcXRJc0tQWUVsRVNzV3Q4NEdLTm9kcHp2UEw0QTV4VlhhK2pGUHhQUHRlcmFJZVgzZ21hZ3FvaFdwNHFpMkZSd2tBcU5NSTVIM1hEWEtuQ1VFSHRKcUFYbERBenpNdXRhTWFWbVJFUTI4Ym53TGp3WU9EdWZQIiwibWFjIjoiNTIzN2E3ODQ4MmRlOTlmNThlODgwNzgzZDlkYzRlNmE5YzJiODcxNWI1MWJjZjBjOTQ0Njk4ZDgxMzVlMTNmOSJ9&amp;signature=d53801ef2551d49d03a234fc1dbdc560116b5949706a70853eba1fa89ab1b756</image>
+    <start>03:00AM</start>
+    <finish>04:00AM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Gutfeld!</title>
+    <desc>Greg Gutfeld looks at the news of the day through a satiric lens fused with pop culture and features his takes on the day's headlines.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IldzYmEwbTRnYVp6Nk44akFhUnFxXC9BPT0iLCJ2YWx1ZSI6IkE0dTdvNHI1YTJDZkJ1eTl2MFdrbDhsNGY1MzAwem8xZ1hmRWl4OExsNTJybGRUVVFZZUFZcDZjOXZIeGFVdzlQSlRXcWtnbWNMRXRSZ1RGbmc3VGVwK2ZEN1FPWW5raTBUbUtiS0w1d0VETEFvNmlSMVRySnBRN3pYU0xhQmJEIiwibWFjIjoiZTMzMGRlMDMzZWZmYWNhZjg5NjQ2ZWE2MWJhNzQyOWNiOTMwNTQ3MzA2MzY0ZjIwM2M3ZTdjMWY2YTJjOTA4NCJ9&amp;signature=48b83d236461e5e23b9c888ab7827b07ffacb9514a696e969e4461f67d4ec4a3</image>
+    <start>04:00AM</start>
+    <finish>05:00AM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Life, Liberty &amp; Levin</title>
+    <desc>Explore the fundamental values and principles undergirding American society, culture and politics; examine their relevance to the nation's future and everyday lives of the citizens.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkJ1Z1wvWUUrVkFKYlRlTGRKbDl6ZnlnPT0iLCJ2YWx1ZSI6IjI2cU5DVXdTRG5yektpUXZ1N0V4UVdTSVF2S3lyOVBISVF4cHF6TDBtb2ZsbEUzQ1wvN2dkZlwvMVpXcGhMQUI4cjN2VlRmaFRWZTlcL093RXFKWkRDZGZsUGxtYXlxQkcxWmdFZ0tcL2RUaHBFdGdjNHByMUVEeUhjdjBzS2tNQVhLcCIsIm1hYyI6IjMyZDkyNzg5NzFiMGVhODY4OTQ5YzkwYWE1OGNlNjY5NGE0Njc0NjQ0YWZlZmQ4ZDA4NGQ1OGY5ZmEwOTA5MzAifQ%3D%3D&amp;signature=78acb26b3058cbfe82d3c5f00a7a6c4d2c365234da6162d95158dedf63a11194</image>
+    <start>05:00AM</start>
+    <finish>06:00AM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>My View With Lara Trump</title>
+    <desc>Presenting in-depth analysis of the issues and stories that matter most to Americans while offering context and solutions to help bring the country together.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6Im92Qm1sTHg3TUw2OHg2RjM3RmtjSVE9PSIsInZhbHVlIjoiOFcra283aHBQNzFleDdKV1NGdGdUdTdkOFVvcEZcL085VDQ2d1FXUFdmQkZzamxkSkVUSENpc1Bsd0NCQTdoVHZFYURrbnkxYWhOSFZ5RWJXckNxYXFtUTJJOFwvR0phelhwcVdiUjI5UWwwRlJQNlwvbkM3eitpVk80cEZ0WlBcL2ZoIiwibWFjIjoiOGJiNWRiNjg0N2JlZTU3MjlmMGRlZWEzYzM1OGU3ZTc5MzlhY2QwYzY1ZjE4ODM4NTZhN2Q2OWRhZmFjZjU0YyJ9&amp;signature=b909d789566634f86b5e0de9fadba7fa5bf568b5749f0b77892c43d54b7f5cad</image>
+    <start>06:00AM</start>
+    <finish>07:00AM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>FOX News Saturday Night With Jimmy Failla</title>
+    <desc>Host Jimmy Failla welcomes guests to give a humorous perspective on the stories America is talking about and everyday issues.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IllDbkFLanZuRWJCR1IrY2dJVzVSVFE9PSIsInZhbHVlIjoiQnRPXC9SNkNwdVhMUmR2Z0tlRkhpWFRXYWV6UVEzNkhNclFIYlQweCsrODV5V3JtN3J3TmVqc3pjMmJLbWdxQ3Q3TjVRM2VNSUdYZHpcL0psdnhLMlwvVjBaamJMa1lpajhNanBqVXV5TVZ1NmZ4Q2d1amM4N3VGODIyZkNOVm5Xa1MiLCJtYWMiOiIwNjdkYmRjNzMwZGJkZmUyYTVlZjNlMDYxZDNkN2JkOTA0MjFkNGZhMzRiNzk3NWEzNjA3YzM5OWJiNmVkNzY5In0%3D&amp;signature=bf197b1f4571b6828f8b66da926e33c6564abd3d93d7030a453c560030f5f801</image>
+    <start>07:00AM</start>
+    <finish>08:00AM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Life, Liberty &amp; Levin</title>
+    <desc>Explore the fundamental values and principles undergirding American society, culture and politics; examine their relevance to the nation's future and everyday lives of the citizens.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IllWQlFYWHRxOURKUCt6ZDQ4ZEZ5eVE9PSIsInZhbHVlIjoiXC9ZXC9oXC81TXJYWTc3TnphMG0xQlJEbUNRWVE2elRcL1pPa1lLTDdIZHNLOWN0cjJNdk9yOEpwWDFab3pMdlAxUEljSEs1bitHVTh1T2FFc1ExUDZIQVdEbkVNRGFId0tnNEpPYmhXZ0tVdktrWXNxOE1IVjB1SUtNaUMrcm56dmVYIiwibWFjIjoiNWU0Y2RmNTNlZTA1MTY5MGFkZTMxMmMzY2Y1OTQyYzMwZTQ1YzJmZmExNzc0YmQwYjZmY2RiMGVkNGI5MzRkOSJ9&amp;signature=afefaf187341784c2626d8493d57be24695683828abe090a04020da4e9c6f222</image>
+    <start>08:00AM</start>
+    <finish>09:00AM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>My View With Lara Trump</title>
+    <desc>Presenting in-depth analysis of the issues and stories that matter most to Americans while offering context and solutions to help bring the country together.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InBWa3hLNzJOQkdHaDdyNEdObjZvVnc9PSIsInZhbHVlIjoiSEV5VmRDeXNRWm9BRGE3NnlvVWxzODhmU0o5K3lKaTdPSzRVQkIrbjl3SGcyR0J4dlRMREhSWVBFSEVlVnJFU25Gem16VGc5a2JidHVIa0E1SU9NQ3IxcGF1SHkwVGJHR3dLRGZTcjhqcWI3OTBvN09cL250VkFlQkN4R0dFU3haIiwibWFjIjoiMWQ3ZTRhNGI5NzM0NGM3N2U1ZjlkM2EzM2RiZDRlY2IwNjA0NTU0YzQ2ZmY2Yzk0ZTQ5ZjUxYmExOTljNjk3NiJ9&amp;signature=454f33c6bd13847bee9827a70324dd771a98b47bb4a09fb11cb64cda3d1e487a</image>
+    <start>09:00AM</start>
+    <finish>10:00AM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>FOX News Saturday Night With Jimmy Failla</title>
+    <desc>Host Jimmy Failla welcomes guests to give a humorous perspective on the stories America is talking about and everyday issues.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImJMNEJvUzNPeGxseW5nZytLazhOemc9PSIsInZhbHVlIjoiNVp3QW1SQ2d5c24reHNUV3RQWmxvc0VraE1ySzZ4d2V1RG5uSXJyNE9ubTMrOUZjSUpxM3kwR21hVEIyUUk5a1JYNFwvekxXUlJHOEI3eGNjeXl2UDNWNHFjTkhSWjZ6dkxhZjJvRUdFNk9kS0RCcDNGQ2o5VUJyc2dHbWtRQklFIiwibWFjIjoiMDgyOTFhNzI2ZWQwYzFiZTA1MWJhNmNlMDkzMmFmZmZjYzY0MmY0ZGZlOWRlZjczYjFkOGE3YTVlMzFiMThmNiJ9&amp;signature=a136f54b9a3feb5bfcd4f4a1a8bb3619987b9a75b1073f054eebe933872722e6</image>
+    <start>10:00AM</start>
+    <finish>11:00AM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Fox &amp; Friends Weekend</title>
+    <desc>FOX &amp; Friends Weekend, hosted by Rachel Campos-Duffy and Charlie Hurt, highlights the latest in news, entertainment, politics, and sports.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IlpBcW9nRndSTWVPb2RFV0V6d09pQnc9PSIsInZhbHVlIjoicExCWlpHYStQUkJNWDVHOFRuOGhXOHIxekNqbVBkcGUwdEY0Q3huVWd3Nk1OejRXa0tSNUhFc3loU3BQWndNWGJEalNoRU1UTmRidTJxQU9cL3RQaFRZTWpPb2g3ZU5tb0NDRGNhVUtVTVVGTjBqaGRqRGQ5Qmh3OXlCNmE2ZzVmIiwibWFjIjoiZGJjOTgzZDZmMzAwOTY2OWM3MWZmNWNlZTgyMzA1MzIxMjkwYzhkNGFhNWM2NzFiODE1Y2FmODlmNjVjYWQyNiJ9&amp;signature=008fd4ded0210bcac2dee4e1ed17a6f86f4ad57352e84ebe9dc915cfdaee3e5f</image>
+    <start>11:00AM</start>
+    <finish>03:00PM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Sunday Morning Futures</title>
+    <desc>Bringing big business newsmakers to the table to explore the smartest money-making opportunities for the week ahead.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InAwQVBsYzMxQUJZb3V4VDQ0czRBYWc9PSIsInZhbHVlIjoiTEZcL2I1WURUb0VmWm53U0JZWkVyakNkcDZtcmhqRmxwS1JmeVRoZkh3RFwvRkxrYlwvenAzRU9DU1FWUHFUenVNUWMzWkZcL1JRT056OTNUMUtrb084YkhkVG9WcExyQ3FwRGtPcnNEVTJPRHRHZW04TFBmdFpSN2VBdzNQaU5oczVrIiwibWFjIjoiNTI3MmFiMTM2MWQ0MjYwYjBiNzQwNzkzNmI5MjhjNjA5YWYyYzE3Yjk1ZmNkMDUzN2QyODc1ZWY4Yzk2ZmY0YSJ9&amp;signature=eec94973029d0c2b48de7d63c2f4605d5c550b6bbf63f3ec65f4d260390801fd</image>
+    <start>03:00PM</start>
+    <finish>04:00PM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Sunday Briefing</title>
+    <desc>Jacqui Heinrich and Peter Doocy feature newsmakers and expert analysis on the week's top stories.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImFrc1ZHUGZlUjBKV3VzNnZ0UnZlNnc9PSIsInZhbHVlIjoicFdPZjlvczFENEpveVkyUGZVeWtlQjZmUzNGZ2xSVGc5S3NrYVV6ckl0MmVcL1lcLzc2eTN5M3E2anJmMWpXT0tyd2xPb3IwNHlPZk9acE1jYkNiMlhBcWRVK25LdTdRQ3RWTElXT2tHZExtZk95UmdmSGgyZWJWNVF5K0RMTFI3ZyIsIm1hYyI6IjQ4YzEwYzQ5NmMwYzgwYWJiNTVlNDc1NTJmNjI0MWYwYjNiN2Y0MzBjYTMwMWI1YTc3N2U2N2VlM2EwNzBlOWEifQ%3D%3D&amp;signature=83f47384032ea58ba0692d9cf36f623405070eabb7415e6a7fc9ce61d54b5975</image>
+    <start>04:00PM</start>
+    <finish>06:00PM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Fox News Live</title>
+    <desc>Covering the latest news on the economy, society, sport and culture, with insightful analysis and expert commentary.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6InR1NHc5QWJ0SFNwNTlOcDRiOUlcL1wvdz09IiwidmFsdWUiOiJTd3VqNGM4RFwvdTY1UWFwRFVmSk5CUXpYbWNyS29mamw2elpuamw4VjVFTXkzQWs4T2tjRGNuSWJCS0QzQk01eGM2Rkl1Mk82SVhGVVNYXC9TRGhCb3h3VGhFQjNGYnA4N3c4NkVKc3djSzhxVzRkRHdvNlE1ZzdQM0lzS1BkUE5rIiwibWFjIjoiN2Y1OWFiMzQ4ZTUwNTU1OTZjMDFlMzVjMTU4ZTVlMjIyOGQyOTY5ZDFmMTA0ZjRhYTQyYjY2ODE5ZDMyYjVlZSJ9&amp;signature=b0eb3f46dd7c44e2e6e1f6fdbc90fd5a8ae9f7374e0ef8aa755f8fb0d9d1f172</image>
+    <start>06:00PM</start>
+    <finish>07:00PM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: FOX News Sunday</title>
+    <desc>Anchor Shannon Bream interviews the biggest newsmakers of the week and leads guests in providing context and analysis of the issues facing Americans.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6ImNnUlwvSU00NnhFRzBCOUFjemRNWkd3PT0iLCJ2YWx1ZSI6IlBoVkpvSDkwTk5RNEUyRnIwbXlsM2Z6VWFWRVhZWHI0RnFuRGozSis0RTExZHBnYzVTMWdrb0cweVlMK3JuamwwTytjRDNVczVlaWFoYVZjZ1BIUnFnM1wvM3dQQ1hVZlRMbGxPaEVISmVCK3VaZDhaVlZVTFFvOHlFaTNBbWJ0ciIsIm1hYyI6ImM0MWM4YTIyYmU2ZDkyYjMwYWE5MTMyNmMxYmEzZWE3OWRhNDJmMjRjMTVlYWNlYjk4NjkxYjcwZTE2NDUzMmQifQ%3D%3D&amp;signature=0a30775efedc0a5dbe024565bda474314545677bf513b918c92a58d85b3daf0f</image>
+    <start>07:00PM</start>
+    <finish>08:00PM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: Fox Report With Jon Scott</title>
+    <desc>Jon Scott highlights the developments and breaking news in the U.S. and around the globe.</desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkZJMjdkQnZUVFRhVjFnelNIZG1vZ1E9PSIsInZhbHVlIjoiaEp0ZllQY1ZvTzJUdjJNQ1JQaWNuZXdsU2hWa00zUlN3RUpRM0gwVFJ1a29wYjJoYkdcLzlPblRXbnQxajV1U2p1N1A0MThNM2ZMOWlFSzM5NW50ajBSMnMxTElsbU1yYXN6S1dDV3pDMkUwNU51a0RKVlNKNllFZ2RuYVhDUlllIiwibWFjIjoiYWU1NDk0YWUxYTBhNjU3YmRlNzJjMmI1MzNjODk2NzYxMjMyYjQzMDc4MDQ4NmYzYjEzNTJhMWIxYzk4N2JkMiJ9&amp;signature=a37db522741bb012deb30b22b60b339c26afcf503b46a8e29d500d83e476c2c5</image>
+    <start>08:00PM</start>
+    <finish>10:00PM</finish>
+    <date>03 January 2027</date>
+  </channel>
+  <channel>
+    <name>Fox News US</name>
+    <id>FoxNews.us</id>
+    <title>Live: The Big Weekend Show</title>
+    <desc>Rotating panelists discuss the big news of the day and react to the top stories.[(96057)] </desc>
+    <image>https://epg.best/assets/program-icons?program=eyJpdiI6IkFnRWJpREw2cVhCYjJualpCbmxSK3c9PSIsInZhbHVlIjoiMnJcL1NXbW5HVUVuQWwyTXNQRWFObTVGMFBlYUVcL244UXBSMXJaNUNiOWRcL1AzMzdCWVBRNEtTR2hFTHRFQmZoZ1NucHpLbkUwYnpvYllnVEJ3bmRGVlVmWVBjeU9uYzgxeFAxT1JIMWgwRHo1cjNheDJnODJ4R201UjNvWVQrWDMiLCJtYWMiOiJjNmRhZmIzNjUxNjczY2MzOWUxZTQxOWM4ZDE2OTBiNjFmMTM3ZjY3NTMzOGM4MTkxMDg2ZWIxZTkzNGYzM2NlIn0%3D&amp;signature=2291884ae0e2f12144e78aea2f5df5d4dc2025eeb9ed8f6b2d188b8bb9c6f8eb</image>
+    <start>10:00PM</start>
+    <finish>01:00AM</finish>
+    <date>03 January 2027</date>
+  </channel>
+</tv>
